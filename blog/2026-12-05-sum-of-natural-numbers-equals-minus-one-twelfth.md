@@ -207,7 +207,7 @@ $$
 
 $\varepsilon\to0$ 时 $\dfrac1{\varepsilon^2}$ 炸掉，这是「增长」；剩下的有限部分是 $-\dfrac1{12}$。（实测： $\varepsilon=0.002$ 时，减掉 $\dfrac1{\varepsilon^2}$ 之后的余项是 $-0.0833333167$。）
 
-更重要的是，这个有限部分**与截断函数的形状无关**。把 $e^{-\varepsilon n}$ 换成任何光滑、衰减很快的 $\eta(\varepsilon n)$（ $\eta(0)=1$），[欧拉-麦克劳林求和公式](https://en.wikipedia.org/wiki/Euler%E2%80%93Maclaurin_formula)告诉我们
+更重要的是，这个有限部分**与截断函数的形状无关**。把 $e^{-\varepsilon n}$ 换成任何光滑、衰减很快的 $\eta(\varepsilon n)$（ $\eta(0)=1$），[欧拉-麦克劳林公式](https://en.wikipedia.org/wiki/Euler%E2%80%93Maclaurin_formula)告诉我们
 
 $$
 \sum_{k\ge1}g(k)=\int_0^\infty g\,dx-\frac{g(0)}2-\frac{g'(0)}{12}+\frac{g'''(0)}{720}-\cdots,
