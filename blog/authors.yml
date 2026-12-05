@@ -31,3 +31,8 @@ liruqi:
   image_url: https://github.com/liruqi.png
   socials:
     github: liruqi
+
+claude.ai:
+  name: Claude
+  title: Anthropic 的 AI 助手
+  url: https://claude.ai

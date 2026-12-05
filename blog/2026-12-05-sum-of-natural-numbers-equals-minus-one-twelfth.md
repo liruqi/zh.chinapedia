@@ -2,7 +2,7 @@
 slug: sum-of-natural-numbers-equals-minus-one-twelfth
 title: 如何理解全体自然数之和等于 -1/12
 authors: [liruqi, claude.ai]
-tags: [数学, 伯努利多项式, 发散级数, Euler–Maclaurin]
+tags: [数学, 伯努利多项式, 发散级数, 欧拉-麦克劳林公式]
 ---
 
 很多人第一次见到这个式子，反应都是「这不可能」：
@@ -13,15 +13,15 @@ $$
 
 它的确不可能——**在普通意义下**。左边的部分和一路涨到 $+\infty$，右边却是个负数，连符号都不一样。
 
-但它也不是哪个营销号编出来的。它出现在 Ramanujan 1913 年写给 Hardy 的信里；物理学家算 Casimir 力、算玻色弦的临界维数，用的也是它。所以真正该问的不是「等不等于」，而是：**这个等号到底在说什么？**
+但它也不是哪个营销号编出来的。它出现在[拉马努金](https://en.wikipedia.org/wiki/Srinivasa_Ramanujan) 1913 年写给[哈代](https://en.wikipedia.org/wiki/G._H._Hardy)的信里；物理学家算[卡西米尔力](https://en.wikipedia.org/wiki/Casimir_effect)、算[玻色弦](https://en.wikipedia.org/wiki/Bosonic_string_theory)的临界维数，用的也是它。所以真正该问的不是「等不等于」，而是：**这个等号到底在说什么？**
 
-这篇文章走一条朴素的路：不用复分析，只用**一条阶梯、一族多项式和一个约定**，把 $-\dfrac{1}{12}$ 从部分和里读出来。读完你会知道它从哪一步来，那一步为什么是个「约定」，以及这个约定为什么值得信。（黎曼 $\zeta$ 函数只在文末作为旁证提一句，推导里一次都没用。）
+这篇文章走一条朴素的路：不用复分析，只用**一条阶梯、一族多项式和一个约定**，把 $-\dfrac{1}{12}$ 从部分和里读出来。读完你会知道它从哪一步来，那一步为什么是个「约定」，以及这个约定为什么值得信。（[黎曼 ζ 函数](/wiki/math/黎曼ζ函数)只在文末作为旁证提一句，推导里一次都没用。）
 
 <!-- truncate -->
 
 ## 一、先说清楚：这不是一个普通的等号
 
-普通意义下 $1+2+3+\cdots$ 没有和。所以问题应该改写成：能不能定义一种合理的「求和法」，给这个级数分配一个有限的数，而这个数恰好是 $-\dfrac{1}{12}$？
+普通意义下 $1+2+3+\cdots$ 没有和。所以问题应该改写成：能不能定义一种合理的「[求和法](https://en.wikipedia.org/wiki/Divergent_series)」，给这个级数分配一个有限的数，而这个数恰好是 $-\dfrac{1}{12}$？
 
 先看看「合理」不能要求什么。把求和法记作 $V$，两个很自然的要求是：
 
@@ -38,7 +38,7 @@ $$
 2. $(2,3,4,5,\dots)-(1,2,3,4,\dots)=(1,1,1,1,\dots)$，由线性， $V(1,1,1,\dots)=(S-1)-S=-1$。
 3. 再对 $(1,1,1,\dots)$ 用稳定性：去掉首项剩下的还是 $(1,1,1,\dots)$，所以 $-1=1+(-1)=0$。矛盾。
 
-所以：**任何能给出有限值的求和法，必须放弃线性或稳定之一。** Cesàro 求和、Abel 求和两条都满足，因此它们碰到 $1+2+3+\cdots$ 只能得到 $+\infty$——它们擅长的是振荡发散，比如 $1-1+1-\cdots=\frac12$。
+所以：**任何能给出有限值的求和法，必须放弃线性或稳定之一。** [切萨罗求和](https://en.wikipedia.org/wiki/Ces%C3%A0ro_summation)、[阿贝尔求和](https://en.wikipedia.org/wiki/Abel_summation)两条都满足，因此它们碰到 $1+2+3+\cdots$ 只能得到 $+\infty$——它们擅长的是振荡发散，比如 $1-1+1-\cdots=\frac12$。
 
 > **顺带拆穿网上最流行的那个推导**：先设 $S_1=1-2+3-4+\cdots=\frac14$，再算 $S-S_1=4+8+12+\cdots=4S$，得 $S=-\frac1{12}$。漏洞在第二步：逐项相减得到的是 $0+4+0+8+0+12+\cdots$，要把中间的 $0$ 删掉才能写成 $4S$。「删掉（或插入）零」既不是线性、也不是稳定，是一条没有来由的额外规则。
 
@@ -82,7 +82,7 @@ $$
 
 注意这条曲线是**穿过**台阶的：在台阶下面亏掉一块、在上面多出一块，两块面积正好抵消。
 
-**③ 连续最小二乘。** 在 $[0,N]$ 上让 $\int (S-q)^2dx$ 最小（ $q$ 取二次多项式），当 $N\to\infty$ 时，解趋向 $\dfrac{x^2}{2}-\dfrac13$，常数项 $-\dfrac13$。（数值验证： $N=160$ 时拟合出的常数项是 $-0.33332$，一次项系数约 $0.0125$，且随 $N$ 增大趋于 $0$。）
+**③ 连续[最小二乘](https://en.wikipedia.org/wiki/Least_squares)。** 在 $[0,N]$ 上让 $\int (S-q)^2dx$ 最小（ $q$ 取二次多项式），当 $N\to\infty$ 时，解趋向 $\dfrac{x^2}{2}-\dfrac13$，常数项 $-\dfrac13$。（数值验证： $N=160$ 时拟合出的常数项是 $-0.33332$，一次项系数约 $0.0125$，且随 $N$ 增大趋于 $0$。）
 
 三种做法、三个常数： $0$、 $-\dfrac16$、 $-\dfrac13$。**同一条阶梯，换一个规则就换一个数**。「拿多项式去拟合一下」这种说法本身，不构成任何论证。
 
@@ -132,7 +132,7 @@ $$
 1+2+\cdots+N=\bigl[F(N+1)+C\bigr]-\Bigl[\frac1{12}+C\Bigr],
 $$
 
-「常数部分」就变成了 $-\dfrac1{12}-C$，可以是任何数。比如取 $C=-\dfrac1{12}$，让 $F(1)=0$，就得到「 $1+2+3+\cdots=0$ 」——这正是第二节 Faulhaber 闭式的读法。
+「常数部分」就变成了 $-\dfrac1{12}-C$，可以是任何数。比如取 $C=-\dfrac1{12}$，让 $F(1)=0$，就得到「 $1+2+3+\cdots=0$ 」——这正是第二节福尔哈伯闭式的读法。
 
 所以，**要读出一个确定的数，必须约定「增长的那一项里不偷偷带着常数」**。怎么衡量「带不带常数」？最自然的尺子是平均值：我们约定取 $F$ 在 $[0,1]$ 上平均值为零的那一个原函数。直接验证：
 
@@ -146,7 +146,7 @@ $$
 
 ## 五、一次做完所有的 $n$：伯努利多项式
 
-上面只做了 $1+2+3+\cdots$。同样的办法对 $1^n+2^n+3^n+\cdots$ 也成立——只需要把「直线 $t-\frac12$」换成一族多项式。这族多项式叫**伯努利多项式** $B_j(x)$，由三条定则唯一确定：
+上面只做了 $1+2+3+\cdots$。同样的办法对 $1^n+2^n+3^n+\cdots$ 也成立——只需要把「直线 $t-\frac12$」换成一族多项式。这族多项式叫**[伯努利多项式](https://en.wikipedia.org/wiki/Bernoulli_polynomials)** $B_j(x)$，由三条定则唯一确定：
 
 1. $B_0(x)=1$；
 2. $B_m'(x)=m\,B_{m-1}(x)$；
@@ -176,13 +176,13 @@ $$
 1^n+2^n+\cdots+N^n=\int_1^{N+1}B_n(t)\,dt=\frac{B_{n+1}(N+1)}{n+1}-\frac{B_{n+1}(1)}{n+1}.
 $$
 
-这就是 Faulhaber 求和公式，几乎是白送的。它同样是「依赖 $N$ 的一项 + 一个常数」，丢掉前者，剩下的常数是
+这就是福尔哈伯求和公式，几乎是白送的。它同样是「依赖 $N$ 的一项 + 一个常数」，丢掉前者，剩下的常数是
 
 $$
 \boxed{\;1^n+2^n+3^n+\cdots\;\longmapsto\;-\frac{B_{n+1}(1)}{n+1}\;}
 $$
 
-用 $B_{n+1}(1)=\tfrac12,\ \tfrac16,\ 0,\ -\tfrac1{30},\ 0,\ \tfrac1{42}$（ $n=0,1,\dots,5$ ，其中 $B_5,B_6$ 取自伯努利数）算出：
+用 $B_{n+1}(1)=\tfrac12,\ \tfrac16,\ 0,\ -\tfrac1{30},\ 0,\ \tfrac1{42}$（ $n=0,1,\dots,5$ ，其中 $B_5,B_6$ 取自[伯努利数](https://en.wikipedia.org/wiki/Bernoulli_number)）算出：
 
 | 级数 | 读出的常数 |
 |---|---|
@@ -207,7 +207,7 @@ $$
 
 $\varepsilon\to0$ 时 $\dfrac1{\varepsilon^2}$ 炸掉，这是「增长」；剩下的有限部分是 $-\dfrac1{12}$。（实测： $\varepsilon=0.002$ 时，减掉 $\dfrac1{\varepsilon^2}$ 之后的余项是 $-0.0833333167$。）
 
-更重要的是，这个有限部分**与截断函数的形状无关**。把 $e^{-\varepsilon n}$ 换成任何光滑、衰减很快的 $\eta(\varepsilon n)$（ $\eta(0)=1$），Euler–Maclaurin 公式告诉我们
+更重要的是，这个有限部分**与截断函数的形状无关**。把 $e^{-\varepsilon n}$ 换成任何光滑、衰减很快的 $\eta(\varepsilon n)$（ $\eta(0)=1$），[欧拉-麦克劳林求和公式](https://en.wikipedia.org/wiki/Euler%E2%80%93Maclaurin_formula)告诉我们
 
 $$
 \sum_{k\ge1}g(k)=\int_0^\infty g\,dx-\frac{g(0)}2-\frac{g'(0)}{12}+\frac{g'''(0)}{720}-\cdots,
@@ -219,7 +219,7 @@ $$
 
 对 $g(x)=x^n$ 用同一个公式，下端各项加起来恰好是 $-\dfrac{B_{n+1}(1)}{n+1}$：比如 $n=0$ 得 $-\frac12$， $n=3$ 得 $\frac{6}{720}=\frac1{120}$， $n=5$ 得 $-\frac{120}{30240}=-\frac1{252}$——与上一节那张表逐项一致。
 
-也就是说：**上一节「丢掉增长项」读出的常数，就是 Euler–Maclaurin 里的下端修正；而下端修正又恰好是任何平滑截断的有限部分。** 两条互不依赖的路线，落在同一个数上。
+也就是说：**上一节「丢掉增长项」读出的常数，就是欧拉-麦克劳林公式里的下端修正；而下端修正又恰好是任何平滑截断的有限部分。** 两条互不依赖的路线，落在同一个数上。
 
 回到第一节：这并不矛盾，因为截断法不稳定。验证一下——对 $1+1+1+\cdots$ 做指数截断， $\sum e^{-\varepsilon n}=\dfrac1\varepsilon-\dfrac12+\cdots$，有限部分是 $-\dfrac12$，而稳定性要求的是 $-1$。对 $1+2+3+\cdots$ 去掉首项再重新编号，截断给出 $\sum_{n\ge1}(n+1)e^{-\varepsilon n}$ 的有限部分 $-\dfrac1{12}-\dfrac12=-\dfrac7{12}$，而稳定性要求 $-\dfrac1{12}-1=-\dfrac{13}{12}$。对不上，说明它放弃的是稳定性——正如定理所预言的。
 
@@ -247,9 +247,9 @@ $1+2+4+8+\cdots=-1$ 这个结果，有好几条互不相干的路线都能到达
 
 **a) 自相似。** 设 $S=1+2+4+\cdots$。去掉首项（稳定性）， $S=1+(2+4+8+\cdots)$；而 $2+4+8+\cdots=2S$（线性）。于是 $S=1+2S$，即 $S=-1$。注意这和第一节并不冲突：那里去掉首项后得靠 $(1,1,1,\dots)$ 补，而 $(1,1,1,\dots)$ 去掉首项后又原样复制自己，推出 $0=1$；这里去掉首项等效于**乘以 2**，方程 $S=1+2S$ 自洽，解唯一。
 
-**b) 等比级数公式。** 对 $|q|<1$ 有 $\sum_{k\ge0}q^k=\dfrac1{1-q}$。右端在 $q=2$ 处完全正常，取值 $-1$。
+**b) [等比级数](https://en.wikipedia.org/wiki/Geometric_series)公式。** 对 $|q|<1$ 有 $\sum_{k\ge0}q^k=\dfrac1{1-q}$。右端在 $q=2$ 处完全正常，取值 $-1$。
 
-**c) 换度量。** 在 $2$ 进数里 $|2^k|_2=2^{-k}\to0$，所以这个级数**真的收敛**，和为 $\dfrac1{1-2}=-1$。这条最值得留意：它不是任何正则化，是货真价实的收敛，只不过「大小」的度量不是绝对值。而 $1+2+3+\cdots$ 在任何 $p$ 进度量下都发散（总有项的 $p$ 进绝对值等于 1，不趋于零），所以那边没有这条退路。
+**c) 换度量。** 在 [2 进数](https://en.wikipedia.org/wiki/P-adic_number)里 $|2^k|_2=2^{-k}\to0$，所以这个级数**真的收敛**，和为 $\dfrac1{1-2}=-1$。这条最值得留意：它不是任何正则化，是货真价实的收敛，只不过「大小」的度量不是绝对值。而 $1+2+3+\cdots$ 在任何 $p$ 进度量下都发散（总有项的 $p$ 进绝对值等于 1，不趋于零），所以那边没有这条退路。
 
 **d) 平滑截断——这条要小心。** $\sum_{k\ge0}2^ke^{-\varepsilon k}=\dfrac1{1-2e^{-\varepsilon}}$ 只在 $\varepsilon>\ln2$ 时收敛，没有「$\varepsilon\to0$」的窗口。不过把右端延拓到 $\varepsilon=0$，仍然得到 $-1$。
 
@@ -266,7 +266,7 @@ $1+2+4+8+\cdots=-1$ 这个结果，有好几条互不相干的路线都能到达
 
 ## 八、旁证：黎曼 $\zeta$ 函数
 
-最后提一句，当作检验：$\zeta(s)=\sum n^{-s}$ 只在 $\operatorname{Re}s>1$ 收敛，但它有唯一的解析延拓。延拓后在 $s=-n$ 处的值恰好是 $-\dfrac{B_{n+1}(1)}{n+1}$——也就是第五节那张表：$\zeta(0)=-\frac12$， $\zeta(-1)=-\frac1{12}$， $\zeta(-2)=0$， $\zeta(-3)=\frac1{120}$， $\zeta(-4)=0$， $\zeta(-5)=-\frac1{252}$。
+最后提一句，当作检验：$\zeta(s)=\sum n^{-s}$ 只在 $\operatorname{Re}s>1$ 收敛，但它有唯一的[解析延拓](https://en.wikipedia.org/wiki/Analytic_continuation)。延拓后在 $s=-n$ 处的值恰好是 $-\dfrac{B_{n+1}(1)}{n+1}$——也就是第五节那张表：$\zeta(0)=-\frac12$， $\zeta(-1)=-\frac1{12}$， $\zeta(-2)=0$， $\zeta(-3)=\frac1{120}$， $\zeta(-4)=0$， $\zeta(-5)=-\frac1{252}$。
 
 这是完全不同的数学工具给出的同一列数；它是旁证，不是本文推导的一部分。
 
@@ -281,12 +281,17 @@ $1+2+4+8+\cdots=-1$ 这个结果，有好几条互不相干的路线都能到达
 
 画成一幅图就是：**阶梯的角点，全部落在同一条伯努利抛物线正下方 $\dfrac1{12}$ 处。** 这个落差，就是等号右边那个数。
 
+## 参见
+
+- [黎曼 ζ 函数](/wiki/math/黎曼ζ函数)
+- [黎曼猜想](/wiki/math/黎曼猜想)
+
 ---
 
 **参考**
 
-- Wikipedia, *1 + 2 + 3 + 4 + ⋯*（Ramanujan 求和、发散级数的稳定性反例）
-- Wikipedia, *Faulhaber's formula* / *Bernoulli polynomials* / *Euler–Maclaurin formula*
-- Wikipedia, *Geometric series* / *p-adic number*（$\mathbb{Q}_2$ 中 $1+2+4+\cdots=-1$）
-- Hardy, *Divergent Series*（1949），求和法的相容性
-- Terence Tao, *The Euler–Maclaurin formula, Bernoulli numbers, the zeta function, and real-variable analytic continuation*（平滑截断与有限部分）
+- Wikipedia, [*1 + 2 + 3 + 4 + ⋯*](https://en.wikipedia.org/wiki/1_%2B_2_%2B_3_%2B_4_%2B_%E2%8B%AF)（拉马努金求和、发散级数的稳定性反例）
+- Wikipedia, [*Faulhaber's formula*](https://en.wikipedia.org/wiki/Faulhaber%27s_formula) / [*Bernoulli polynomials*](https://en.wikipedia.org/wiki/Bernoulli_polynomials) / [*Euler–Maclaurin formula*](https://en.wikipedia.org/wiki/Euler%E2%80%93Maclaurin_formula)
+- Wikipedia, [*Geometric series*](https://en.wikipedia.org/wiki/Geometric_series) / [*p-adic number*](https://en.wikipedia.org/wiki/P-adic_number)（$\mathbb{Q}_2$ 中 $1+2+4+\cdots=-1$）
+- [哈代](https://en.wikipedia.org/wiki/G._H._Hardy), *Divergent Series*（1949），求和法的相容性
+- [陶哲轩](https://en.wikipedia.org/wiki/Terence_Tao), *The Euler–Maclaurin formula, Bernoulli numbers, the zeta function, and real-variable analytic continuation*（[原文](https://terrytao.wordpress.com/2010/04/10/the-euler-maclaurin-formula-bernoulli-numbers-the-zeta-function-and-real-variable-analytic-continuation/)）
