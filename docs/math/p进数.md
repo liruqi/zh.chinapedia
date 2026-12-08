@@ -27,7 +27,7 @@ $$
 
 $p$ 进数最早由 [Kurt Hensel](https://en.wikipedia.org/wiki/Kurt_Hensel) 于 1897 年描述；不过事后看来，[Ernst Kummer](https://en.wikipedia.org/wiki/Ernst_Kummer) 早期的一些工作可解释为隐含地使用了 $p$ 进数。
 
-对每个素数 $p$，$p$ 进数构成一个[域](./域（数学）.md)。$p$ 进数的定义可推广到 $p$ 不是素数的情形。然而当 $p$ 是素数 $q$ 的[幂](https://en.wikipedia.org/wiki/Prime_power)时，这些推广的 $p$ 进数可与 $q$ 进数等同；否则推广的 $p$ 进数不构成域。因此文献中很少遇到这类推广。
+对每个素数 $p$，$p$ 进数构成一个[域](./域（数学）.md)。$p$ 进数的定义可推广到 $p$ 不是素数的情形。然而当 $p$ 是素数 $q$ 的[幂](./素数幂.md)时，这些推广的 $p$ 进数可与 $q$ 进数等同；否则推广的 $p$ 进数不构成域。因此文献中很少遇到这类推广。
 
 ## 动机
 
@@ -160,7 +160,7 @@ $p$ 进数也可定义为等价类，方式类似于把实数定义为[柯西序
 
 > 每个非零有理数 $r$ 都可写成 $r=p^v\frac{m}{n}$，其中 $v,m,n$ 为整数，且 $m,n$ 都不被 $p$ 整除。
 
-指数 $v$ 由 $r$ 唯一确定，称为 $r$ 的 **$p$ 进赋值**，记作 $v_p(r)$。该引理的证明直接来自[算术基本定理](https://en.wikipedia.org/wiki/Fundamental_theorem_of_arithmetic)。
+指数 $v$ 由 $r$ 唯一确定，称为 $r$ 的 **$p$ 进赋值**，记作 $v_p(r)$。该引理的证明直接来自[算术基本定理](./算术基本定理.md)。
 
 **$p$ 进级数**是如下形式的[形式洛朗级数](https://en.wikipedia.org/wiki/Formal_Laurent_series)：
 
@@ -267,7 +267,7 @@ $$
 
 整数 $a$ 可作为[模乘法逆元](https://en.wikipedia.org/wiki/Modular_multiplicative_inverse)算出：$a=nd^{-1}\bmod p$。因此把 $r$ 写成这种形式总是可能的，且表示唯一。
 
-有理数的 $p$ 进展开最终是[周期的](https://en.wikipedia.org/wiki/Periodic_function)。[反之](https://en.wikipedia.org/wiki/Converse_%28logic%29)，级数 $\sum_{i=k}^\infty a_ip^i$（$0\le a_i<p$）对 $p$ 进绝对值收敛到有理数[当且仅当](https://en.wikipedia.org/wiki/If_and_only_if)它最终周期；此时该级数就是那个有理数的 $p$ 进展开。其[证明](https://en.wikipedia.org/wiki/Mathematical_proof)类似于[循环小数](https://en.wikipedia.org/wiki/Repeating_decimal)的相应结论。
+有理数的 $p$ 进展开最终是[周期的](./周期函数.md)。[反之](https://en.wikipedia.org/wiki/Converse_%28logic%29)，级数 $\sum_{i=k}^\infty a_ip^i$（$0\le a_i<p$）对 $p$ 进绝对值收敛到有理数[当且仅当](./当且仅当.md)它最终周期；此时该级数就是那个有理数的 $p$ 进展开。其[证明](https://en.wikipedia.org/wiki/Mathematical_proof)类似于[循环小数](https://en.wikipedia.org/wiki/Repeating_decimal)的相应结论。
 
 ### 例子
 
@@ -317,11 +317,11 @@ $$
 
 每个[整数](https://en.wikipedia.org/wiki/Integer)都是 $p$ 进整数（包括零，因为 $0<\infty$）。形如 $\frac{n}{d}p^k$（$d$ 与 $p$ [互质](./互质.md)、$k\ge 0$）的有理数也是 $p$ 进整数（因为 $d$ 对每个 $e$ 都有模 $p^e$ 的逆）。
 
-$p$ 进整数构成一个[交换环](https://en.wikipedia.org/wiki/Commutative_ring)，记作 $\mathbb{Z}_p$ 或 $\mathbf{Z}_p$，具有下列性质：
+$p$ 进整数构成一个[交换环](./交换环.md)，记作 $\mathbb{Z}_p$ 或 $\mathbf{Z}_p$，具有下列性质：
 
 * 它是[整环](https://en.wikipedia.org/wiki/Integral_domain)，因为它是域的子环，也因为两个非零 $p$ 进级数之积的级数表示的首项是二者首项之积。
 * $\mathbb{Z}_p$ 的[单位](https://en.wikipedia.org/wiki/Unit_%28ring_theory%29)（可逆元）是赋值为零的 $p$ 进数。
-* 它是[主理想整环](https://en.wikipedia.org/wiki/Principal_ideal_domain)，每个[理想](https://en.wikipedia.org/wiki/Ideal_%28ring_theory%29)由 $p$ 的某个幂生成。
+* 它是[主理想整环](./主理想整环.md)，每个[理想](https://en.wikipedia.org/wiki/Ideal_%28ring_theory%29)由 $p$ 的某个幂生成。
 * 它是 [Krull 维数](https://en.wikipedia.org/wiki/Krull_dimension)为 $1$ 的[局部环](https://en.wikipedia.org/wiki/Local_ring)，其唯一的[素理想](https://en.wikipedia.org/wiki/Prime_ideal)是零理想与由 $p$ 生成的理想（唯一的[极大理想](https://en.wikipedia.org/wiki/Maximal_ideal)）。
 * 它是[离散赋值环](https://en.wikipedia.org/wiki/Discrete_valuation_ring)，这可从前述性质推出。
 * 它是局部环 $\mathbb{Z}_{(p)}=\bigl\{\frac{n}{d}\bigm| n,d\in\mathbb{Z},\,d\notin p\mathbb{Z}\bigr\}$ 的[完备化](https://en.wikipedia.org/wiki/Completion_of_a_ring)，而 $\mathbb{Z}_{(p)}$ 是 $\mathbb{Z}$ 在素理想 $p\mathbb{Z}$ 处的[局部化](https://en.wikipedia.org/wiki/Localization_%28commutative_algebra%29)。
@@ -402,7 +402,7 @@ $$
 
 域 $\mathbb{C}_p$ 与 $\mathbb{C}$ 同构，故可把 $\mathbb{C}_p$ 看作赋以奇特度量的 $\mathbb{C}$。这种域同构的存在性证明依赖于[选择公理](https://en.wikipedia.org/wiki/Axiom_of_choice)，且不给出该同构的显式例子（即它不是[构造性](https://en.wikipedia.org/wiki/Constructive_proof)的）。
 
-若 $K$ 是 $\mathbb{Q}_p$ 的任何有限 [Galois 扩张](https://en.wikipedia.org/wiki/Galois_extension)，则[伽罗瓦群](https://en.wikipedia.org/wiki/Galois_group) $\operatorname{Gal}(K/\mathbb{Q}_p)$ 是[可解群](https://en.wikipedia.org/wiki/Solvable_group)。于是[绝对伽罗瓦群](https://en.wikipedia.org/wiki/Absolute_Galois_group) $\operatorname{Gal}\bigl(\overline{\mathbb{Q}_p}/\mathbb{Q}_p\bigr)$ 是[预可解](https://en.wikipedia.org/wiki/Prosolvable)的。
+若 $K$ 是 $\mathbb{Q}_p$ 的任何有限 [Galois 扩张](https://en.wikipedia.org/wiki/Galois_extension)，则[伽罗瓦群](./伽罗瓦群.md) $\operatorname{Gal}(K/\mathbb{Q}_p)$ 是[可解群](https://en.wikipedia.org/wiki/Solvable_group)。于是[绝对伽罗瓦群](https://en.wikipedia.org/wiki/Absolute_Galois_group) $\operatorname{Gal}\bigl(\overline{\mathbb{Q}_p}/\mathbb{Q}_p\bigr)$ 是[预可解](https://en.wikipedia.org/wiki/Prosolvable)的。
 
 ## 乘法群
 
@@ -412,7 +412,7 @@ $$
 
 ## 局部–整体原理
 
-[Helmut Hasse](https://en.wikipedia.org/wiki/Helmut_Hasse) 的[局部–整体原理](https://en.wikipedia.org/wiki/Hasse_principle)对某方程成立，指该方程在有理数上可解[当且仅当](https://en.wikipedia.org/wiki/If_and_only_if)它在实数上以及在每个素数 $p$ 的 $p$ 进数上都可解。例如该原理对[二次型](https://en.wikipedia.org/wiki/Quadratic_form)给出的方程成立，但对多变量的高次多项式不成立。
+[Helmut Hasse](https://en.wikipedia.org/wiki/Helmut_Hasse) 的[局部–整体原理](./哈塞原则.md)对某方程成立，指该方程在有理数上可解[当且仅当](./当且仅当.md)它在实数上以及在每个素数 $p$ 的 $p$ 进数上都可解。例如该原理对[二次型](https://en.wikipedia.org/wiki/Quadratic_form)给出的方程成立，但对多变量的高次多项式不成立。
 
 ## 应用
 
@@ -422,13 +422,13 @@ $p$ 进数出现在数学的若干领域以及物理学中。
 
 与分别研究实数和复数上函数的经典[实分析](https://en.wikipedia.org/wiki/Real_analysis)和[复分析](./复分析.md)类似，**$p$ 进分析**研究 $p$ 进数上的函数。$p$ 进数上复值数值函数的理论属于[局部紧群](https://en.wikipedia.org/wiki/Locally_compact_group)理论（[抽象调和分析](https://en.wikipedia.org/wiki/Abstract_harmonic_analysis)）的一部分。$p$ 进分析通常取的含义是：感兴趣空间上 $p$ 进值函数的理论。
 
-$p$ 进分析的应用主要在数论中，在[丢番图几何](https://en.wikipedia.org/wiki/Diophantine_geometry)与[丢番图逼近](https://en.wikipedia.org/wiki/Diophantine_approximation)中有重要地位。某些应用还需要发展 $p$ 进[泛函分析](https://en.wikipedia.org/wiki/Functional_analysis)与[谱理论](https://en.wikipedia.org/wiki/Spectral_theory)。在许多方面 $p$ 进分析不如[经典分析](https://en.wikipedia.org/wiki/Classical_analysis)精细，因为[超度量不等式](https://en.wikipedia.org/wiki/Ultrametric_inequality)意味着例如 $p$ 进数[无穷级数](https://en.wikipedia.org/wiki/Infinite_series)的收敛判定要简单得多。$p$ 进域上的[拓扑向量空间](https://en.wikipedia.org/wiki/Topological_vector_space)表现出独特特征；例如与[凸性](https://en.wikipedia.org/wiki/Convex_set)及 [Hahn–Banach 定理](https://en.wikipedia.org/wiki/Hahn%E2%80%93Banach_theorem)相关的方面都有所不同。
+$p$ 进分析的应用主要在数论中，在[丢番图几何](https://en.wikipedia.org/wiki/Diophantine_geometry)与[丢番图逼近](https://en.wikipedia.org/wiki/Diophantine_approximation)中有重要地位。某些应用还需要发展 $p$ 进[泛函分析](./泛函分析.md)与[谱理论](./谱理论.md)。在许多方面 $p$ 进分析不如[经典分析](https://en.wikipedia.org/wiki/Classical_analysis)精细，因为[超度量不等式](https://en.wikipedia.org/wiki/Ultrametric_inequality)意味着例如 $p$ 进数[无穷级数](https://en.wikipedia.org/wiki/Infinite_series)的收敛判定要简单得多。$p$ 进域上的[拓扑向量空间](https://en.wikipedia.org/wiki/Topological_vector_space)表现出独特特征；例如与[凸性](https://en.wikipedia.org/wiki/Convex_set)及 [Hahn–Banach 定理](https://en.wikipedia.org/wiki/Hahn%E2%80%93Banach_theorem)相关的方面都有所不同。
 
 $p$ 进分析的两个重要概念是 [Mahler 定理](https://en.wikipedia.org/wiki/Mahler%27s_theorem)（用多项式刻画每个连续 $p$ 进函数）与 [Volkenborn 积分](https://en.wikipedia.org/wiki/Volkenborn_integral)（为 $p$ 进函数提供一种[积分](https://en.wikipedia.org/wiki/Integral)方法）。
 
 ### Hodge 理论
 
-**$p$ 进 Hodge 理论**提供了对特征 $0$ 且剩余特征为 $p$ 的[局部域](https://en.wikipedia.org/wiki/Local_field)（如 $\mathbb{Q}_p$）的 [$p$ 进 Galois 表示](https://en.wikipedia.org/wiki/Galois_representation)进行分类与研究的方法。该理论肇始于 [Jean-Pierre Serre](https://en.wikipedia.org/wiki/Jean-Pierre_Serre) 与 [John Tate](https://en.wikipedia.org/wiki/John_Tate_%28mathematician%29) 对[阿贝尔簇](https://en.wikipedia.org/wiki/Abelian_variety)的 [Tate 模](https://en.wikipedia.org/wiki/Tate_module)以及 [Hodge–Tate 表示](https://en.wikipedia.org/wiki/Hodge%E2%80%93Tate_representation)概念的研究。Hodge–Tate 表示与 $p$ 进[上同调](https://en.wikipedia.org/wiki/Cohomology)理论的某些分解相关（类比于 [Hodge 分解](https://en.wikipedia.org/wiki/Hodge_decomposition)），"$p$ 进 Hodge 理论"之名由此而来。后续发展受到由[簇](https://en.wikipedia.org/wiki/Algebraic_variety)的[étale 上同调](https://en.wikipedia.org/wiki/%C3%89tale_cohomology)产生的 $p$ 进 Galois 表示之性质的启发。[Jean-Marc Fontaine](https://en.wikipedia.org/wiki/Jean-Marc_Fontaine) 引入了该领域的许多基本概念。
+**$p$ 进 Hodge 理论**提供了对特征 $0$ 且剩余特征为 $p$ 的[局部域](https://en.wikipedia.org/wiki/Local_field)（如 $\mathbb{Q}_p$）的 [$p$ 进 Galois 表示](./伽罗瓦表示.md)进行分类与研究的方法。该理论肇始于 [Jean-Pierre Serre](https://en.wikipedia.org/wiki/Jean-Pierre_Serre) 与 [John Tate](https://en.wikipedia.org/wiki/John_Tate_%28mathematician%29) 对[阿贝尔簇](https://en.wikipedia.org/wiki/Abelian_variety)的 [Tate 模](https://en.wikipedia.org/wiki/Tate_module)以及 [Hodge–Tate 表示](https://en.wikipedia.org/wiki/Hodge%E2%80%93Tate_representation)概念的研究。Hodge–Tate 表示与 $p$ 进[上同调](https://en.wikipedia.org/wiki/Cohomology)理论的某些分解相关（类比于 [Hodge 分解](https://en.wikipedia.org/wiki/Hodge_decomposition)），"$p$ 进 Hodge 理论"之名由此而来。后续发展受到由[簇](./代数簇.md)的[étale 上同调](https://en.wikipedia.org/wiki/%C3%89tale_cohomology)产生的 $p$ 进 Galois 表示之性质的启发。[Jean-Marc Fontaine](https://en.wikipedia.org/wiki/Jean-Marc_Fontaine) 引入了该领域的许多基本概念。
 
 ### Teichmüller 理论
 
@@ -442,17 +442,17 @@ $p$ 进分析的两个重要概念是 [Mahler 定理](https://en.wikipedia.org/w
 
 实数与 $p$ 进数都是有理数的完备化；也可以类似地完备化其它域，例如一般的[代数数域](./代数数域.md)。下面加以描述。
 
-设 $D$ 是[戴德金整环](https://en.wikipedia.org/wiki/Dedekind_domain)，$E$ 是其[分式域](https://en.wikipedia.org/wiki/Field_of_fractions)。取 $D$ 的一个非零[素理想](https://en.wikipedia.org/wiki/Prime_ideal) $P$。若 $x$ 是 $E$ 的非零元，则 $xD$ 是[分式理想](https://en.wikipedia.org/wiki/Fractional_ideal)，可唯一分解为 $D$ 的非零素理想的正负幂之积。因此把该分解中 $P$ 的指数记作 $\operatorname{ord}_P(x)$，就得到一个良定义的离散赋值；对任何大于 $1$ 的数 $c$，可令
+设 $D$ 是[戴德金整环](https://en.wikipedia.org/wiki/Dedekind_domain)，$E$ 是其[分式域](https://en.wikipedia.org/wiki/Field_of_fractions)。取 $D$ 的一个非零[素理想](https://en.wikipedia.org/wiki/Prime_ideal) $P$。若 $x$ 是 $E$ 的非零元，则 $xD$ 是[分式理想](./整理想.md)，可唯一分解为 $D$ 的非零素理想的正负幂之积。因此把该分解中 $P$ 的指数记作 $\operatorname{ord}_P(x)$，就得到一个良定义的离散赋值；对任何大于 $1$ 的数 $c$，可令
 
 $$
 |x|_P=c^{-\operatorname{ord}_P(x)} .
 $$
 
-关于该绝对值 $|\cdot|_P$ 完备化得到域 $E_P$，即 $p$ 进数域在这一情境下的恰当推广。选择 $c$ 不影响完备化（不同选择给出相同的柯西序列概念，从而相同的完备化）。当[剩余域](https://en.wikipedia.org/wiki/Residue_field) $D/P$ 有限时，取 $c$ 为 $D/P$ 的大小较为方便。
+关于该绝对值 $|\cdot|_P$ 完备化得到域 $E_P$，即 $p$ 进数域在这一情境下的恰当推广。选择 $c$ 不影响完备化（不同选择给出相同的柯西序列概念，从而相同的完备化）。当[剩余域](./剩余域.md) $D/P$ 有限时，取 $c$ 为 $D/P$ 的大小较为方便。
 
-例如当 $E$ 是[数域](https://en.wikipedia.org/wiki/Number_field)、$D$ 是其[整数环](https://en.wikipedia.org/wiki/Ring_of_integers)时，[Ostrowski 定理](https://en.wikipedia.org/wiki/Ostrowski%27s_theorem)说 $E$ 上每个非平凡的[非阿基米德绝对值](https://en.wikipedia.org/wiki/Absolute_value_%28algebra%29)都形如某个 $|\cdot|_P$。$E$ 上其余的非平凡绝对值来自 $E$ 到实数或复数的不同嵌入（事实上，非阿基米德绝对值可看作 $E$ 到域 $\mathbb{C}_p'$ 的不同嵌入，从而把数域的全部非平凡绝对值置于同一框架之下）。
+例如当 $E$ 是[数域](https://en.wikipedia.org/wiki/Number_field)、$D$ 是其[整数环](./整数环.md)时，[Ostrowski 定理](https://en.wikipedia.org/wiki/Ostrowski%27s_theorem)说 $E$ 上每个非平凡的[非阿基米德绝对值](https://en.wikipedia.org/wiki/Absolute_value_%28algebra%29)都形如某个 $|\cdot|_P$。$E$ 上其余的非平凡绝对值来自 $E$ 到实数或复数的不同嵌入（事实上，非阿基米德绝对值可看作 $E$ 到域 $\mathbb{C}_p'$ 的不同嵌入，从而把数域的全部非平凡绝对值置于同一框架之下）。
 
-当 $E$ 是数域（或更一般地[整体域](https://en.wikipedia.org/wiki/Global_field)）时，常需同时跟踪上述所有完备化，它们被看作编码"局部"信息。这通过[阿代尔环](https://en.wikipedia.org/wiki/Adele_ring)与[伊代尔群](https://en.wikipedia.org/wiki/Idele_group)来实现。
+当 $E$ 是数域（或更一般地[整体域](https://en.wikipedia.org/wiki/Global_field)）时，常需同时跟踪上述所有完备化，它们被看作编码"局部"信息。这通过[阿代尔环](./阿代尔环.md)与[伊代尔群](./伊代尔.md)来实现。
 
 $p$ 进整数可推广为 [$p$ 进螺线管](https://en.wikipedia.org/wiki/Solenoid_%28mathematics%29#p-adic_solenoids) $\mathbb{T}_p$。存在从 $\mathbb{T}_p$ 到[圆群](https://en.wikipedia.org/wiki/Circle_group)的映射，其纤维是 $p$ 进整数 $\mathbb{Z}_p$；这类似于存在从 $\mathbb{R}$ 到圆的映射，其纤维是 $\mathbb{Z}$。
 
@@ -462,7 +462,7 @@ $$
 \widehat{\mathbb{Z}}=\prod_p\mathbb{Z}_p .
 $$
 
-$p$ 进整数只推广了模素数幂 $p^k$ 的情形，而有限整环推广了模*所有*自然数 $n$ 的情形。[中国剩余定理](https://en.wikipedia.org/wiki/Chinese_remainder_theorem)同样给出合数基下 $\mathbb{Z}_n$ 的结构：对任何至少有两个不同素因子的 $n$，$n$ 进整数环 $\mathbb{Z}_n$ 同构于 $\prod_{p\mid n}\mathbb{Z}_p$。
+$p$ 进整数只推广了模素数幂 $p^k$ 的情形，而有限整环推广了模*所有*自然数 $n$ 的情形。[中国剩余定理](./中国剩余定理.md)同样给出合数基下 $\mathbb{Z}_n$ 的结构：对任何至少有两个不同素因子的 $n$，$n$ 进整数环 $\mathbb{Z}_n$ 同构于 $\prod_{p\mid n}\mathbb{Z}_p$。
 
 ## 参见
 

@@ -7,7 +7,7 @@ title: 大O符号
 三处用法值得区分：
 
 * **计算机科学**：用 $O$ 按输入规模的增长速度给算法分类（时间、空间复杂度）；
-* **[解析数论](https://en.wikipedia.org/wiki/Analytic_number_theory)**：用 $O$ 表示算术函数增长的界，例如[素数定理](./素数定理.md)的余项 $\pi(x)=\operatorname{Li}(x)+O\!\left(xe^{-a\sqrt{\log x}}\right)$；
+* **[解析数论](./解析数论.md)**：用 $O$ 表示算术函数增长的界，例如[素数定理](./素数定理.md)的余项 $\pi(x)=\operatorname{Li}(x)+O\!\left(xe^{-a\sqrt{\log x}}\right)$；
 * **数学分析**：用 $O$ 表示截断幂级数时的误差量级。
 
 大 O 只给**上界**。与之配套的还有 $o$、$\sim$、$\Omega$、$\Theta$、$\omega$、$\ll$、$\gg$、$\asymp$ 等记号，分别描述不同类型的增长关系。 [^1]
@@ -91,7 +91,7 @@ $$
 * [兰道判据](./兰道判据.md)
 * [素数定理](./素数定理.md)
 * [切比雪夫函数](./切比雪夫函数.md)
-* [渐近分析](https://en.wikipedia.org/wiki/Asymptotic_analysis)
+* [渐近分析](./渐近公式.md)
 * [大 Θ 记号的复杂度分析](https://en.wikipedia.org/wiki/Big_O_notation#Related_asymptotic_notations)
 
 ## 参考文献

@@ -8,19 +8,19 @@ $$
 L(s,\chi)=\sum_{n\ge1}\frac{\chi(n)}{n^s}
 $$
 
-的函数，其中 $\chi$ 是一个[狄利克雷特征](https://en.wikipedia.org/wiki/Dirichlet_character)，$s$ 是实部大于 $1$ 的复变量。它是[狄利克雷级数](https://en.wikipedia.org/wiki/Dirichlet_series)的特例；由[解析延拓](https://en.wikipedia.org/wiki/Analytic_continuation)延拓到整个复平面后成为[亚纯函数](https://en.wikipedia.org/wiki/Meromorphic_function)，此时称为**狄利克雷 L 函数**（Dirichlet L-function）。 [^1]
+的函数，其中 $\chi$ 是一个[狄利克雷特征](./狄利克雷特征.md)，$s$ 是实部大于 $1$ 的复变量。它是[狄利克雷级数](./狄利克雷级数.md)的特例；由[解析延拓](./解析延拓.md)延拓到整个复平面后成为[亚纯函数](./亚纯函数.md)，此时称为**狄利克雷 L 函数**（Dirichlet L-function）。 [^1]
 
-这类函数由[狄利克雷](https://en.wikipedia.org/wiki/Peter_Gustav_Lejeune_Dirichlet)于 1837 年引入，用来证明[算术级数中的素数定理](https://en.wikipedia.org/wiki/Dirichlet%27s_theorem_on_arithmetic_progressions)。证明的关键一步是 $L(1,\chi)\ne0$；此外，若 $\chi$ 是主特征，相应的 L 函数在 $s=1$ 有[单极点](https://en.wikipedia.org/wiki/Simple_pole)，否则 L 函数是[整函数](https://en.wikipedia.org/wiki/Entire_function)。
+这类函数由[狄利克雷](https://en.wikipedia.org/wiki/Peter_Gustav_Lejeune_Dirichlet)于 1837 年引入，用来证明[算术级数中的素数定理](https://en.wikipedia.org/wiki/Dirichlet%27s_theorem_on_arithmetic_progressions)。证明的关键一步是 $L(1,\chi)\ne0$；此外，若 $\chi$ 是主特征，相应的 L 函数在 $s=1$ 有[单极点](https://en.wikipedia.org/wiki/Simple_pole)，否则 L 函数是[整函数](./整函数.md)。
 
 ## 欧拉乘积
 
-因为狄利克雷特征完全可乘，L 函数在绝对收敛半平面内有[欧拉乘积](https://en.wikipedia.org/wiki/Euler_product)：
+因为狄利克雷特征完全可乘，L 函数在绝对收敛半平面内有[欧拉乘积](./欧拉乘积.md)：
 
 $$
 L(s,\chi)=\prod_p\left(1-\chi(p)p^{-s}\right)^{-1},\qquad \operatorname{Re}s>1,
 $$
 
-乘积遍历全部[素数](https://en.wikipedia.org/wiki/Prime_number)。
+乘积遍历全部[素数](./素数.md)。
 
 ## 原特征
 
@@ -50,7 +50,7 @@ $$
 
 ## 函数方程
 
-狄利克雷 L 函数满足[函数方程](https://en.wikipedia.org/wiki/Functional_equation)，把 $L(s,\chi)$ 与 $L(1-s,\overline\chi)$ 联系起来，这也是解析延拓的途径。
+狄利克雷 L 函数满足[函数方程](./函数方程.md)，把 $L(s,\chi)$ 与 $L(1-s,\overline\chi)$ 联系起来，这也是解析延拓的途径。
 
 设 $\chi$ 是模 $q>1$ 的原特征，取 $\delta\in\{0,1\}$ 使 $\chi(-1)=(-1)^\delta$。则
 
@@ -58,7 +58,7 @@ $$
 L(s,\chi)=W(\chi)\,2^s\pi^{s-1}q^{1/2-s}\sin\left(\frac{\pi}{2}(s+\delta)\right)\Gamma(1-s)L(1-s,\overline\chi),
 $$
 
-其中 $\Gamma$ 为 [gamma 函数](https://en.wikipedia.org/wiki/Gamma_function)，
+其中 $\Gamma$ 为 [gamma 函数](./Γ函数.md)，
 
 $$
 W(\chi)=\frac{\tau(\chi)}{i^\delta\sqrt q},\qquad
@@ -79,7 +79,7 @@ $$
 \Lambda(s,\chi)=W(\chi)\,\Lambda(1-s,\overline\chi).
 $$
 
-这说明 $L(s,\chi)$ 与 $\Lambda(s,\chi)$ 都是 $s$ 的[整函数](https://en.wikipedia.org/wiki/Entire_function)（仍设 $\chi$ 为模 $q>1$ 的原特征）。若 $q=1$，则 $L(s,\chi)=\zeta(s)$ 在 $s=1$ 有极点。 [^2]
+这说明 $L(s,\chi)$ 与 $\Lambda(s,\chi)$ 都是 $s$ 的[整函数](./整函数.md)（仍设 $\chi$ 为模 $q>1$ 的原特征）。若 $q=1$，则 $L(s,\chi)=\zeta(s)$ 在 $s=1$ 有极点。 [^2]
 
 ## 零点
 
@@ -100,7 +100,7 @@ $$
 
 ## 与 Hurwitz ζ 函数的关系
 
-狄利克雷 L 函数可以写成有理点处 [Hurwitz ζ 函数](https://en.wikipedia.org/wiki/Hurwitz_zeta_function)的线性组合。固定 $k\ge1$，对模 $k$ 的特征 $\chi$，
+狄利克雷 L 函数可以写成有理点处 [Hurwitz ζ 函数](./赫尔维茨ζ函数.md)的线性组合。固定 $k\ge1$，对模 $k$ 的特征 $\chi$，
 
 $$
 L(s,\chi)=\sum_{n\ge1}\frac{\chi(n)}{n^s}=\frac{1}{k^s}\sum_{r=1}^{k}\chi(r)\,\zeta\left(s,\frac{r}{k}\right).
@@ -129,8 +129,8 @@ $$
 * [广义黎曼猜想](./广义黎曼猜想.md)
 * [西格尔零点](./西格尔零点.md)
 * [戴德金ζ函数](./戴德金ζ函数.md)
-* [狄利克雷特征](https://en.wikipedia.org/wiki/Dirichlet_character)
-* [狄利克雷级数](https://en.wikipedia.org/wiki/Dirichlet_series)
+* [狄利克雷特征](./狄利克雷特征.md)
+* [狄利克雷级数](./狄利克雷级数.md)
 
 ## 参考文献
 

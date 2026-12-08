@@ -2,11 +2,11 @@
 title: L函数
 ---
 
-**L 函数**（英语：L-function）是[复平面](https://en.wikipedia.org/wiki/Complex_plane)上的一类[亚纯函数](https://en.wikipedia.org/wiki/Meromorphic_function)，与 [ζ 函数](./黎曼ζ函数.md)共享一组基本性质，因而是 ζ 的推广。它在[解析数论](https://en.wikipedia.org/wiki/Analytic_number_theory)与相关领域中是最核心的研究对象之一：涉及 L 函数的两大猜想——[黎曼猜想](./黎曼猜想.md)及其[推广](./广义黎曼猜想.md)——都属数学中最著名的问题。 [^1]
+**L 函数**（英语：L-function）是[复平面](./复平面.md)上的一类[亚纯函数](./亚纯函数.md)，与 [ζ 函数](./黎曼ζ函数.md)共享一组基本性质，因而是 ζ 的推广。它在[解析数论](./解析数论.md)与相关领域中是最核心的研究对象之一：涉及 L 函数的两大猜想——[黎曼猜想](./黎曼猜想.md)及其[推广](./广义黎曼猜想.md)——都属数学中最著名的问题。 [^1]
 
 "L 函数"与"ζ 函数"两个词常被混用，因为二者的构造同源；但并非所有 ζ 函数都是 L 函数——例如[素数 ζ 函数](https://en.wikipedia.org/wiki/Prime_zeta_function)就不能延拓到整个复平面，因此不算。
 
-通常先在某个半平面上收敛、再经[解析延拓](https://en.wikipedia.org/wiki/Analytic_continuation)成为 L 函数的[狄利克雷级数](https://en.wikipedia.org/wiki/Dirichlet_series)，称为 **L 级数**。
+通常先在某个半平面上收敛、再经[解析延拓](./解析延拓.md)成为 L 函数的[狄利克雷级数](./狄利克雷级数.md)，称为 **L 级数**。
 
 ## 定义：Iwaniec–Kowalski 的公理
 
@@ -40,7 +40,7 @@ title: L函数
 
 ## 定义：Selberg 类
 
-[塞尔伯格](https://en.wikipedia.org/wiki/Atle_Selberg)在 1989 年给出了一个不依赖外部对象的定义：取全体狄利克雷级数的一个子集，要求其中元素满足绝对收敛、解析延拓、函数方程、拉马努金猜想与欧拉乘积。这个子集今天称为 [Selberg 类](https://en.wikipedia.org/wiki/Selberg_class)。
+[塞尔伯格](https://en.wikipedia.org/wiki/Atle_Selberg)在 1989 年给出了一个不依赖外部对象的定义：取全体狄利克雷级数的一个子集，要求其中元素满足绝对收敛、解析延拓、函数方程、拉马努金猜想与欧拉乘积。这个子集今天称为 [Selberg 类](./塞尔伯格类.md)。
 
 Selberg 类的动机是**大黎曼猜想**（Grand Riemann Hypothesis）：类中所有元素的解析延拓都没有实部大于 $1/2$ 的零点。取类中最简单的元素（$\mathbb{Q}$ 上的 ζ），这条猜想就退化为经典的黎曼猜想。
 
@@ -54,7 +54,7 @@ Selberg 类的动机是**大黎曼猜想**（Grand Riemann Hypothesis）：类�
 | [狄利克雷 L 函数](./狄利克雷L函数.md) | 狄利克雷特征 | $1$ | 1837，算术级数素数定理 |
 | [戴德金ζ函数](./戴德金ζ函数.md) | 数域 $K$ | $[K:\mathbb{Q}]$ | 戴德金 1871 |
 | Hecke L 函数 | Hecke 特征 | $[K:\mathbb{Q}]$ | 赫克 1917，含函数方程 |
-| [Artin L 函数](https://en.wikipedia.org/wiki/Artin_L-function) | Galois 表示 | $\deg\rho$ | 阿廷 1923 |
+| [Artin L 函数](./阿廷L函数.md) | Galois 表示 | $\deg\rho$ | 阿廷 1923 |
 | 椭圆曲线 L 函数 | 椭圆曲线 $E/\mathbb{Q}$ | $2$ | BSD 猜想的对象 |
 | 自守 L 函数 | 自守表示 | 变化 | Langlands 纲领的统一框架 |
 
@@ -74,11 +74,11 @@ $$
 2. **拉马努金–Petersson 猜想**：局部根满足 $\lvert\alpha_i(f,p)\rvert\le1$（对适当归一化）；
 3. **[Birch–Swinnerton-Dyer 猜想](https://en.wikipedia.org/wiki/Birch_and_Swinnerton-Dyer_conjecture)**：椭圆曲线 L 函数在 $s=1$ 的零点阶等于该曲线的 Mordell–Weil 秩。
 
-[朗兰兹纲领](https://en.wikipedia.org/wiki/Langlands_program)的野心是把这些 L 函数全部实现为自守表示的 L 函数，从而"一次证明"它们的解析性质。已经做到的部分（模形式 ↔ 椭圆曲线，由 Wiles 等人证明的模性定理）正是费马大定理证明的关键一步。
+[朗兰兹纲领](./朗兰兹纲领.md)的野心是把这些 L 函数全部实现为自守表示的 L 函数，从而"一次证明"它们的解析性质。已经做到的部分（模形式 ↔ 椭圆曲线，由 Wiles 等人证明的模性定理）正是费马大定理证明的关键一步。
 
 ## 与显式公式
 
-每个 L 函数都有自己的[显式公式](./显式公式.md)：把 $-\frac{L'}{L}$ 的狄利克雷级数用[佩龙公式](https://en.wikipedia.org/wiki/Perron%27s_formula)反演、移位穿过极点与零点，就得到"零点求和 = 素数幂求和"的恒等式。因此 L 函数的零点位置直接翻译成对应算术对象的计数误差，这也是"L 函数为什么重要"的最直接回答。
+每个 L 函数都有自己的[显式公式](./显式公式.md)：把 $-\frac{L'}{L}$ 的狄利克雷级数用[佩龙公式](./佩龙公式.md)反演、移位穿过极点与零点，就得到"零点求和 = 素数幂求和"的恒等式。因此 L 函数的零点位置直接翻译成对应算术对象的计数误差，这也是"L 函数为什么重要"的最直接回答。
 
 ## 参见
 
@@ -87,7 +87,7 @@ $$
 * [戴德金ζ函数](./戴德金ζ函数.md)
 * [广义黎曼猜想](./广义黎曼猜想.md)
 * [显式公式](./显式公式.md)
-* [塞尔伯格类](https://en.wikipedia.org/wiki/Selberg_class)
+* [塞尔伯格类](./塞尔伯格类.md)
 
 ## 参考文献
 
