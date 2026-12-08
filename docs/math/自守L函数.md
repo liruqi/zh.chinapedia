@@ -2,7 +2,7 @@
 title: 自守L函数
 ---
 
-**自守 L 函数**（英语：automorphic L-function）是一类以复变量 $s$ 为自变量的函数 $L(s,\pi,r)$，它把一个[整体域](https://en.wikipedia.org/wiki/Global_field) $F$ 上[约化群](https://en.wikipedia.org/wiki/Reductive_group) $G$ 的[自守表示](https://en.wikipedia.org/wiki/Automorphic_representation) $\pi$ 与 $G$ 的[朗兰兹对偶群](https://en.wikipedia.org/wiki/Langlands_dual_group) ${}^LG$ 的一个有限维复表示 $r$ 绑在一起。它推广了[狄利克雷特征](https://en.wikipedia.org/wiki/Dirichlet_character)的 [L 级数](./狄利克雷L函数.md)与[模形式](./模形式.md)的[梅林变换](./梅林变换.md)，由[朗兰兹](https://en.wikipedia.org/wiki/Robert_Langlands)引入。 [^1]
+**自守 L 函数**（英语：automorphic L-function）是一类以复变量 $s$ 为自变量的函数 $L(s,\pi,r)$，它把一个[整体域](https://en.wikipedia.org/wiki/Global_field) $F$ 上[约化群](https://en.wikipedia.org/wiki/Reductive_group) $G$ 的[自守表示](https://en.wikipedia.org/wiki/Automorphic_representation) $\pi$ 与 $G$ 的[朗兰兹对偶群](https://en.wikipedia.org/wiki/Langlands_dual_group) ${}^LG$ 的一个有限维复表示 $r$ 绑在一起。它推广了[狄利克雷特征](./狄利克雷特征.md)的 [L 级数](./狄利克雷L函数.md)与[模形式](./模形式.md)的[梅林变换](./梅林变换.md)，由[朗兰兹](https://en.wikipedia.org/wiki/Robert_Langlands)引入。 [^1]
 
 Borel、Arthur 与 Gelbart 都写过关于自守 L 函数的综述；它们的设计目标，是把"每个 L 函数都应满足的解析性质"写成一组**可陈述的公理**。
 
@@ -18,7 +18,7 @@ $$
 
 其中 $\pi=\otimes_v\pi_v$ 是局部表示的张量积。
 
-**解析延拓与函数方程**。它应可延拓为全复平面上的[亚纯函数](https://en.wikipedia.org/wiki/Meromorphic_function)，并满足
+**解析延拓与函数方程**。它应可延拓为全复平面上的[亚纯函数](./亚纯函数.md)，并满足
 
 $$
 L(s,\pi,r)=\epsilon(s,\pi,r)\,L(1-s,\pi,r^{\vee}),
@@ -36,7 +36,7 @@ $$
 
 ## 一般线性群
 
-[Godement–Jacquet](https://en.wikipedia.org/wiki/Roger_Godement)（1972）对一般线性群 $GL_n$、取 $r$ 为标准表示，构造了**标准 L 函数**，并用[泰特论文](https://en.wikipedia.org/wiki/Tate%27s_thesis)方法的推广验证了解析延拓与函数方程。
+[Godement–Jacquet](https://en.wikipedia.org/wiki/Roger_Godement)（1972）对一般线性群 $GL_n$、取 $r$ 为标准表示，构造了**标准 L 函数**，并用[泰特论文](./塔特论文.md)方法的推广验证了解析延拓与函数方程。
 
 朗兰兹纲领中无处不在的是 $GL_n$ 表示的 [Rankin–Selberg](https://en.wikipedia.org/wiki/Rankin%E2%80%93Selberg_method) 乘积；由此得到的 Rankin–Selberg L 函数满足一系列解析性质，其函数方程最早由 [Langlands–Shahidi 方法](https://en.wikipedia.org/wiki/Langlands%E2%80%93Shahidi_method)证明。
 
@@ -61,7 +61,7 @@ $$
 * [朗兰兹纲领](./朗兰兹纲领.md)
 * [模形式](./模形式.md)
 * [狄利克雷L函数](./狄利克雷L函数.md)
-* [自守形式](https://en.wikipedia.org/wiki/Automorphic_form)
+* [自守形式](./自守形式.md)
 
 ## 参考文献
 

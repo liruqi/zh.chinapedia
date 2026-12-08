@@ -4,6 +4,9 @@
     "twin prime conjecture": "math/孪生素数.md#孪生素数猜想",
     "polignac's conjecture": "math/孪生素数.md#波利尼亚克猜想",
     "de polignac's conjecture": "math/孪生素数.md#波利尼亚克猜想",
-    "goldbach conjecture": "math/哥德巴赫猜想.md"
+    "goldbach conjecture": "math/哥德巴赫猜想.md",
+    "langlands program": "math/朗兰兹纲领.md",
+    "adelic group": "math/阿代尔群.md",
+    "maximal abelian extension": "math/类域论.md"
   }
 }

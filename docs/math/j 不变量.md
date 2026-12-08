@@ -6,7 +6,7 @@ title: j 不变量
 
 $$j(e^{2\pi i/3})=0,\qquad j(i)=1728=12^3.$$
 
-$j$ 的[有理函数](https://en.wikipedia.org/wiki/Rational_function)都是模函数，而且事实上给出全部权零模函数。历史上，$j$ 不变量是作为 $\mathbf{C}$ 上[椭圆曲线](https://en.wikipedia.org/wiki/Elliptic_curve)的参数化而被研究的，但它也与[魔群](https://en.wikipedia.org/wiki/Monster_group)的对称性有出人意料的联系（这一联系称为[魔群月光](https://en.wikipedia.org/wiki/Monstrous_moonshine)）。
+$j$ 的[有理函数](./有理函数.md)都是模函数，而且事实上给出全部权零模函数。历史上，$j$ 不变量是作为 $\mathbf{C}$ 上[椭圆曲线](./椭圆曲线.md)的参数化而被研究的，但它也与[魔群](https://en.wikipedia.org/wiki/Monster_group)的对称性有出人意料的联系（这一联系称为[魔群月光](https://en.wikipedia.org/wiki/Monstrous_moonshine)）。
 
 ## 定义
 
@@ -16,7 +16,7 @@ $$j(\tau)=1728\frac{g_2(\tau)^3}{\Delta(\tau)}=1728\frac{g_2(\tau)^3}{g_2(\tau)^
 
 第三个定义表明 $j(\tau)$ 可表为一个立方（因为 $1728=12^3$）。由于实轴处存在[自然边界](https://en.wikipedia.org/wiki/Natural_boundary)，该函数不能解析延拓到上半平面之外。
 
-此处出现的函数是[模判别式](https://en.wikipedia.org/wiki/Modular_discriminant) $\Delta(\tau)=g_2(\tau)^3-27g_3(\tau)^2=(2\pi)^{12}\eta(\tau)^{24}$、[戴德金 η 函数](https://en.wikipedia.org/wiki/Dedekind_eta_function) $\eta(\tau)$，以及模不变量
+此处出现的函数是[模判别式](https://en.wikipedia.org/wiki/Modular_discriminant) $\Delta(\tau)=g_2(\tau)^3-27g_3(\tau)^2=(2\pi)^{12}\eta(\tau)^{24}$、[戴德金 η 函数](./戴德金η函数.md) $\eta(\tau)$，以及模不变量
 
 $$g_2(\tau)=60G_4(\tau)=60\sum_{(m,n)\ne(0,0)}(m+n\tau)^{-4},$$
 
@@ -56,7 +56,7 @@ $$j(2i)=1728\frac{g_2(2i)^3}{g_2(2i)^3-27g_3(2i)^2}=66^3.$$
 
 ## 基本区域
 
-可以证明 $\Delta$ 是权为十二的[模形式](https://en.wikipedia.org/wiki/Modular_form)，$g_2$ 是权为四的模形式，故其三次幂的权也是十二。于是二者之商（从而 $j$）是权零的模函数，特别地是在 $\operatorname{SL}(2,\mathbf{Z})$ 作用下不变的[全纯函数](./全纯函数.md) $\mathcal{H}\to\mathbf{C}$。对其中心 $\{\pm I\}$ 作商即得[模群](./模群.md)，后者可等同于[射影特殊线性群](https://en.wikipedia.org/wiki/Projective_linear_group) $\operatorname{PSL}(2,\mathbf{Z})$。
+可以证明 $\Delta$ 是权为十二的[模形式](./模形式.md)，$g_2$ 是权为四的模形式，故其三次幂的权也是十二。于是二者之商（从而 $j$）是权零的模函数，特别地是在 $\operatorname{SL}(2,\mathbf{Z})$ 作用下不变的[全纯函数](./全纯函数.md) $\mathcal{H}\to\mathbf{C}$。对其中心 $\{\pm I\}$ 作商即得[模群](./模群.md)，后者可等同于[射影特殊线性群](https://en.wikipedia.org/wiki/Projective_linear_group) $\operatorname{PSL}(2,\mathbf{Z})$。
 
 通过适当选取该群中的变换
 
@@ -76,9 +76,9 @@ $j(\tau)$ 限制在该区域上时仍恰好一次取到[复数](./复数（数�
 
 $j$ 不变量有许多值得注意的性质：
 
-- 若 $\tau$ 是上半平面中使相应椭圆曲线具有[复乘](https://en.wikipedia.org/wiki/Complex_multiplication)的点（即 $\tau$ 是虚[二次域](https://en.wikipedia.org/wiki/Quadratic_field)中虚部为正的元素，从而 $j$ 有定义），则 $j(\tau)$ 是[代数整数](https://en.wikipedia.org/wiki/Algebraic_integer)。这些特殊值称为[奇异模](https://en.wikipedia.org/wiki/Singular_moduli)。
+- 若 $\tau$ 是上半平面中使相应椭圆曲线具有[复乘](https://en.wikipedia.org/wiki/Complex_multiplication)的点（即 $\tau$ 是虚[二次域](./二次域.md)中虚部为正的元素，从而 $j$ 有定义），则 $j(\tau)$ 是[代数整数](./代数整数.md)。这些特殊值称为[奇异模](./奇异模.md)。
 - [域扩张](https://en.wikipedia.org/wiki/Field_extension) $\mathbf{Q}(j(\tau),\tau)/\mathbf{Q}(\tau)$ 是阿贝尔扩张，即其[伽罗瓦群](./伽罗瓦群.md)是阿贝尔群。
-- 设 $\Lambda$ 是 $\mathbf{C}$ 中由 $\{1,\tau\}$ 生成的格。容易看出，$\mathbf{Q}(\tau)$ 中在乘法下保持 $\Lambda$ 不变的全部元素构成一个有单位元的环，称为一个[序](https://en.wikipedia.org/wiki/Order_%28ring_theory%29)。以 $\{1,\tau'\}$ 为生成元、与同一序相关联的其它格，定义了 $j(\tau)$ 在 $\mathbf{Q}(\tau)$ 上的[代数共轭](https://en.wikipedia.org/wiki/Conjugate_element_%28field_theory%29) $j(\tau')$。按包含关系排序，$\mathbf{Q}(\tau)$ 中唯一的极大序就是 $\mathbf{Q}(\tau)$ 的代数整数环；以它为关联序的 $\tau$ 值给出 $\mathbf{Q}(\tau)$ 的[非分歧扩张](https://en.wikipedia.org/wiki/Unramified_extension)。
+- 设 $\Lambda$ 是 $\mathbf{C}$ 中由 $\{1,\tau\}$ 生成的格。容易看出，$\mathbf{Q}(\tau)$ 中在乘法下保持 $\Lambda$ 不变的全部元素构成一个有单位元的环，称为一个[序](https://en.wikipedia.org/wiki/Order_%28ring_theory%29)。以 $\{1,\tau'\}$ 为生成元、与同一序相关联的其它格，定义了 $j(\tau)$ 在 $\mathbf{Q}(\tau)$ 上的[代数共轭](https://en.wikipedia.org/wiki/Conjugate_element_%28field_theory%29) $j(\tau')$。按包含关系排序，$\mathbf{Q}(\tau)$ 中唯一的极大序就是 $\mathbf{Q}(\tau)$ 的代数整数环；以它为关联序的 $\tau$ 值给出 $\mathbf{Q}(\tau)$ 的[非分歧扩张](./分歧（数学）.md)。
 
 这些经典结果是复乘理论的起点。
 
@@ -92,17 +92,17 @@ $$j(\tau),\quad\frac{j'(\tau)}{\pi},\quad\frac{j''(\tau)}{\pi^2}.$$
 
 ## $q$ 展开与月光
 
-$j$ 的若干值得注意的性质与其 [$q$ 展开](https://en.wikipedia.org/wiki/Q-expansion)（[傅里叶级数](https://en.wikipedia.org/wiki/Fourier_series)展开）有关；把它写成关于 $q=e^{2\pi i\tau}$ 的[洛朗级数](./洛朗级数.md)，开头几项为
+$j$ 的若干值得注意的性质与其 [$q$ 展开](https://en.wikipedia.org/wiki/Q-expansion)（[傅里叶级数](./傅里叶级数.md)展开）有关；把它写成关于 $q=e^{2\pi i\tau}$ 的[洛朗级数](./洛朗级数.md)，开头几项为
 
 $$j(\tau)=q^{-1}+744+196884q+21493760q^2+864299970q^3+20245856256q^4+\cdots.$$
 
 注意 $j$ 在尖点处有[单极点](https://en.wikipedia.org/wiki/Simple_pole)，故其 $q$ 展开中没有低于 $q^{-1}$ 的项。
 
-所有傅里叶系数都是整数，由此产生若干[近似整数](https://en.wikipedia.org/wiki/Almost_integer)，最著名的是[拉马努金常数](https://en.wikipedia.org/wiki/Ramanujan%27s_constant)：
+所有傅里叶系数都是整数，由此产生若干[近似整数](./接近整数.md)，最著名的是[拉马努金常数](https://en.wikipedia.org/wiki/Ramanujan%27s_constant)：
 
 $$e^{\pi\sqrt{163}}\approx640320^3+744.$$
 
-$q^n$ 系数的[渐近公式](https://en.wikipedia.org/wiki/Asymptotic_formula)为
+$q^n$ 系数的[渐近公式](./渐近公式.md)为
 
 $$\frac{e^{4\pi\sqrt{n}}}{\sqrt2\,n^{3/4}},$$
 
@@ -110,7 +110,7 @@ $$\frac{e^{4\pi\sqrt{n}}}{\sqrt2\,n^{3/4}},$$
 
 ### 月光
 
-更引人注目的是：$q$ 的正幂次对应的傅里叶系数，是[魔群](https://en.wikipedia.org/wiki/Monster_group)的一个无限维[分次代数](https://en.wikipedia.org/wiki/Graded_algebra)表示——即[月光模](https://en.wikipedia.org/wiki/Moonshine_module)——之分次部分的维数。具体地说，$q^n$ 的系数是月光模 $n$ 次分量的维数；第一个例子是[格里斯代数](https://en.wikipedia.org/wiki/Griess_algebra)，其维数为 $196884$，对应于 $196884q$ 这一项。这一惊人的观察最早由[麦凯](https://en.wikipedia.org/wiki/John_McKay_%28mathematician%29)作出，成为[月光理论](https://en.wikipedia.org/wiki/Moonshine_theory)的起点。
+更引人注目的是：$q$ 的正幂次对应的傅里叶系数，是[魔群](https://en.wikipedia.org/wiki/Monster_group)的一个无限维[分次代数](https://en.wikipedia.org/wiki/Graded_algebra)表示——即[月光模](https://en.wikipedia.org/wiki/Moonshine_module)——之分次部分的维数。具体地说，$q^n$ 的系数是月光模 $n$ 次分量的维数；第一个例子是[格里斯代数](./格里斯代数.md)，其维数为 $196884$，对应于 $196884q$ 这一项。这一惊人的观察最早由[麦凯](https://en.wikipedia.org/wiki/John_McKay_%28mathematician%29)作出，成为[月光理论](https://en.wikipedia.org/wiki/Moonshine_theory)的起点。
 
 对月光猜想的研究使[康威](https://en.wikipedia.org/wiki/John_Horton_Conway)与[诺顿](https://en.wikipedia.org/wiki/Simon_P._Norton)去考察亏格为零的模函数。若把它们规范化成
 
@@ -124,11 +124,11 @@ $$q^{-1}+O(q)$$
 
 $$j(\tau)=\frac{256(1-x)^3}{x^2},$$
 
-其中 $x=\lambda(1-\lambda)$，而 $\lambda$ 是[模 lambda 函数](https://en.wikipedia.org/wiki/Modular_lambda_function)
+其中 $x=\lambda(1-\lambda)$，而 $\lambda$ 是[模 lambda 函数](./模λ函数.md)
 
 $$\lambda(\tau)=\frac{\theta_2(e^{\pi i\tau})^4}{\theta_3(e^{\pi i\tau})^4}=k(\tau)^2,$$
 
-它是[雅可比 theta 函数](https://en.wikipedia.org/wiki/Theta_function) $\theta_m$ 之比，也是椭圆模数 $k(\tau)$ 的平方。当 $\lambda$ 被[交比](https://en.wikipedia.org/wiki/Cross-ratio)的六个值
+它是[雅可比 theta 函数](./Θ函数.md) $\theta_m$ 之比，也是椭圆模数 $k(\tau)$ 的平方。当 $\lambda$ 被[交比](./交比.md)的六个值
 
 $$\left\{\lambda,\ \frac{1}{1-\lambda},\ \frac{\lambda-1}{\lambda},\ \frac1\lambda,\ \frac{\lambda}{\lambda-1},\ 1-\lambda\right\}$$
 
@@ -136,7 +136,7 @@ $$\left\{\lambda,\ \frac{1}{1-\lambda},\ \frac{\lambda-1}{\lambda},\ \frac1\lamb
 
 ## 用 theta 函数表达
 
-定义 [nome](https://en.wikipedia.org/wiki/Nome_%28mathematics%29) $q=e^{\pi i\tau}$ 与[雅可比 theta 函数](https://en.wikipedia.org/wiki/Theta_function)
+定义 [nome](https://en.wikipedia.org/wiki/Nome_%28mathematics%29) $q=e^{\pi i\tau}$ 与[雅可比 theta 函数](./Θ函数.md)
 
 $$\vartheta(0;\tau)=\vartheta_{00}(0;\tau)=1+2\sum_{n=1}^\infty\left(e^{\pi i\tau}\right)^{n^2}=\sum_{n=-\infty}^\infty q^{n^2},$$
 
@@ -196,7 +196,7 @@ $$j=256\frac{(A^2-3)^3}{(A+2)(A-2)}.$$
 
 ## 逆函数
 
-$j$ 不变量的[反函数](https://en.wikipedia.org/wiki/Inverse_function)可用[超几何函数](https://en.wikipedia.org/wiki/Hypergeometric_function) ${}_2F_1$ 表达（另见[皮卡–傅克斯方程](https://en.wikipedia.org/wiki/Picard%E2%80%93Fuchs_equation)）。具体地说，给定数 $N$，解方程 $j(\tau)=N$ 求 $\tau$ 至少有四种方法。
+$j$ 不变量的[反函数](https://en.wikipedia.org/wiki/Inverse_function)可用[超几何函数](./超几何函数.md) ${}_2F_1$ 表达（另见[皮卡–傅克斯方程](./皮卡–富克斯方程.md)）。具体地说，给定数 $N$，解方程 $j(\tau)=N$ 求 $\tau$ 至少有四种方法。
 
 **方法 1**：对 $\lambda$ 解六次方程
 
@@ -206,7 +206,7 @@ $$j(\tau)=\frac{256\left(1-\lambda(1-\lambda)\right)^3}{\left(\lambda(1-\lambda)
 
 $$\tau=i\frac{{}_2F_1\left(\tfrac12,\tfrac12,1;1-\lambda\right)}{{}_2F_1\left(\tfrac12,\tfrac12,1;\lambda\right)}=i\frac{M\!\left(1,\sqrt{1-\lambda}\right)}{M\!\left(1,\sqrt{\lambda}\right)},$$
 
-$M$ 为[算术–几何平均](https://en.wikipedia.org/wiki/Arithmetic%E2%80%93geometric_mean)。
+$M$ 为[算术–几何平均](./算术–几何平均.md)。
 
 **方法 2**：对 $\gamma$ 解四次方程
 
@@ -238,7 +238,7 @@ $$\tau=i\frac{{}_2F_1\left(\tfrac16,\tfrac56,1;1-\alpha\right)}{{}_2F_1\left(\tf
 
 ## π 公式
 
-[楚德诺夫斯基兄弟](https://en.wikipedia.org/wiki/Chudnovsky_algorithm)于 1987 年发现
+[楚德诺夫斯基兄弟](./丘德诺夫斯基算法.md)于 1987 年发现
 
 $$\frac{1}{\pi}=\frac{12}{640320^{3/2}}\sum_{k=0}^\infty\frac{(6k)!\left(163\cdot3344418k+13591409\right)}{(3k)!(k!)^3(-640320)^{3k}},$$
 
@@ -246,7 +246,7 @@ $$\frac{1}{\pi}=\frac{12}{640320^{3/2}}\sum_{k=0}^\infty\frac{(6k)!\left(163\cdo
 
 $$j\left(\frac{1+\sqrt{-163}}{2}\right)=-640320^3.$$
 
-类似的公式见[拉马努金–佐藤级数](https://en.wikipedia.org/wiki/Ramanujan%E2%80%93Sato_series)。
+类似的公式见[拉马努金–佐藤级数](./拉马努金–佐藤级数.md)。
 
 ## 不能分类其它域上的椭圆曲线
 
@@ -258,7 +258,7 @@ $$E_1:\ y^2=x^3-25x,\qquad E_2:\ y^2=x^3-4x$$
 
 $$E_2(\mathbf{Q})=\{\infty,(2,0),(-2,0),(0,0)\},$$
 
-因为 $x^3-4x=x(x-2)(x+2)$；不存在 $y=a\ne0$ 的有理解——用[卡尔达诺公式](https://en.wikipedia.org/wiki/Cardano%27s_formula)可证此时 $x^3-4x-a^2$ 的解都是无理数。
+因为 $x^3-4x=x(x-2)(x+2)$；不存在 $y=a\ne0$ 的有理解——用[卡尔达诺公式](./卡尔达诺公式.md)可证此时 $x^3-4x-a^2$ 的解都是无理数。
 
 另一方面，在点集
 

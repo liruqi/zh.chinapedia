@@ -2,7 +2,7 @@
 title: 阿廷L函数
 ---
 
-**阿廷 L 函数**（英语：Artin L-function）是[数域](https://en.wikipedia.org/wiki/Number_field)的有限扩张上定义的一类[狄利克雷级数](https://en.wikipedia.org/wiki/Dirichlet_series)，编码了[Galois 群](https://en.wikipedia.org/wiki/Galois_group)的[线性表示](https://en.wikipedia.org/wiki/Group_representation)、[素理想](https://en.wikipedia.org/wiki/Prime_ideal)的分歧情况以及理想的范数分布。它由[阿廷](https://en.wikipedia.org/wiki/Emil_Artin)于 1923 年结合[类域论](https://en.wikipedia.org/wiki/Class_field_theory)研究引入，是[戴德金ζ函数](./戴德金ζ函数.md)与[狄利克雷 L 函数](./狄利克雷L函数.md)的推广。 [^1]
+**阿廷 L 函数**（英语：Artin L-function）是[数域](https://en.wikipedia.org/wiki/Number_field)的有限扩张上定义的一类[狄利克雷级数](./狄利克雷级数.md)，编码了[Galois 群](./伽罗瓦群.md)的[线性表示](https://en.wikipedia.org/wiki/Group_representation)、[素理想](https://en.wikipedia.org/wiki/Prime_ideal)的分歧情况以及理想的范数分布。它由[阿廷](https://en.wikipedia.org/wiki/Emil_Artin)于 1923 年结合[类域论](./类域论.md)研究引入，是[戴德金ζ函数](./戴德金ζ函数.md)与[狄利克雷 L 函数](./狄利克雷L函数.md)的推广。 [^1]
 
 阿廷 L 函数的若干预期性质极难证明——这正是"非阿贝尔类域论"与[朗兰兹纲领](./朗兰兹纲领.md)的出发点。
 
@@ -64,7 +64,7 @@ $$
 
 ## 朗兰兹互反律
 
-朗兰兹提出：对有限扩张 $L/K$ 与 $\operatorname{Gal}(L/K)$ 的不可约表示 $\rho$，应存在 $GL_n(\mathbb{A}_K)$ 的自守尖表示 $\pi$（$\mathbb{A}_K$ 为[阿代尔环](https://en.wikipedia.org/wiki/Adele_ring)），使
+朗兰兹提出：对有限扩张 $L/K$ 与 $\operatorname{Gal}(L/K)$ 的不可约表示 $\rho$，应存在 $GL_n(\mathbb{A}_K)$ 的自守尖表示 $\pi$（$\mathbb{A}_K$ 为[阿代尔环](./阿代尔环.md)），使
 
 $$
 L(s,\rho,L/K)=L(s,\pi).
@@ -78,7 +78,7 @@ $$
 
 在 阿廷猜想成立的前提下，它与 Hecke L 函数、戴德金 ζ 函数的黎曼猜想等价；在朗兰兹互反律成立的前提下，它可由[大黎曼猜想](./大黎曼猜想.md)推出。
 
-[Stark 猜想](https://en.wikipedia.org/wiki/Stark_conjectures)则把[类数公式](https://en.wikipedia.org/wiki/Class_number_formula)与函数方程结合起来，用 阿廷 L 函数在 $s=0$ 处零点的阶与首项系数刻画数域的单位、类数等不变量，是类数公式向一般 Galois 扩张的推广。
+[Stark 猜想](https://en.wikipedia.org/wiki/Stark_conjectures)则把[类数公式](./类数公式.md)与函数方程结合起来，用 阿廷 L 函数在 $s=0$ 处零点的阶与首项系数刻画数域的单位、类数等不变量，是类数公式向一般 Galois 扩张的推广。
 
 ## 参见
 
