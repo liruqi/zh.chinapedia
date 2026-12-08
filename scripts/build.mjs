@@ -19,18 +19,20 @@
 // -----------------------------------
 //     node scripts/build.mjs                  # 全量 Docusaurus 构建（等价 npm run build:full）
 //     node scripts/build.mjs --slim           # 等价 npm run build:slim（跳过 wow/，输出 build-slim/）
-//     node scripts/build.mjs --skip-wow       # 跳过 wow/ 但输出到默认 build/，供混合构建使用（自动 8G 堆）
+//     node scripts/build.mjs --skip-wow       # 跳过 wow/ 但输出到默认 build/，供混合构建使用（自动 Rspack + 6G 堆）
 //     node scripts/build.mjs --big            # 等价 npm run build:big（8G 堆）
-//     node scripts/build.mjs --faster         # 等价 npm run build:faster（需要 @docusaurus/faster）
+//     node scripts/build.mjs --faster         # 等价 npm run build:faster（全量 + Rspack，包已装）
 //
 // 混合构建（默认 npm run build）：--skip-wow 先编主站，再由 render_wow.mjs 把
 // 9710 篇 wow 文档流式渲染进同一个 build/，避免全量 SSG 的 4GB 堆 OOM。
+// 主站编译默认走 Rspack + SWC（@docusaurus/faster）：webpack 在 Cloudflare 的
+// 8GB / 2vCPU 容器里 client 编译会撑到 7.5GB 堆后 OOM，Rspack 实测 4GB 堆即可完成。
 //
 // 也接受原样透传给 docusaurus 的参数：
 //     node scripts/build.mjs --slim --out-dir build-preview
 //
 // 注意 `--skip-wow` / `--big` / `--faster` 只是**合并** NODE_OPTIONS，不会覆盖你已有的设置。
-// `--skip-wow` 默认带 8G 堆：即使排除 wow，主站（含 276 篇 math）webpack 编译仍会吃满 4G 默认堆。
+// `--skip-wow` 默认带 6G 堆：Rspack 实测 ~4G 够用，留余量给 CF 的 8GB 容器与 render_wow 阶段。
 import { spawn } from 'node:child_process';
 import { createRequire } from 'node:module';
 import path from 'node:path';
@@ -66,7 +68,10 @@ for (const arg of argv) {
     cliArgs.push('--out-dir', 'build-slim');
   } else if (arg === '--skip-wow') {
     env.SKIP_WOW = '1';
-    env.NODE_OPTIONS = withNodeOption(env.NODE_OPTIONS, '--max-old-space-size=8192');
+    // 生产/CI 路径用 Rspack + SWC：webpack 在 CF 8GB 容器里 client 编译堆涨到
+    // 7.5GB 后 OOM（2vCPU 下还慢 6 倍）。Rspack 实测 4GB 堆即可编完主站。
+    if (!env.FASTER) env.FASTER = '1';
+    env.NODE_OPTIONS = withNodeOption(env.NODE_OPTIONS, '--max-old-space-size=6144');
   } else if (arg === '--big') {
     env.NODE_OPTIONS = withNodeOption(env.NODE_OPTIONS, '--max-old-space-size=8192');
   } else if (arg === '--faster') {
@@ -81,7 +86,7 @@ if (env.SKIP_WOW === '1') {
   console.log('[build] SKIP_WOW=1（跳过 docs/wow/，9711 篇）');
 }
 if (env.FASTER === '1') {
-  console.log('[build] FASTER=1（Rspack + SWC，需要 @docusaurus/faster）');
+  console.log('[build] FASTER=1（Rspack + SWC）');
 }
 if (env.NODE_OPTIONS && env.NODE_OPTIONS !== process.env.NODE_OPTIONS) {
   const heap = /--max-old-space-size=(\d+)/.exec(env.NODE_OPTIONS);
