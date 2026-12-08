@@ -31,6 +31,7 @@
     "remark-math": "^6.0.0"
   },
   "devDependencies": {
+    "@docusaurus/faster": "^3.10.2",
     "@docusaurus/module-type-aliases": "^3.10.2",
     "@docusaurus/types": "^3.10.2",
     "marked": "^18.2.1"

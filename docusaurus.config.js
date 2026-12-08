@@ -46,9 +46,9 @@ const config = {
   favicon: 'img/favicon.ico',
   future: {
     v4: false,
-    // 全量构建时 9710 篇 wow 页面用 webpack 编译，内存峰值很高（4G 堆会 OOM）。
-    // 装了 @docusaurus/faster 之后用  npm run build:faster  打开：换成 Rspack + SWC，
-    // 内存和时间都会明显下降。**没装这个包就别开**，Docusaurus 会直接报错退出。
+    // 换成 Rspack + SWC，内存和时间都会明显下降。@docusaurus/faster 已作为
+    // devDependency 安装，`npm run build`（--skip-wow）会自动设 FASTER=1；
+    // 也可手动 `npm run build:faster` 用于全量构建。
     //
     // 注意两点：
     // - 老名字是 `experimental_faster`，3.10 起已改名 `faster`，用老名字会直接报错。

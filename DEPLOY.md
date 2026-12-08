@@ -35,10 +35,15 @@ npm run build
 ```
 
 产物在 `build/`：主站（约 63 页）+ `build/wiki/wow/capycraft/**.html`（9710 篇）。
-两步合计约 5 分钟，可在 Cloudflare Workers Builds（20 分钟 / 8 GB）内跑完。
-主站 webpack 编译需要约 5 GB 堆，`--skip-wow` 会自动加 `--max-old-space-size=8192`；
-wow 静态渲染阶段内存恒定（~100 MB）。若你手工设置过 `NODE_OPTIONS`，脚本会尊重你的值，
-但低于 8G 时仍可能 OOM。
+两步合计约 5 分钟，可在 Cloudflare Workers Builds（20 分钟 / 8 GB / 2–4 vCPU）内跑完。
+`--skip-wow` 会**自动启用 Rspack + SWC**（`FASTER=1`，依赖已装的 `@docusaurus/faster`）
+并加 `--max-old-space-size=6144`；wow 静态渲染阶段内存恒定（~100 MB）。
+若你手工设置过 `NODE_OPTIONS` / `FASTER`，脚本会尊重你的值。
+
+**为什么不用 webpack**：CF 容器只有 8 GB 内存，主站（含 276 篇 math）webpack client
+编译堆会涨到 7.5 GB 以上并 OOM（2 vCPU 下还要 5 分钟才编完 server）。Rspack 实测
+**4 GB 堆即可编完主站**，6 GB 上限给容器留足余量。单纯调大 `--max-old-space-size`
+无解——堆上限不能超过容器物理内存。
 
 **为什么不再全量编译**：Docusaurus 会把 9711 篇 MDX 全塞进一个 webpack 模块图并单进程
 SSG，实测 12 分钟就吃掉 4 GB 堆 OOM；全量构建本地约 client 24m + server 7m，
@@ -62,11 +67,11 @@ Docusaurus 的 `href` 仍然会渲染成 React Router 的 `<Link>`，点击后�
 
 | 命令 | 行为 |
 |---|---|
-| `npm run build` | 混合构建，产物 `build/`，CI 与日常发布都用这个 |
+| `npm run build` | 混合构建，产物 `build/`，CI 与日常发布都用这个（自动 Rspack + 6G 堆） |
 | `npm run build:full` | 纯 Docusaurus 全量构建（会 OOM / 很慢，仅本地排查用） |
 | `npm run build:slim` | 只编主站，产物 `build-slim/`，不含 wow 页 |
 | `npm run build:big` | 全量构建并追加 `--max-old-space-size=8192`（Mac Mini 需要） |
-| `npm run build:faster` | 全量 + Rspack/SWC，需先装 `@docusaurus/faster` |
+| `npm run build:faster` | 全量 + Rspack/SWC（`@docusaurus/faster` 已装在 devDependencies） |
 
 `build` / `build:full` / `build:slim` / `build:big` / `build:faster` 都走 `scripts/build.mjs`，
 由 Node 设好环境变量再启动 docusaurus —— 因为 npm 在 Windows 上用 cmd.exe 跑 scripts，
