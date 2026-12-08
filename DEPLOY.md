@@ -35,7 +35,10 @@ npm run build
 ```
 
 产物在 `build/`：主站（约 63 页）+ `build/wiki/wow/capycraft/**.html`（9710 篇）。
-两步合计约 5 分钟、峰值内存 ~100 MB，可在 Cloudflare Workers Builds（20 分钟 / 8 GB）内跑完。
+两步合计约 5 分钟，可在 Cloudflare Workers Builds（20 分钟 / 8 GB）内跑完。
+主站 webpack 编译需要约 5 GB 堆，`--skip-wow` 会自动加 `--max-old-space-size=8192`；
+wow 静态渲染阶段内存恒定（~100 MB）。若你手工设置过 `NODE_OPTIONS`，脚本会尊重你的值，
+但低于 8G 时仍可能 OOM。
 
 **为什么不再全量编译**：Docusaurus 会把 9711 篇 MDX 全塞进一个 webpack 模块图并单进程
 SSG，实测 12 分钟就吃掉 4 GB 堆 OOM；全量构建本地约 client 24m + server 7m，

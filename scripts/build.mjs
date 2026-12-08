@@ -19,7 +19,7 @@
 // -----------------------------------
 //     node scripts/build.mjs                  # 全量 Docusaurus 构建（等价 npm run build:full）
 //     node scripts/build.mjs --slim           # 等价 npm run build:slim（跳过 wow/，输出 build-slim/）
-//     node scripts/build.mjs --skip-wow       # 跳过 wow/ 但输出到默认 build/，供混合构建使用
+//     node scripts/build.mjs --skip-wow       # 跳过 wow/ 但输出到默认 build/，供混合构建使用（自动 8G 堆）
 //     node scripts/build.mjs --big            # 等价 npm run build:big（8G 堆）
 //     node scripts/build.mjs --faster         # 等价 npm run build:faster（需要 @docusaurus/faster）
 //
@@ -29,7 +29,8 @@
 // 也接受原样透传给 docusaurus 的参数：
 //     node scripts/build.mjs --slim --out-dir build-preview
 //
-// 注意 `--big` / `--faster` 只是**合并** NODE_OPTIONS，不会覆盖你已有的设置。
+// 注意 `--skip-wow` / `--big` / `--faster` 只是**合并** NODE_OPTIONS，不会覆盖你已有的设置。
+// `--skip-wow` 默认带 8G 堆：即使排除 wow，主站（含 276 篇 math）webpack 编译仍会吃满 4G 默认堆。
 import { spawn } from 'node:child_process';
 import { createRequire } from 'node:module';
 import path from 'node:path';
@@ -65,6 +66,7 @@ for (const arg of argv) {
     cliArgs.push('--out-dir', 'build-slim');
   } else if (arg === '--skip-wow') {
     env.SKIP_WOW = '1';
+    env.NODE_OPTIONS = withNodeOption(env.NODE_OPTIONS, '--max-old-space-size=8192');
   } else if (arg === '--big') {
     env.NODE_OPTIONS = withNodeOption(env.NODE_OPTIONS, '--max-old-space-size=8192');
   } else if (arg === '--faster') {
