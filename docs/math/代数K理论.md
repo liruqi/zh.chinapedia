@@ -2,7 +2,7 @@
 title: 代数K理论
 ---
 
-**代数 K 理论**（英语：algebraic K-theory）是[数学](./数学.md)中的一个重要研究领域，它把[环](https://en.wikipedia.org/wiki/Ring_(mathematics))与[概形](./环的谱.md)上的[向量丛](https://en.wikipedia.org/wiki/Vector_bundle)（或更一般地，[投射模](https://en.wikipedia.org/wiki/Module_(mathematics))与[凝聚层](https://en.wikipedia.org/wiki/Coherent_sheaf)）的[格罗滕迪克群](https://en.wikipedia.org/wiki/Grothendieck_group)推广到一族高阶群 $K_n$。名称中的"K"来自德语 *Klasse*（类）。它既是环上的[同调理论](https://en.wikipedia.org/wiki/Homology_theory)，又是[代数簇](https://en.wikipedia.org/wiki/Algebraic_variety)上的[上同调理论](https://en.wikipedia.org/wiki/Cohomology_theory)，在[代数几何](./代数几何.md)、[代数数论](./代数数域.md)与[代数拓扑](https://en.wikipedia.org/wiki/Algebraic_topology)之间有深刻联系。
+**代数 K 理论**（英语：algebraic K-theory）是[数学](./数学.md)中的一个重要研究领域，它把[环](https://en.wikipedia.org/wiki/Ring_(mathematics))与[概形](./环的谱.md)上的[向量丛](https://en.wikipedia.org/wiki/Vector_bundle)（或更一般地，[投射模](https://en.wikipedia.org/wiki/Module_(mathematics))与[凝聚层](https://en.wikipedia.org/wiki/Coherent_sheaf)）的[格罗滕迪克群](https://en.wikipedia.org/wiki/Grothendieck_group)推广到一族高阶群 $K_n$。名称中的"K"来自德语 *Klasse*（类）。它既是环上的[同调理论](https://en.wikipedia.org/wiki/Homology_theory)，又是[代数簇](./代数簇.md)上的[上同调理论](https://en.wikipedia.org/wiki/Cohomology_theory)，在[代数几何](./代数几何.md)、[代数数论](./代数数域.md)与[代数拓扑](https://en.wikipedia.org/wiki/Algebraic_topology)之间有深刻联系。
 
 低阶 K 群先被发现，其含义可用其他代数结构充分描述。例如若 $F$ 是[域](./域（数学）.md)，则 $K_0(F)\cong\Z$，与[向量空间维数](https://en.wikipedia.org/wiki/Dimension_%28vector_space%29)的概念密切相关；对[交换环](./交换环.md) $R$，$K_0(R)$ 与 $R$ 的[皮卡群](./皮卡群.md)相关，而当 $R$ 是[数域](./代数数域.md)的[整数环](./整数环.md)时，这推广了[理想类群](./理想类群.md)的经典构造。$K_1(R)$ 与[单位群](https://en.wikipedia.org/wiki/Group_of_units) $R^\times$ 密切相关；若 $R$ 是域，则它就是单位群。对数域 $F$，$K_2(F)$ 与[类域论](./类域论.md)、[希尔伯特符号](https://en.wikipedia.org/wiki/Hilbert_symbol)以及二次方程在完备化上的可解性有关。相比之下，为环的高阶 K 群找到正确定义是奎伦的一项艰难成就，而关于代数簇高阶 K 群的许多基本事实直到 Thomason 的工作才为人所知。
 
@@ -10,7 +10,7 @@ title: 代数K理论
 
 ### 格罗滕迪克群 $K_0$
 
-19 世纪，黎曼与其学生罗赫证明了今称[黎曼–罗赫定理](./黎曼–罗赫定理.md)的结果。若 $X$ 是[黎曼面](./黎曼球面.md)，则 $X$ 上[亚纯函数](./亚纯函数.md)之集与亚纯[微分形式](https://en.wikipedia.org/wiki/Differential_form)之集都是向量空间。$X$ 上的[线丛](https://en.wikipedia.org/wiki/Line_bundle)确定这些空间的子空间；若 $X$ 是射影的，则这些子空间有限维。黎曼–罗赫定理断言这些子空间维数之差等于线丛的次数（衡量扭曲程度）加上 1 减去 $X$ 的亏格。20 世纪中叶，该定理被希策布鲁赫推广到所有代数簇，成为关于[欧拉示性数](https://en.wikipedia.org/wiki/Euler_characteristic)的陈述：代数簇上[向量丛](https://en.wikipedia.org/wiki/Vector_bundle)的欧拉示性数（其上同调群维数的交错和）等于平凡丛的欧拉示性数加上由向量丛的[示性类](https://en.wikipedia.org/wiki/Characteristic_class)带来的修正项。
+19 世纪，黎曼与其学生罗赫证明了今称[黎曼–罗赫定理](./黎曼–罗赫定理.md)的结果。若 $X$ 是[黎曼面](./黎曼球面.md)，则 $X$ 上[亚纯函数](./亚纯函数.md)之集与亚纯[微分形式](https://en.wikipedia.org/wiki/Differential_form)之集都是向量空间。$X$ 上的[线丛](https://en.wikipedia.org/wiki/Line_bundle)确定这些空间的子空间；若 $X$ 是射影的，则这些子空间有限维。黎曼–罗赫定理断言这些子空间维数之差等于线丛的次数（衡量扭曲程度）加上 1 减去 $X$ 的亏格。20 世纪中叶，该定理被希策布鲁赫推广到所有代数簇，成为关于[欧拉示性数](./欧拉示性数.md)的陈述：代数簇上[向量丛](https://en.wikipedia.org/wiki/Vector_bundle)的欧拉示性数（其上同调群维数的交错和）等于平凡丛的欧拉示性数加上由向量丛的[示性类](https://en.wikipedia.org/wiki/Characteristic_class)带来的修正项。
 
 K 理论之名来自格罗滕迪克 1957 年的一个构造，出现在他推广希策布鲁赫定理的[格罗滕迪克–黎曼–罗赫定理](https://en.wikipedia.org/wiki/Grothendieck%E2%80%93Riemann%E2%80%93Roch_theorem)中。设 $X$ 是光滑代数簇。格罗滕迪克给 $X$ 上每个向量丛配一个不变量，即其**类**；$X$ 上所有类之集被记作 $K(X)$（取自德语 *Klasse*）。按定义，$K(X)$ 是 $X$ 上向量丛同构类的[自由阿贝尔群](https://en.wikipedia.org/wiki/Abelian_group)的[商群](./群（数学）.md)，故为阿贝尔群。若向量丛 $V$ 对应的基元素记作 $[V]$，则对每个短正合列
 
@@ -68,7 +68,7 @@ $$
 
 若 $M,N$ 不假定单连通，则 *h* 配边未必是柱体。分别由 Mazur、Stallings 与 Barden 得到的 *s* 配边定理解释了一般情形：*h* 配边是柱体当且仅当包含 $M\subset W$ 的怀特海挠为零。这推广了 *h* 配边定理，因为单连通假设蕴含相应怀特海群平凡。事实上 *s* 配边定理蕴含 *h* 配边的同构类与怀特海群元素之间存在双射。
 
-与 *h* 配边存在性相关的显然问题是其唯一性，自然的等价概念是[同伦](https://en.wikipedia.org/wiki/Homotopy)。Cerf 证明：对维数至少 5 的单连通光滑流形 $M$，*h* 配边的同伦等价于称为伪同伦的较弱概念。Hatcher 与 Wagoner 研究了伪同伦空间的连通分支，把它与 $K_2(\Z\pi)$ 的一个商群联系起来。
+与 *h* 配边存在性相关的显然问题是其唯一性，自然的等价概念是[同伦](./同伦.md)。Cerf 证明：对维数至少 5 的单连通光滑流形 $M$，*h* 配边的同伦等价于称为伪同伦的较弱概念。Hatcher 与 Wagoner 研究了伪同伦空间的连通分支，把它与 $K_2(\Z\pi)$ 的一个商群联系起来。
 
 *s* 配边定理的恰当语境是 *h* 配边的分类空间。若 $M$ 是 CAT 流形，则 $H^{\mathrm{CAT}}(M)$ 是分类 $M$ 上 *h* 配边丛的空间。*s* 配边定理可重述为：该空间的连通分支集就是 $\pi_1(M)$ 的怀特海群。这个空间包含的信息严格多于怀特海群。对这些问题的考察促使 Waldhausen 引入其空间的代数 K 理论：$M$ 的代数 K 理论是一个空间 $A(M)$，其构造使其对高阶 K 群所起的作用本质上与 $K_1(\Z\pi_1(M))$ 对 $M$ 所起的作用相同。特别地，Waldhausen 证明存在从 $A(M)$ 到空间 $Wh(M)$ 的映射，它推广了 $K_1(\Z\pi_1(M))\to Wh(\pi_1(M))$，且其同伦纤维是一个同调理论。
 
@@ -90,7 +90,7 @@ Lichtenbaum 猜想：数域的 [ζ 函数](./戴德金ζ函数.md)的特殊值�
 
 对素数 $l$ 局部化的必要性使 Browder 想到应当有带有限系数的 K 理论变体。他引入了作为 $\Z/l\Z$ 向量空间的 K 理论群 $K_n(R;\Z/l\Z)$，并找到了拓扑 K 理论中 Bott 元素的类似物。Soulé 用这一理论构造了"平展[陈类](https://en.wikipedia.org/wiki/Chern_class)"，即拓扑陈类的类似物，把代数 K 理论的元素映为[平展上同调](./平展上同调.md)中的类。与代数 K 理论不同，平展上同调高度可算，故平展陈类成为探测 K 理论中元素存在性的有效工具。随后 Dwyer 与 Friedlander 发明了平展拓扑下 K 理论的类似物，称平展 K 理论。对复数上定义的簇，平展 K 理论同构于拓扑 K 理论；而且平展 K 理论容许一个类似奎伦所猜想谱序列的谱序列。Thomason 约在 1980 年证明：把 Bott 元素取逆后，带有限系数的代数 K 理论同构于平展 K 理论。
 
-整个 1970 年代与 1980 年代初，奇异簇上的 K 理论仍缺乏恰当基础。人们相信奎伦的 K 理论给出了正确的群，但并不知道这些群具备全部预期性质。为此代数 K 理论必须重述，这由 Thomason 在一部冗长的专著中完成（他把该书部分归功于已故友人 Trobaugh）。Thomason 把 Waldhausen 的 K 理论构造与格罗滕迪克《代数几何 Séminaire》第六卷中相交理论的基础结合起来；在那里 $K_0$ 用代数簇上层的复形描述。Thomason 发现，若在层的[导出范畴](https://en.wikipedia.org/wiki/Derived_category)中工作，则一个层复形何时能从簇的开子集延拓到整个簇有简单描述。把 Waldhausen 的 K 理论构造应用于导出范畴，Thomason 得以证明代数 K 理论具备上同调理论的全部预期性质。
+整个 1970 年代与 1980 年代初，奇异簇上的 K 理论仍缺乏恰当基础。人们相信奎伦的 K 理论给出了正确的群，但并不知道这些群具备全部预期性质。为此代数 K 理论必须重述，这由 Thomason 在一部冗长的专著中完成（他把该书部分归功于已故友人 Trobaugh）。Thomason 把 Waldhausen 的 K 理论构造与格罗滕迪克《代数几何 Séminaire》第六卷中相交理论的基础结合起来；在那里 $K_0$ 用代数簇上层的复形描述。Thomason 发现，若在层的[导出范畴](./导出范畴.md)中工作，则一个层复形何时能从簇的开子集延拓到整个簇有简单描述。把 Waldhausen 的 K 理论构造应用于导出范畴，Thomason 得以证明代数 K 理论具备上同调理论的全部预期性质。
 
 1976 年，Dennis 发现了基于 [Hochschild 同调](https://en.wikipedia.org/wiki/Hochschild_homology)的全新计算技术，其核心是 Dennis 迹映射——从 K 理论到 Hochschild 同调的同态。Dennis 迹映射对有限系数 K 理论的计算似乎有效，但对有理计算效果较差。Goodwillie 受其"函子演算"启发，猜想存在介于 K 理论与 Hochschild 同调之间的理论，称之为拓扑 Hochschild 同调，因为其基环应是球谱。1980 年代中期，Bökstedt 给出了满足 Goodwillie 几乎全部猜想性质的拓扑 Hochschild 同调定义，使进一步计算 K 群成为可能。Bökstedt 版本的 Dennis 迹映射是谱的变换 $K\to THH$，它通过 $THH$ 上圆周作用的不动点分解，提示了与[循环同调](https://en.wikipedia.org/wiki/Cyclic_homology)的关系。在证明[诺维科夫猜想](https://en.wikipedia.org/wiki/Novikov_conjecture)的代数 K 理论类似物的过程中，Bökstedt、Hsiang 与 Madsen 引入了拓扑循环同调。
 
@@ -319,7 +319,7 @@ $K_{2i+1}(\Z)$ 的挠子群以及有限群 $K_{4k+2}(\Z)$ 的阶已被确定，�
 
 [Parshin 猜想](https://en.wikipedia.org/wiki/Parshin%27s_conjecture)涉及有限域上光滑簇的高阶代数 K 群，断言此时这些群在模挠意义下为零。
 
-另一个由 Bass 提出的基本猜想（[Bass 猜想](https://en.wikipedia.org/wiki/Bass%27_conjecture)）断言：当 $A$ 是有限生成的 $\Z$ 代数时，所有群 $G_n(A)$ 都有限生成。
+另一个由 Bass 提出的基本猜想（[Bass 猜想](./巴斯猜想.md)）断言：当 $A$ 是有限生成的 $\Z$ 代数时，所有群 $G_n(A)$ 都有限生成。
 
 ## 参见
 
@@ -341,5 +341,5 @@ $K_{2i+1}(\Z)$ 的挠子群以及有限群 $K_{4k+2}(\Z)$ 的阶已被确定，�
 
 ## 外部链接
 
-- [Algebraic K-theory](https://en.wikipedia.org/wiki/Algebraic_K-theory)（英文维基百科）
+- [Algebraic K-theory](./代数K理论.md)（英文维基百科）
 - [Topological K-theory](https://en.wikipedia.org/wiki/Topological_K-theory)（英文维基百科）
