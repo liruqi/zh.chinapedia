@@ -45,6 +45,11 @@ npm run build
 **4 GB 堆即可编完主站**，6 GB 上限给容器留足余量。单纯调大 `--max-old-space-size`
 无解——堆上限不能超过容器物理内存。
 
+**为什么关 `swcHtmlMinimizer`**：它是 Docusaurus 唯一在 SSG 阶段直接 require 的
+原生 npm 包（`@swc/html`）。CF 构建盘上加载会抛 `ERR_SWC_NATIVE_CACHE`，整个构建
+失败。关掉后 HTML 压缩回退到纯 JS 的 `html-minifier-terser`；JS/CSS 压缩仍在
+Rspack 内置的 SWC / LightningCSS 里完成，不受影响（见 `docusaurus.config.js`）。
+
 **为什么不再全量编译**：Docusaurus 会把 9711 篇 MDX 全塞进一个 webpack 模块图并单进程
 SSG，实测 12 分钟就吃掉 4 GB 堆 OOM；全量构建本地约 client 24m + server 7m，
 CF 的 20 分钟上限无论如何都不够。混合构建让主站走 `SKIP_WOW=1`，这 9710 篇由
