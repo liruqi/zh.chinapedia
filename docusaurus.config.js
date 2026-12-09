@@ -50,17 +50,21 @@ const config = {
     // devDependency 安装，`npm run build`（--skip-wow）会自动设 FASTER=1；
     // 也可手动 `npm run build:faster` 用于全量构建。
     //
-    // 注意两点：
+    // 注意三点：
     // - 老名字是 `experimental_faster`，3.10 起已改名 `faster`，用老名字会直接报错。
     // - 别用 `faster: true` 这个快捷写法：它会把 `ssgWorkerThreads` 也打开，
     //   而该项要求 `v4.removeLegacyPostBuildHeadAttribute` 为 true，否则构建报错。
-    //   所以这里显式列要开的项，把那两个跳过去。
+    //   所以这里显式列要开的项，把该项跳过去。
+    // - `swcHtmlMinimizer` 必须关：它是唯一由 Docusaurus 在 SSG 阶段直接 require 的
+    //   原生 npm 包（@swc/html）。Cloudflare 构建盘上加载会抛 ERR_SWC_NATIVE_CACHE，
+    //   导致整个构建失败。关掉后 HTML 压缩回退到纯 JS 的 html-minifier-terser。
+    //   JS/CSS 压缩不受影响——Rspack 下由 @rspack 内置的 SWC / LightningCSS 完成。
     ...(process.env.FASTER === '1'
       ? {
           faster: {
             swcJsLoader: true,
             swcJsMinimizer: true,
-            swcHtmlMinimizer: true,
+            swcHtmlMinimizer: false,
             lightningCssMinimizer: true,
             mdxCrossCompilerCache: true,
             rspackBundler: true,
