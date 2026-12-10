@@ -90,6 +90,21 @@ Docusaurus 的 `href` 仍然会渲染成 React Router 的 `<Link>`，点击后�
 `name` 必须与控制台里的 Worker 名一致；`html_handling=auto-trailing-slash` 会把
 `/wiki/wow/...` 映射到对应的 `.html` 文件。
 
+#### 旧 URL 重定向（`static/_redirects`）
+
+Workers Static Assets 支持与 Pages 相同的 `_redirects` 文件：放在 `static/` 下，
+构建时会被复制到 `build/` 根目录，Cloudflare 自动识别。**重命名或删除词条时必须同步加规则**，
+否则旧链接会直接 404（已收录的搜索结果尤其明显）。
+
+规则写法（源路径必须以 `/` 开头且**不能含空格**，中文用百分号编码）：
+
+```text
+/wiki/math/Weil%20%E7%8C%9C%E6%83%B3/  /wiki/math/%E9%9F%A6%E4%BC%8A%E7%8C%9C%E6%83%B3/  301
+```
+
+目标统一带结尾斜杠，与 `html_handling=auto-trailing-slash` 对齐，避免多一跳重定向。
+单个 `_redirects` 最多 2000 条规则。
+
 ### 3. 停止现有的 dev server
 
 找到当前运行的 dev server 进程：
