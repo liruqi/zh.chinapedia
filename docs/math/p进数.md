@@ -27,7 +27,7 @@ $$
 
 $p$ 进数最早由 [Kurt Hensel](https://en.wikipedia.org/wiki/Kurt_Hensel) 于 1897 年描述；不过事后看来，[Ernst Kummer](https://en.wikipedia.org/wiki/Ernst_Kummer) 早期的一些工作可解释为隐含地使用了 $p$ 进数。
 
-对每个素数 $p$，$p$ 进数构成一个[域](./域（数学）.md)。$p$ 进数的定义可推广到 $p$ 不是素数的情形。然而当 $p$ 是素数 $q$ 的[幂](./素数幂.md)时，这些推广的 $p$ 进数可与 $q$ 进数等同；否则推广的 $p$ 进数不构成域。因此文献中很少遇到这类推广。
+对每个素数 $p$，$p$ 进数构成一个[域](./域.md)。$p$ 进数的定义可推广到 $p$ 不是素数的情形。然而当 $p$ 是素数 $q$ 的[幂](./素数幂.md)时，这些推广的 $p$ 进数可与 $q$ 进数等同；否则推广的 $p$ 进数不构成域。因此文献中很少遇到这类推广。
 
 ## 动机
 
@@ -39,7 +39,7 @@ $p$ 进数最早由 [Kurt Hensel](https://en.wikipedia.org/wiki/Kurt_Hensel) 于
 
 [Kurt Hensel](https://en.wikipedia.org/wiki/Kurt_Hensel) 发现了一种方法：取定素模 $p$，用 [Hensel 引理](https://en.wikipedia.org/wiki/Hensel%27s_lemma)把模 $p$ 的解逐次提升到模 $p^2$、$p^3$……。这个过程产生一个无限的剩余序列，而 $p$ 进数就定义为这种序列的"极限"。
 
-本质上，$p$ 进数允许"一次性地对一切 $e$ 取模 $p^e$"。$p$ 进数区别于普通模算术的一个显著特征是：$p$ 进数之集 $\mathbb{Q}_p$ 构成一个[域](./域（数学）.md)，使除以 $p$ 成为可能（与模 $p^e$ 运算不同）。此外映射 $\mathbb{Z}\hookrightarrow\mathbb{Z}_p$ 是[单射](https://en.wikipedia.org/wiki/Injective_function)，所以约化到 $p$ 进数时信息损失不大。
+本质上，$p$ 进数允许"一次性地对一切 $e$ 取模 $p^e$"。$p$ 进数区别于普通模算术的一个显著特征是：$p$ 进数之集 $\mathbb{Q}_p$ 构成一个[域](./域.md)，使除以 $p$ 成为可能（与模 $p^e$ 运算不同）。此外映射 $\mathbb{Z}\hookrightarrow\mathbb{Z}_p$ 是[单射](https://en.wikipedia.org/wiki/Injective_function)，所以约化到 $p$ 进数时信息损失不大。
 
 ## 直观描述
 
@@ -82,7 +82,7 @@ $$
 
 等价地，每个 $p$ 进数都形如 $\frac{x}{p^k}$，其中 $x$ 是 $p$ 进整数。
 
-对任何非零 $p$ 进数 $x$，其[乘法逆元](https://en.wikipedia.org/wiki/Multiplicative_inverse) $\frac{1}{x}$ 也是 $p$ 进数，可用[长除法](https://en.wikipedia.org/wiki/Long_division)的变体算出。正因如此，$p$ 进数构成一个[域](./域（数学）.md)，记作 $\mathbb{Q}_p$ 或 $\mathbf{Q}_p$。
+对任何非零 $p$ 进数 $x$，其[乘法逆元](https://en.wikipedia.org/wiki/Multiplicative_inverse) $\frac{1}{x}$ 也是 $p$ 进数，可用[长除法](https://en.wikipedia.org/wiki/Long_division)的变体算出。正因如此，$p$ 进数构成一个[域](./域.md)，记作 $\mathbb{Q}_p$ 或 $\mathbf{Q}_p$。
 
 ### 作为模 $p^k$ 的剩余序列
 
@@ -152,7 +152,7 @@ $$
 
 $p$ 进数的除法也可"形式地"通过[形式幂级数的除法](https://en.wikipedia.org/wiki/Formal_power_series#Division)完成，只需留心"进位"。
 
-有了这些运算，$p$ 进数之集构成一个[域](./域（数学）.md)，记作 $\mathbb{Q}_p$。
+有了这些运算，$p$ 进数之集构成一个[域](./域.md)，记作 $\mathbb{Q}_p$。
 
 ### 作为等价类
 
@@ -197,7 +197,7 @@ $$
 标准化的唯一性使任何 $p$ 进数都可由相应的标准化 $p$ 进级数唯一表示。级数等价与运算的相容性几乎立即给出 $p$ 进数的基本性质：
 
 * $p$ 进数的*加法*、*乘法*与[乘法逆元](https://en.wikipedia.org/wiki/Multiplicative_inverse)按[形式幂级数](https://en.wikipedia.org/wiki/Formal_power_series)的方式定义，再对结果作标准化。
-* 有了这些运算，$p$ 进数构成一个[域](./域（数学）.md)，它是有理数的[扩域](https://en.wikipedia.org/wiki/Extension_field)。
+* 有了这些运算，$p$ 进数构成一个[域](./域.md)，它是有理数的[扩域](https://en.wikipedia.org/wiki/Extension_field)。
 * 非零 $p$ 进数 $x$ 的*赋值*（常记 $v_p(x)$）是相应标准化级数首个非零项中 $p$ 的指数；零的赋值为 $v_p(0)=+\infty$。
 * 非零 $p$ 进数 $x$ 的 *$p$ 进绝对值*为 $|x|_p=p^{-v(x)}$；零 $p$ 进数有 $|0|_p=0$。
 
@@ -215,7 +215,7 @@ $p$ 进数可定义为*标准化的 $p$ 进级数*。由于常用其它等价定
 
 也可说任何 $p$ 进级数都表示一个 $p$ 进数，因为每个 $p$ 进级数都等价于唯一的标准化 $p$ 进级数。这对定义 $p$ 进数的运算（加、减、乘、除）很有用：运算结果等于对级数作相应运算后再标准化。由于级数运算与等价相容，这良定义了 $p$ 进数上的运算。
 
-有了这些运算，$p$ 进数构成一个[域](./域（数学）.md)，称为 **$p$ 进数域**，记作 $\mathbb{Q}_p$ 或 $\mathbf{Q}_p$。存在唯一的有理数到 $p$ 进数的[域同态](https://en.wikipedia.org/wiki/Field_homomorphism)，把有理数映到其 $p$ 进展开；该同态的[像](https://en.wikipedia.org/wiki/Image_%28mathematics%29)通常与有理数域等同。于是可把 $p$ 进数看作有理数的[扩域](https://en.wikipedia.org/wiki/Extension_field)，把有理数看作 $p$ 进数的[子域](https://en.wikipedia.org/wiki/Subfield_%28mathematics%29)。
+有了这些运算，$p$ 进数构成一个[域](./域.md)，称为 **$p$ 进数域**，记作 $\mathbb{Q}_p$ 或 $\mathbf{Q}_p$。存在唯一的有理数到 $p$ 进数的[域同态](https://en.wikipedia.org/wiki/Field_homomorphism)，把有理数映到其 $p$ 进展开；该同态的[像](https://en.wikipedia.org/wiki/Image_%28mathematics%29)通常与有理数域等同。于是可把 $p$ 进数看作有理数的[扩域](https://en.wikipedia.org/wiki/Extension_field)，把有理数看作 $p$ 进数的[子域](https://en.wikipedia.org/wiki/Subfield_%28mathematics%29)。
 
 非零 $p$ 进数 $x$ 的*赋值*（常记 $v_p(x)$）是表示 $x$ 的任何 $p$ 进级数首个非零项中 $p$ 的指数。约定 $v_p(0)=\infty$。该赋值是[离散赋值](https://en.wikipedia.org/wiki/Discrete_valuation)；它在有理数上的限制就是 $\mathbb{Q}$ 的 $p$ 进赋值，即把有理数分解为 $\frac{n}{d}p^v$（$n,d$ 皆与 $p$ [互质](./互质.md)）时的指数 $v$。
 
@@ -396,7 +396,7 @@ $$
 
 由于 $0$ 可写成平方和，$\mathbb{Q}_p$ 不能成为[有序域](https://en.wikipedia.org/wiki/Ordered_field#Orderability_of_fields)。
 
-[实数](./实数.md)域 $\mathbb{R}$ 只有一个真[代数扩张](https://en.wikipedia.org/wiki/Algebraic_extension)：[复数](./复数（数学）.md) $\mathbb{C}$。也就是说，这个[二次扩张](https://en.wikipedia.org/wiki/Quadratic_extension)已经是[代数闭](https://en.wikipedia.org/wiki/Algebraically_closed_field)的。相比之下，$\mathbb{Q}_p$ 的[代数闭包](https://en.wikipedia.org/wiki/Algebraic_closure) $\overline{\mathbb{Q}_p}$ 具有无穷次数，即 $\mathbb{Q}_p$ 有无穷多个互不等价的代数扩张。与实数情形另一处不同：虽然 $p$ 进赋值到 $\overline{\mathbb{Q}_p}$ 的延拓唯一，但后者（在度量意义下）并不完备。
+[实数](./实数.md)域 $\mathbb{R}$ 只有一个真[代数扩张](https://en.wikipedia.org/wiki/Algebraic_extension)：[复数](./复数.md) $\mathbb{C}$。也就是说，这个[二次扩张](https://en.wikipedia.org/wiki/Quadratic_extension)已经是[代数闭](https://en.wikipedia.org/wiki/Algebraically_closed_field)的。相比之下，$\mathbb{Q}_p$ 的[代数闭包](https://en.wikipedia.org/wiki/Algebraic_closure) $\overline{\mathbb{Q}_p}$ 具有无穷次数，即 $\mathbb{Q}_p$ 有无穷多个互不等价的代数扩张。与实数情形另一处不同：虽然 $p$ 进赋值到 $\overline{\mathbb{Q}_p}$ 的延拓唯一，但后者（在度量意义下）并不完备。
 
 它的（度量）完备化记作 $\mathbb{C}_p$ 或 $\Omega_p$，有时类比复数而称为**复 $p$ 进数**。域 $\mathbb{C}_p$ 是代数闭的。但与 $\mathbb{C}$ 不同，该域不是[局部紧](https://en.wikipedia.org/wiki/Locally_compact)的。
 
