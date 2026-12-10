@@ -62,7 +62,7 @@ $$\zeta_X(s)=\prod_p\zeta_{X_p}(s).$$
 
 哈塞与韦伊猜想：$\zeta_X(s)$ 可[亚纯延拓](https://en.wikipedia.org/wiki/Meromorphic_continuation)到[复平面](./复平面.md)，并满足关于 $s\to n-s$ 的函数方程，其中 $n$ 是 $X$ 的绝对维数。
 
-这一猜想对 $n=1$、对 $\mathbf{Z}$ 上平坦概形 $n>1$ 的某些极特殊情形、以及正特征情形的所有 $n$ 都已证明。由[韦伊猜想](./Weil 猜想.md)（更确切地说，其黎曼猜想部分）可得：zeta 函数可亚纯延拓到 $\operatorname{Re}(s)>n-\tfrac12$ 的范围。
+这一猜想对 $n=1$、对 $\mathbf{Z}$ 上平坦概形 $n>1$ 的某些极特殊情形、以及正特征情形的所有 $n$ 都已证明。由[韦伊猜想](./韦伊猜想.md)（更确切地说，其黎曼猜想部分）可得：zeta 函数可亚纯延拓到 $\operatorname{Re}(s)>n-\tfrac12$ 的范围。
 
 ### 广义黎曼猜想
 

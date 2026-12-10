@@ -4,7 +4,7 @@ title: 代数K理论
 
 **代数 K 理论**（英语：algebraic K-theory）是[数学](./数学.md)中的一个重要研究领域，它把[环](https://en.wikipedia.org/wiki/Ring_(mathematics))与[概形](./环的谱.md)上的[向量丛](https://en.wikipedia.org/wiki/Vector_bundle)（或更一般地，[投射模](https://en.wikipedia.org/wiki/Module_(mathematics))与[凝聚层](https://en.wikipedia.org/wiki/Coherent_sheaf)）的[格罗滕迪克群](https://en.wikipedia.org/wiki/Grothendieck_group)推广到一族高阶群 $K_n$。名称中的"K"来自德语 *Klasse*（类）。它既是环上的[同调理论](https://en.wikipedia.org/wiki/Homology_theory)，又是[代数簇](./代数簇.md)上的[上同调理论](https://en.wikipedia.org/wiki/Cohomology_theory)，在[代数几何](./代数几何.md)、[代数数论](./代数数域.md)与[代数拓扑](https://en.wikipedia.org/wiki/Algebraic_topology)之间有深刻联系。
 
-低阶 K 群先被发现，其含义可用其他代数结构充分描述。例如若 $F$ 是[域](./域（数学）.md)，则 $K_0(F)\cong\Z$，与[向量空间维数](https://en.wikipedia.org/wiki/Dimension_%28vector_space%29)的概念密切相关；对[交换环](./交换环.md) $R$，$K_0(R)$ 与 $R$ 的[皮卡群](./皮卡群.md)相关，而当 $R$ 是[数域](./代数数域.md)的[整数环](./整数环.md)时，这推广了[理想类群](./理想类群.md)的经典构造。$K_1(R)$ 与[单位群](https://en.wikipedia.org/wiki/Group_of_units) $R^\times$ 密切相关；若 $R$ 是域，则它就是单位群。对数域 $F$，$K_2(F)$ 与[类域论](./类域论.md)、[希尔伯特符号](https://en.wikipedia.org/wiki/Hilbert_symbol)以及二次方程在完备化上的可解性有关。相比之下，为环的高阶 K 群找到正确定义是奎伦的一项艰难成就，而关于代数簇高阶 K 群的许多基本事实直到 Thomason 的工作才为人所知。
+低阶 K 群先被发现，其含义可用其他代数结构充分描述。例如若 $F$ 是[域](./域.md)，则 $K_0(F)\cong\Z$，与[向量空间维数](https://en.wikipedia.org/wiki/Dimension_%28vector_space%29)的概念密切相关；对[交换环](./交换环.md) $R$，$K_0(R)$ 与 $R$ 的[皮卡群](./皮卡群.md)相关，而当 $R$ 是[数域](./代数数域.md)的[整数环](./整数环.md)时，这推广了[理想类群](./理想类群.md)的经典构造。$K_1(R)$ 与[单位群](https://en.wikipedia.org/wiki/Group_of_units) $R^\times$ 密切相关；若 $R$ 是域，则它就是单位群。对数域 $F$，$K_2(F)$ 与[类域论](./类域论.md)、[希尔伯特符号](https://en.wikipedia.org/wiki/Hilbert_symbol)以及二次方程在完备化上的可解性有关。相比之下，为环的高阶 K 群找到正确定义是奎伦的一项艰难成就，而关于代数簇高阶 K 群的许多基本事实直到 Thomason 的工作才为人所知。
 
 ## 历史
 
@@ -12,7 +12,7 @@ title: 代数K理论
 
 19 世纪，黎曼与其学生罗赫证明了今称[黎曼–罗赫定理](./黎曼–罗赫定理.md)的结果。若 $X$ 是[黎曼面](./黎曼球面.md)，则 $X$ 上[亚纯函数](./亚纯函数.md)之集与亚纯[微分形式](https://en.wikipedia.org/wiki/Differential_form)之集都是向量空间。$X$ 上的[线丛](https://en.wikipedia.org/wiki/Line_bundle)确定这些空间的子空间；若 $X$ 是射影的，则这些子空间有限维。黎曼–罗赫定理断言这些子空间维数之差等于线丛的次数（衡量扭曲程度）加上 1 减去 $X$ 的亏格。20 世纪中叶，该定理被希策布鲁赫推广到所有代数簇，成为关于[欧拉示性数](./欧拉示性数.md)的陈述：代数簇上[向量丛](https://en.wikipedia.org/wiki/Vector_bundle)的欧拉示性数（其上同调群维数的交错和）等于平凡丛的欧拉示性数加上由向量丛的[示性类](https://en.wikipedia.org/wiki/Characteristic_class)带来的修正项。
 
-K 理论之名来自格罗滕迪克 1957 年的一个构造，出现在他推广希策布鲁赫定理的[格罗滕迪克–黎曼–罗赫定理](https://en.wikipedia.org/wiki/Grothendieck%E2%80%93Riemann%E2%80%93Roch_theorem)中。设 $X$ 是光滑代数簇。格罗滕迪克给 $X$ 上每个向量丛配一个不变量，即其**类**；$X$ 上所有类之集被记作 $K(X)$（取自德语 *Klasse*）。按定义，$K(X)$ 是 $X$ 上向量丛同构类的[自由阿贝尔群](https://en.wikipedia.org/wiki/Abelian_group)的[商群](./群（数学）.md)，故为阿贝尔群。若向量丛 $V$ 对应的基元素记作 $[V]$，则对每个短正合列
+K 理论之名来自格罗滕迪克 1957 年的一个构造，出现在他推广希策布鲁赫定理的[格罗滕迪克–黎曼–罗赫定理](https://en.wikipedia.org/wiki/Grothendieck%E2%80%93Riemann%E2%80%93Roch_theorem)中。设 $X$ 是光滑代数簇。格罗滕迪克给 $X$ 上每个向量丛配一个不变量，即其**类**；$X$ 上所有类之集被记作 $K(X)$（取自德语 *Klasse*）。按定义，$K(X)$ 是 $X$ 上向量丛同构类的[自由阿贝尔群](https://en.wikipedia.org/wiki/Abelian_group)的[商群](./群.md)，故为阿贝尔群。若向量丛 $V$ 对应的基元素记作 $[V]$，则对每个短正合列
 
 $$
 0\to V'\to V\to V''\to 0
@@ -178,7 +178,7 @@ $$
 K_2(\Q)=(\Z/4)^\ast\times\bigoplus_{p\ \text{奇素数}}(\Z/p)^\ast,
 $$
 
-并指出其证明沿用了高斯关于二次互反律的第一个证明。对非阿基米德局部域，$K_2(F)$ 是一个有限[循环群](./群（数学）.md)与一个[可除群](https://en.wikipedia.org/wiki/Divisible_group)的直和。又有 $K_2(\Z)=\Z/2$，一般地数域整数环的 $K_2$ 有限；$K_2(\Z/n)$ 当 $n$ 被 4 整除时为 $\Z/2$，否则为零。
+并指出其证明沿用了高斯关于二次互反律的第一个证明。对非阿基米德局部域，$K_2(F)$ 是一个有限[循环群](./群.md)与一个[可除群](https://en.wikipedia.org/wiki/Divisible_group)的直和。又有 $K_2(\Z)=\Z/2$，一般地数域整数环的 $K_2$ 有限；$K_2(\Z/n)$ 当 $n$ 被 4 整除时为 $\Z/2$，否则为零。
 
 #### 松本定理
 
@@ -270,7 +270,7 @@ $$
 M'\longleftarrow N\longrightarrow M''
 $$
 
-的同构类，其中第一个箭头是容许[满态射](https://en.wikipedia.org/wiki/Epimorphism)，第二个箭头是容许[单态射](https://en.wikipedia.org/wiki/Monomorphism)。（$QP$ 中态射的定义与[动机](./动机（代数几何）.md)范畴中的态射类似。）再用分类空间构造 $BQP$（定义为 $QP$ 的[神经](https://en.wikipedia.org/wiki/Nerve_%28category_theory%29)的[几何实现](https://en.wikipedia.org/wiki/Geometric_realization)）把它变成拓扑空间，于是正合范畴 $P$ 的第 $i$ 个 **K 群**定义为
+的同构类，其中第一个箭头是容许[满态射](https://en.wikipedia.org/wiki/Epimorphism)，第二个箭头是容许[单态射](https://en.wikipedia.org/wiki/Monomorphism)。（$QP$ 中态射的定义与[动机](./动机.md)范畴中的态射类似。）再用分类空间构造 $BQP$（定义为 $QP$ 的[神经](https://en.wikipedia.org/wiki/Nerve_%28category_theory%29)的[几何实现](https://en.wikipedia.org/wiki/Geometric_realization)）把它变成拓扑空间，于是正合范畴 $P$ 的第 $i$ 个 **K 群**定义为
 
 $$
 K_i(P)=\pi_{i+1}\left(\mathrm BQP,0\right),
@@ -325,7 +325,7 @@ $K_{2i+1}(\Z)$ 的挠子群以及有限群 $K_{4k+2}(\Z)$ 的阶已被确定，�
 
 - [皮卡群](./皮卡群.md)
 - [理想类群](./理想类群.md)
-- [动机（代数几何）](./动机（代数几何）.md)
+- [动机（代数几何）](./动机.md)
 - [分次代数](./分次代数.md)
 - [环的谱](./环的谱.md)
 - [拓扑 K 理论](https://en.wikipedia.org/wiki/Topological_K-theory)

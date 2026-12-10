@@ -2,7 +2,7 @@
 title: j 不变量
 ---
 
-在[数学](./数学.md)中，**$j$ 不变量**（英语：$j$-invariant，或 **$j$ 函数**）是[特殊线性群](https://en.wikipedia.org/wiki/Special_linear_group) $\operatorname{SL}(2,\mathbf{Z})$ 的权零[模函数](https://en.wikipedia.org/wiki/Modular_function)，定义在[复数](./复数（数学）.md)的[上半平面](https://en.wikipedia.org/wiki/Upper_half-plane)上。它是唯一在[尖点](https://en.wikipedia.org/wiki/Cusp_%28singularity%29)附近除一个单极点外[全纯](./全纯函数.md)的这类函数，并满足
+在[数学](./数学.md)中，**$j$ 不变量**（英语：$j$-invariant，或 **$j$ 函数**）是[特殊线性群](https://en.wikipedia.org/wiki/Special_linear_group) $\operatorname{SL}(2,\mathbf{Z})$ 的权零[模函数](https://en.wikipedia.org/wiki/Modular_function)，定义在[复数](./复数.md)的[上半平面](https://en.wikipedia.org/wiki/Upper_half-plane)上。它是唯一在[尖点](https://en.wikipedia.org/wiki/Cusp_%28singularity%29)附近除一个单极点外[全纯](./全纯函数.md)的这类函数，并满足
 
 $$j(e^{2\pi i/3})=0,\qquad j(i)=1728=12^3.$$
 
@@ -66,7 +66,7 @@ $$\tau\mapsto\frac{a\tau+b}{c\tau+d},\qquad ad-bc=1,$$
 
 $$|\tau|\ge1,\qquad-\tfrac12<\operatorname{Re}(\tau)\le\tfrac12,\qquad-\tfrac12<\operatorname{Re}(\tau)<0\Rightarrow|\tau|>1.$$
 
-$j(\tau)$ 限制在该区域上时仍恰好一次取到[复数](./复数（数学）.md) $\mathbf{C}$ 中的每个值。换言之，对 $\mathbf{C}$ 中每个 $c$，存在唯一的 $\tau$ 在基本区域内使 $c=j(\tau)$：$j$ 把基本区域映满整个复平面。
+$j(\tau)$ 限制在该区域上时仍恰好一次取到[复数](./复数.md) $\mathbf{C}$ 中的每个值。换言之，对 $\mathbf{C}$ 中每个 $c$，存在唯一的 $\tau$ 在基本区域内使 $c=j(\tau)$：$j$ 把基本区域映满整个复平面。
 
 此外，两个值 $\tau,\tau'\in\mathcal{H}$ 给出同一条椭圆曲线，当且仅当存在 $T\in\operatorname{PSL}(2,\mathbf{Z})$ 使 $\tau=T(\tau')$。这意味着 $j$ 给出从 $\mathbf{C}$ 上椭圆曲线之集到复平面的[双射](https://en.wikipedia.org/wiki/Bijection)。
 
@@ -78,7 +78,7 @@ $j$ 不变量有许多值得注意的性质：
 
 - 若 $\tau$ 是上半平面中使相应椭圆曲线具有[复乘](https://en.wikipedia.org/wiki/Complex_multiplication)的点（即 $\tau$ 是虚[二次域](./二次域.md)中虚部为正的元素，从而 $j$ 有定义），则 $j(\tau)$ 是[代数整数](./代数整数.md)。这些特殊值称为[奇异模](./奇异模.md)。
 - [域扩张](https://en.wikipedia.org/wiki/Field_extension) $\mathbf{Q}(j(\tau),\tau)/\mathbf{Q}(\tau)$ 是阿贝尔扩张，即其[伽罗瓦群](./伽罗瓦群.md)是阿贝尔群。
-- 设 $\Lambda$ 是 $\mathbf{C}$ 中由 $\{1,\tau\}$ 生成的格。容易看出，$\mathbf{Q}(\tau)$ 中在乘法下保持 $\Lambda$ 不变的全部元素构成一个有单位元的环，称为一个[序](https://en.wikipedia.org/wiki/Order_%28ring_theory%29)。以 $\{1,\tau'\}$ 为生成元、与同一序相关联的其它格，定义了 $j(\tau)$ 在 $\mathbf{Q}(\tau)$ 上的[代数共轭](https://en.wikipedia.org/wiki/Conjugate_element_%28field_theory%29) $j(\tau')$。按包含关系排序，$\mathbf{Q}(\tau)$ 中唯一的极大序就是 $\mathbf{Q}(\tau)$ 的代数整数环；以它为关联序的 $\tau$ 值给出 $\mathbf{Q}(\tau)$ 的[非分歧扩张](./分歧（数学）.md)。
+- 设 $\Lambda$ 是 $\mathbf{C}$ 中由 $\{1,\tau\}$ 生成的格。容易看出，$\mathbf{Q}(\tau)$ 中在乘法下保持 $\Lambda$ 不变的全部元素构成一个有单位元的环，称为一个[序](https://en.wikipedia.org/wiki/Order_%28ring_theory%29)。以 $\{1,\tau'\}$ 为生成元、与同一序相关联的其它格，定义了 $j(\tau)$ 在 $\mathbf{Q}(\tau)$ 上的[代数共轭](https://en.wikipedia.org/wiki/Conjugate_element_%28field_theory%29) $j(\tau')$。按包含关系排序，$\mathbf{Q}(\tau)$ 中唯一的极大序就是 $\mathbf{Q}(\tau)$ 的代数整数环；以它为关联序的 $\tau$ 值给出 $\mathbf{Q}(\tau)$ 的[非分歧扩张](./分歧.md)。
 
 这些经典结果是复乘理论的起点。
 
@@ -250,7 +250,7 @@ $$j\left(\frac{1+\sqrt{-163}}{2}\right)=-640320^3.$$
 
 ## 不能分类其它域上的椭圆曲线
 
-$j$ 不变量只对[复数](./复数（数学）.md)上（更一般地，[代数闭域](https://en.wikipedia.org/wiki/Algebraically_closed_field)上）椭圆曲线的同构类敏感。在其它域上存在 $j$ 不变量相同但彼此不同构的椭圆曲线。例如取由多项式
+$j$ 不变量只对[复数](./复数.md)上（更一般地，[代数闭域](https://en.wikipedia.org/wiki/Algebraically_closed_field)上）椭圆曲线的同构类敏感。在其它域上存在 $j$ 不变量相同但彼此不同构的椭圆曲线。例如取由多项式
 
 $$E_1:\ y^2=x^3-25x,\qquad E_2:\ y^2=x^3-4x$$
 
