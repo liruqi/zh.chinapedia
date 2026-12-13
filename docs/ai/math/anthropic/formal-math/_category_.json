@@ -1,0 +1,9 @@
+{
+  "label": "形式化数学仓库 formal-math",
+  "position": 2,
+  "link": {
+    "type": "generated-index",
+    "slug": "ai/math/anthropic/formal-math",
+    "description": "Anthropic 开源仓库 anthropics/formal-math 中七篇人类可读论文的中文译本，涵盖计算复杂性、代数复杂性、泛函分析与格密码学。"
+  }
+}
