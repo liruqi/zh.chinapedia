@@ -38,7 +38,7 @@ tags: [AI数学, OpenAI, 代数, 数理逻辑, 群论, 手稿目录]
 
 构造有限表示无挠非 sofic 群，其 $\mathbb{F}_2$ 上的群代数不是直接有限的，从而在无挠情形下也推翻 Kaplansky 猜想。配套例子在所有构型上给出单射不满射的元胞自动机，反驳 Gottschalk 的 surjunctivity 猜想。另一个反例是整群环矩阵，在有理群环上可逆，其 Fuglede–Kadison 行列式严格介于零与一之间，推翻无限制的行列式猜想。
 
-*手稿*：Torsion-free direct-finiteness counterexample（无挠直接有限性反例）· Characteristic two（特征二）· Determinant（行列式）· Odd characteristic（奇特征）
+*手稿*：Torsion-free direct-finiteness counterexample（无挠直接有限性反例）· Characteristic two（特征二）· Determinant（群环行列式猜想的反例）· Odd characteristic（奇特征）
 
 ### 198 · 小有限维数猜想的反例
 
@@ -92,7 +92,7 @@ tags: [AI数学, OpenAI, 代数, 数理逻辑, 群论, 手稿目录]
 
 某些有限格不是任何有限代数的同余格，对有限格表示问题给出否定答案。更有甚者，没有算法判定一个有限格是否有这种表示，或是否为某有限群的满子群区间。
 
-*手稿*：Characterization and undecidability（刻画与不可判定性）· Negative solution（否定解）
+*手稿*：Characterization and undecidability（刻画与不可判定性）· Negative solution（有限格表示问题的否定解）
 
 ### 207 · $\ell^1$-Bass 与复 Bass 迹猜想
 
@@ -210,7 +210,7 @@ tags: [AI数学, OpenAI, 代数, 数理逻辑, 群论, 手稿目录]
 
 每个有限秩 Artin 群的 Salvetti 复形都是非球的，证明 Artin $K(\pi,1)$ 猜想。其抛物子群的任意交仍为抛物，证明抛物交猜想。另有一个显式 Artin 群，在任何非空真 CAT(0) 空间上都没有真余紧等距作用。
 
-*手稿*：Artin $K(\pi,1)$（Artin $K(\pi,1)$）· No geometric CAT(0) action（无几何 CAT(0) 作用）· Parabolic intersections（抛物交）
+*手稿*：Artin $K(\pi,1)$（调和高度与 Artin $K(\pi,1)$ 猜想）· No geometric CAT(0) action（无几何 CAT(0) 作用）· Parabolic intersections（抛物交）
 
 ### 255 · 虚拟多循环群的拟等距刚性
 

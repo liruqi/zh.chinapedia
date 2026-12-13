@@ -102,7 +102,7 @@ $G_{\mathbb{Q}}$ 的每个连续、奇、绝对不可约的二维 2 进表示，
 
 证明 $\mathbb{Q}$ 上的阿贝尔 Zilber–Pink 猜想：每个不可约子簇相对其最小包含挠余集只有有限多个极大非典型子簇。另在 Siegel 三次簇 $\mathcal{A}_2$ 中证明完整曲线情形，并给出 $\mathbb{Q}$ 上无边界、无归约假设的 Hodge 一般曲线、$E\times$ CM 分量、四元数除子点与椭圆平方等相关结果。
 
-*手稿*：Hodge-generic curves defined over $\mathbb{Q}$, without boundary or reduction assumptions（$\mathbb{Q}$ 上无边界与归约假设的 Hodge 一般曲线）· Abelian Zilber–Pink（阿贝尔 Zilber–Pink）· $E\times$ CM component（$E\times$ CM 分量）· Quaternionic division points（四元数除子点）· Elliptic squares（椭圆平方）
+*手稿*：Abelian Zilber–Pink（阿贝尔 Zilber–Pink）· $E\times$ CM component（$E\times$ CM 分量）· Quaternionic division points（四元数除子点）· Elliptic squares（椭圆平方）
 
 ## 017 · $\pi$ 的无理性指数为 2
 

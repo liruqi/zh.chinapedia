@@ -292,7 +292,7 @@ $$\int_M (\mathrm{Scal}^-_g)^{n/2}\,dV_g\ \ge\ a_n\,\lVert M\rVert,$$
 
 无限制的四维圆盘嵌入猜想失效：带框代数对偶球不足以得到互不相交的局部平坦张成圆盘。特别地，自由群 $F_2$ 在 Freedman–Quinn 意义下不是「好」的。另构造一个有限表示的四维整 Poincaré 对偶群，它有有限分类空间，却不是任何闭非球拓扑四维流形的基本群，从而推翻 Wall 的猜想。
 
-*手稿*：Boundary-only obstruction（仅边界障碍）· Marked tensor obstruction（带标记张量障碍）· PD4 group without aspherical manifold model（无非球流形模型的 PD4 群）
+*手稿*：Boundary-only obstruction（四维圆盘嵌入的纯边界障碍）· Marked tensor obstruction（带标记张量障碍）· PD4 group without aspherical manifold model（无非球流形模型的 PD4 群）
 
 ### 306 · $S^3$ 中纽结的纯装饰手术猜想
 
@@ -394,4 +394,4 @@ $S^3$ 中非平凡光滑纽结上不同的 Dehn 手术斜率，永不产生保�
 
 光滑四维 Poincaré 猜想为假。Khovanov 同调检测出异种四维球面，且无论怎样作柄分解，都需要一维柄与三维柄；它还检测出标准 $S^4$ 中一个光滑打结的二维球面，其纽结群为无限循环群。非阿贝尔单极子次数给出 $S^4$ 的无穷多个两两不微分同胚的光滑化，其 Yamabe 不变量至多为 $-8\sqrt{2}\,\pi$；其中一个的不变量恰为 $-8\sqrt{2}\,\pi$，且不由任何共形类取得。该球面在定向光滑同伦四维球面的连通和幺半群中生成一个自由循环子幺半群，整个幺半群不是有限生成的。在一族无限例子中，若两个和的指标集合无公共元素，则除非两者皆空，它们不微分同胚——即使允许重复并忘记定向。
 
-*手稿*：Khovanov homology（Khovanov 同调）· Skein width（Skein 宽度）· Knotted two-sphere（打结的二维球面）· Monopole degrees（单极子次数）· Exact Yamabe invariant（精确 Yamabe 不变量）· Connected sums（连通和）
+*手稿*：Khovanov homology（Khovanov 同调检测的异种四维球面）· Skein width（四维中的粘合、扫描算子与 skein 宽度）· Knotted two-sphere（打结的二维球面）· Monopole degrees（单极子次数）· Exact Yamabe invariant（精确 Yamabe 不变量）· Connected sums（连通和）
