@@ -1,0 +1,9 @@
+{
+  "label": "OpenAI",
+  "position": 2,
+  "link": {
+    "type": "generated-index",
+    "slug": "ai/math/openai",
+    "description": "OpenAI 在数学研究、开放猜想攻关及 Lean 形式化方面的最新成果与预印本追踪。"
+  }
+}

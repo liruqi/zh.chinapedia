@@ -1,0 +1,9 @@
+{
+  "label": "数学成果",
+  "position": 2,
+  "link": {
+    "type": "generated-index",
+    "slug": "ai/math",
+    "description": "收录人工智能实验室（OpenAI、Anthropic 等）在数学研究与形式化证明领域的最新成果。"
+  }
+}
