@@ -24,6 +24,18 @@ tags: [AI数学, Anthropic, Claude, Lean]
 * Michael Rubinstein 核验看板与证明纲要：[mrubinst.github.io/grh-lean-verification/](https://mrubinst.github.io/grh-lean-verification/) / [alpoge_claude_grh](https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/)
 * 外部基准测试：Claude 系列模型（如 Claude Fable 5 / Opus 等）在 Epoch AI 的研究级基准 FrontierMath 与国际数学奥林匹克（IMO）风格的自主代理测试中亦居前列；2026 年底 Anthropic 同时针对密码学相关高阶数学推理增设了安全护栏限制。
 
+## 形式化数学仓库的论文译本
+
+Anthropic 另有一个公开仓库 [anthropics/formal-math](https://github.com/anthropics/formal-math)，收录六个 Lean 4 工程；其中四个附带 Claude 撰写的原始论文（`eth`、`vp-vnp`、`isp-hilbert-spaces` 与 `lattices` 下的四篇），共七篇已全文译出并归入[形式化数学仓库 formal-math](./formal-math/index.md)：
+
+* [不变子空间问题的反例（$\ell^2$ 上）](./formal-math/isp-hilbert-spaces.md)
+* [3-SAT 的 $2^{o(n)}$ 时间算法（否证 ETH）](./formal-math/eth.md)
+* [任意域上 $VP \ne VNP$](./formal-math/vp-vnp.md)
+* [整数格与模格上的银河级拟多项式量子算法](./formal-math/lattices-01-quantum-algorithms.md)
+* [近似 search SVP 归约到 SIS、SIVP，量子归约到 LWE 与 GapSVP](./formal-math/lattices-02-search-svp-sis-lwe.md)
+* [对偶攻击的逆命题，以及小噪声率下 SIVP 与 LWE 的量子等价](./formal-math/lattices-03-dual-attack-converse.md)
+* [由 $\tilde O(n)$ 内 GapSVP 出发的公钥加密（经典归约）](./formal-math/lattices-04-pke-from-gapsvp.md)
+
 ## 后续分篇规划
 
 随更多可读化分析与后续论文发表，可按需从本总览拆分为独立词条：
