@@ -1,0 +1,9 @@
+{
+  "label": "Anthropic",
+  "position": 3,
+  "link": {
+    "type": "generated-index",
+    "slug": "ai/math/anthropic",
+    "description": "Anthropic 与 Claude 在形式化数学证明及研究协作方面的最新成果与代码仓库追踪。"
+  }
+}
