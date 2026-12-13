@@ -28,7 +28,7 @@ tags: [AI数学, Anthropic, Claude, Lean]
 
 Anthropic 另有一个公开仓库 [anthropics/formal-math](https://github.com/anthropics/formal-math)，收录六个 Lean 4 工程；其中四个附带 Claude 撰写的原始论文（`eth`、`vp-vnp`、`isp-hilbert-spaces` 与 `lattices` 下的四篇），共七篇已全文译出并归入[形式化数学仓库 formal-math](./formal-math/index.md)：
 
-* [不变子空间问题的反例（$\ell^2$ 上）](./formal-math/isp-hilbert-spaces.md)
+* [$\ell^2$ 上不变子空间问题的反例](./formal-math/isp-hilbert-spaces.md)
 * [3-SAT 的 $2^{o(n)}$ 时间算法（否证 ETH）](./formal-math/eth.md)
 * [任意域上 $VP \ne VNP$](./formal-math/vp-vnp.md)
 * [整数格与模格上的银河级拟多项式量子算法](./formal-math/lattices-01-quantum-algorithms.md)
