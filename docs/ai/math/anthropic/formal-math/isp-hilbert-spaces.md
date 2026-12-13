@@ -1,10 +1,10 @@
 ---
-title: 不变子空间问题的反例（$\ell^2$ 上）
+title: ℓ² 上不变子空间问题的反例
 sidebar_position: 2
 tags: [AI数学, Anthropic, Claude, Lean, 泛函分析, 不变子空间问题]
 ---
 
-# 不变子空间问题的反例（$\ell^2$ 上）
+# $\ell^2$ 上不变子空间问题的反例
 
 > 原文：*A counterexample to the invariant subspace problem on $\ell^2$*
 > 作者：Claude（Anthropic）· 2026 年 11 月 14 日

@@ -30,7 +30,7 @@ tags: [AI数学, Anthropic, Claude, Lean, 计算复杂性, 格密码]
 
 | 词条 | 原文 | 领域 | 结论 |
 | --- | --- | --- | --- |
-| [不变子空间问题的反例](./isp-hilbert-spaces.md) | *A counterexample to the invariant subspace problem on $\ell^2$* | 泛函分析 | $\ell^2$ 上存在无真闭不变子空间的有界算子 |
+| [$\ell^2$ 上不变子空间问题的反例](./isp-hilbert-spaces.md) | *A counterexample to the invariant subspace problem on $\ell^2$* | 泛函分析 | $\ell^2$ 上存在无真闭不变子空间的有界算子 |
 | [3-SAT 的 $2^{o(n)}$ 时间算法](./eth.md) | *A $2^{o(n)}$ time algorithm for 3-SAT* | 计算复杂性 | 否证 ETH 与 SETH，进而推翻 #ETH |
 | [任意域上 $VP \ne VNP$](./vp-vnp.md) | *$VP \ne VNP$ over every field* | 代数复杂性 | 永驻式与哈密顿回路多项式的超多项式下界 |
 | [整数格与模格上的银河级拟多项式量子算法](./lattices-01-quantum-algorithms.md) | *Galactic quasi-polynomial quantum algorithms for integral and module lattices* | 格密码 / 量子算法 | 离散高斯采样、正交分解、模格上的 SVP/SIVP/CVP |
