@@ -9,7 +9,7 @@ import { visit } from 'unist-util-visit';
 const FILE = process.argv[2];
 const src = fs.readFileSync(FILE, 'utf8').replace(/^---\r?\n[\s\S]*?\r?\n---\r?\n/, '');
 const tree = await unified().use(remarkParse).use(remarkGfm).use(remarkMath)
-  .use(remarkRehype).use(rehypeKatex)
+  .use(remarkRehype).use(rehypeKatex,{macros:{'\\R':'\\mathbb{R}','\\C':'\\mathbb{C}','\\N':'\\mathbb{N}','\\Z':'\\mathbb{Z}','\\Q':'\\mathbb{Q}','\\F':'\\mathbb{F}','\\sgn':'\\operatorname{sgn}'}})
   .run(unified().use(remarkParse).use(remarkGfm).use(remarkMath).parse(src));
 let errs = [];
 visit(tree, (n) => {
