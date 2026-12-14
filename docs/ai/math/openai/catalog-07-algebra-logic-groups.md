@@ -1,6 +1,6 @@
 ---
 title: 族目录七：代数、数理逻辑与群论
-sidebar_position: 8
+sidebar_position: 9
 tags: [AI数学, OpenAI, 代数, 数理逻辑, 群论, 手稿目录]
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: openai/math 仓库总览
-sidebar_position: 1
+sidebar_position: 2
 tags: [AI数学, OpenAI, Lean, 手稿目录]
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: 重点手稿导读
-sidebar_position: 10
+sidebar_position: 11
 tags: [AI数学, OpenAI, 手稿导读, 黎曼猜想, abc猜想, 超越数, 复杂性理论, 拓扑]
 ---
 

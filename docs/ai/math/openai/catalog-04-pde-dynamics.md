@@ -1,6 +1,6 @@
 ---
 title: 族目录四：偏微分方程与动力系统
-sidebar_position: 5
+sidebar_position: 6
 tags: [AI数学, OpenAI, 偏微分方程, 动力系统, 遍历论, 手稿目录]
 ---
 

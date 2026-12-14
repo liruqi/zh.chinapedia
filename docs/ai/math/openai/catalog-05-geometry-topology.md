@@ -1,6 +1,6 @@
 ---
 title: 族目录五：凸几何、微分几何与拓扑
-sidebar_position: 6
+sidebar_position: 7
 tags: [AI数学, OpenAI, 凸几何, 微分几何, 手稿目录]
 ---
 
