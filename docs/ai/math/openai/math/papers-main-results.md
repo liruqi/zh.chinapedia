@@ -26,7 +26,7 @@ tags: [AI数学, OpenAI, 手稿导读, 黎曼猜想, abc猜想, 超越数, 复�
 
 ## 一、戴德金 ζ 函数的扩展黎曼猜想
 
-族 [384](catalog-01-number-theory.md)。手稿：*The extended Riemann hypothesis for Dedekind zeta functions*（戴德金 ζ 函数的扩展黎曼猜想），2026-12-11。
+族 [384](catalog-01-number-theory.md)。手稿：*The extended Riemann hypothesis for Dedekind zeta functions*（戴德金 ζ 函数的扩展黎曼猜想），2026-12-11。**全文翻译见 [erh/](erh/index.md)**（22 页，含术语对照表）。
 
 ### 摘要
 

@@ -210,4 +210,4 @@ $G_{\mathbb{Q}}$ 的每个连续、奇、绝对不可约的二维 2 进表示，
 
 证明黎曼猜想并把它推广到每个数域：条带 $0<\operatorname{Re} s<1$ 中[戴德金 ζ 函数](@site/docs/math/戴德金ζ函数.md)的每个零点的实部都是 $1/2$。同样的结论对 Dirichlet $L$ 函数与任意数域上的有限阶 Hecke $L$ 函数成立。
 
-*手稿*：The extended Riemann hypothesis for Dedekind zeta functions（戴德金 ζ 函数的扩展黎曼猜想）
+*手稿*：The extended Riemann hypothesis for Dedekind zeta functions（戴德金 ζ 函数的扩展黎曼猜想）。**全文翻译**见 [erh/index.md](erh/index.md)。
