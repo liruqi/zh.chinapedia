@@ -170,7 +170,7 @@ $$\|P[A]\|\ \le\ 2\sup_{z\in W(A)}\|P(z)\|,$$
 
 构造一个实自反 Banach 空间，它具有渐近中点一致凸的范数，却没有等价的渐近一致凸范数，从而把 Baudier 的分离推广到自反空间。在同一空间中，深度 $k$ 的可数分叉菱形所需的扭曲至少为 $\sqrt{1+k/12}$，因此即使自反，中点一致凸性也不强制菱形扭曲一致有界。
 
-*手稿*：Reflexive tree-space example（自反树空间例）· Midpoint lenses（中点透镜）· Midpoint and tree energies（中点与树能量）· Daugavet subspace moduli（Daugavet 子空间模）· Bounded tree potentials（有界树位势）· Independent products in real $L_1$（实 $L_1$ 中的独立乘积）· Two recursive potentials（两个递归位势）
+*手稿*：Reflexive tree-space example（渐近中点一致凸性与无界菱形失真）· Midpoint lenses（中点透镜）· Midpoint and tree energies（中点与树能量）· Daugavet subspace moduli（Daugavet 子空间模）· Bounded tree potentials（有界树位势）· Independent products in real $L_1$（实 $L_1$ 中的独立乘积）· Two recursive potentials（两个递归位势）
 
 ### 332 · $\ell_1$ 的度量 Markov 余型二
 

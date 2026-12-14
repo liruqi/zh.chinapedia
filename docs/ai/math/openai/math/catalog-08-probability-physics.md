@@ -190,7 +190,7 @@ tags: [AI数学, OpenAI, 概率论, 统计力学, 数理物理, 量子信息, �
 
 在每个空间维数 $n\ge 3$ 上，对光滑单端渐近平坦初值证明尖锐的包围面积时空 Penrose 不等式（在主导能量、弱未来捕获、正包围面积与所述衰减假设下）：用最小包围面积给出不变 ADM 质量的下界，在额外视界假设下有等号刚性。带电的上面积界处理双重子三维数据；高维纯电推广使用匹配的中性定理。
 
-*手稿*：Three-dimensional charged inequality（三维带电不等式）· Higher-dimensional charged reduction（高维带电归约）· Enclosing area, charge, and rigidity（包围面积、电荷与刚性）· Kerr–Newman inequality（Kerr–Newman 不等式）· Electromagnetic tails（电磁尾部）· Nonmaximal anti-de Sitter inequality（非极大反 de Sitter 不等式）· Maximal asymptotically hyperbolic inequality（极大渐近双曲不等式）· Local Schwarzschild–anti-de Sitter inequality（局部 Schwarzschild–反 de Sitter 不等式）· Numerical spacetime（数值时空）· Riemannian endpoint（Riemann 端点）· Equality and rigidity（等号与刚性）· Boundary graphs（边界图）· Bondi-CKS
+*手稿*：Three-dimensional charged inequality（三维带电不等式）· Higher-dimensional charged reduction（高维带电归约）· Enclosing area, charge, and rigidity（包围面积、电荷与刚性）· Kerr–Newman inequality（Kerr–Newman 不等式）· Electromagnetic tails（电磁尾部与 Kerr–Newman Penrose 不等式）· Nonmaximal anti-de Sitter inequality（非极大反 de Sitter 不等式）· Maximal asymptotically hyperbolic inequality（极大渐近双曲不等式）· Local Schwarzschild–anti-de Sitter inequality（局部 Schwarzschild–反 de Sitter 不等式）· Numerical spacetime（时空 Penrose 不等式与包围面积）· Riemannian endpoint（共形流与极小前沿的 Riemann 型 Penrose 不等式）· Equality and rigidity（时空 Penrose 不等式中的等号与刚性）· Boundary graphs（时空 Penrose 不等式的边界图变形）· Area-controlled end replacement and the Bondi Penrose inequality in the CKS class（CKS 类中 Bondi Penrose 不等式的面积控制端点替换）
 
 ### 261 · Anderson 模型的局域化与离域化
 
@@ -226,7 +226,7 @@ tags: [AI数学, OpenAI, 概率论, 统计力学, 数理物理, 量子信息, �
 
 证明 $N(6)=3$，解决 Zauner 的六维互无偏基猜想：$\mathbb{C}^6$ 中有三个这样的基，但不可能有四个。排除性结论是在所述二进制 64 位算术与编译器条件下的完整机器核验计算。独立的配套工作对陶哲轩三次等价类之外的六阶复 Hadamard 矩阵证明 Matolcsi–Ruzsa–Weiner 傅里叶消没猜想。
 
-*手稿*：Maximum number of bases（基的最大数目）· Exact Fourier certificates（精确傅里叶证书）
+*手稿*：Maximum number of bases（六维中相互无偏基的最大数目）· Exact Fourier certificates（精确傅里叶证书）
 
 ### 267 · 正温 Bose–Einstein 凝聚与量子耗尽
 

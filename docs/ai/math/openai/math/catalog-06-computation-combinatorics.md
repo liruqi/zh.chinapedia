@@ -26,7 +26,7 @@ tags: [AI数学, OpenAI, 计算复杂性, 组合数学, 手稿目录]
 
 给出用 $2^{O((\log(L+2))^2)}$ 位运算的确定性算法（$L$ 为二进制输入长度），覆盖通常的平均收益对策及两个独立扩展：在通常对策中计算精确值与最优位置策略，在回合制随机对策中计算非负下极限期望的值集，在非负下极限平均收益与奇偶条件合取时计算获胜集。带符号收益、有理概率与奇偶优先级均不受限制并按二进制编码。
 
-*手稿*：Turn-Based Stochastic Mean-Payoff Games in Deterministic Quasipolynomial Time（回合制随机平均收益对策的确定性拟多项式时间）· Mean-payoff parity games in quasipolynomial time（平均收益奇偶对策的拟多项式时间）· Deterministic algorithm（确定性算法）· Randomized algorithm（随机算法）
+*手稿*：Turn-Based Stochastic Mean-Payoff Games in Deterministic Quasipolynomial Time（回合制随机平均收益对策的确定性拟多项式时间）· Mean-payoff parity games in quasipolynomial time（平均收益奇偶对策的拟多项式时间）· Deterministic algorithm（确定性拟多项式时间的 mean-payoff 博弈）· Randomized algorithm（随机拟多项式时间的 mean-payoff 博弈）
 
 ### 105 · 具完美完备性的 2-to-1 Games 猜想
 
@@ -62,7 +62,7 @@ tags: [AI数学, OpenAI, 计算复杂性, 组合数学, 手稿目录]
 
 在每个度量空间上建立 $k$-server 的随机竞争比 $O(\log^2(k+1))$，与最坏情形下界同阶。一个策略即可服务每个有限 oblivious 请求序列，包括无限无界度量。在有限有理度量上，其一致实现有 polynomial 预处理开销，第 $t$ 次请求的每位开销为输入长度与 $\log(t+1)$ 的多项式，并有一个有限的、依赖实例的加法移动常数。
 
-*手稿*：Squared-logarithmic randomized $k$-server（平方对数随机 $k$-server）· Uniform computation（一致计算）
+*手稿*：Squared-logarithmic randomized $k$-server（平方对数随机 $k$-server）· Uniform computation（平方对数 $k$-server 界的一致计算）
 
 ### 111 · 对抗全知对手的单样本拟阵先知不等式
 
@@ -328,7 +328,7 @@ tags: [AI数学, OpenAI, 计算复杂性, 组合数学, 手稿目录]
 
 以 Zarankiewicz 表述解决 Harary–Hill 猜想与 Turán 砖厂问题，确定每个完全图与完全二部图的交叉数：结论证明经典画法在所有边为连续弧的平面画法中是最优的。
 
-*手稿*：Complete graphs（完全图）· Complete bipartite graphs（完全二部图）
+*手稿*：Complete graphs（完全图的交叉数）· Complete bipartite graphs（完全二部图的交叉数）
 
 ### 166 · 高维 Erdős 不同距离猜想
 

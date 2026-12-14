@@ -154,7 +154,7 @@ $$\bar\kappa(U)\ \ge\ \kappa(F)+\max\{\bar\kappa(V),\ \operatorname{Var}(f)\},$$
 
 对全局 Weil $\mathbb{Q}$-分解、边界有理、有理解析 nef b-数据固定、且具有指定丰沛符号的投射小翻转图的紧 Kähler 四维簇，证明每个现有的广义对数规范翻转序列都终止。另在特征零中，对边界有理的投射对数规范四维簇，证明任意允许的极小模型纲领终止。
 
-*手稿*：Termination of generalized log canonical flips on compact Kähler fourfolds（紧 Kähler 四维簇上广义对数规范翻转的终止）· Termination of generalized-canonical flips on compact Kähler fourfolds（紧 Kähler 四维簇上广义规范翻转的终止）· Log canonical fourfold termination（对数规范四维终止）· Ordinary Kähler fourfold termination（通常 Kähler 四维终止）· Finite Kähler fourfold programs（有限 Kähler 四维纲领）
+*手稿*：Termination of generalized log canonical flips on compact Kähler fourfolds（紧 Kähler 四维簇上广义对数规范翻转的终止）· Termination of generalized-canonical flips on compact Kähler fourfolds（紧 Kähler 四维簇上广义规范翻转的终止）· Log canonical fourfold termination（对数规范四维终止）· Ordinary Kähler fourfold termination（紧 Kähler 四维流形上普通极小模型纲领的终止）· Finite Kähler fourfold programs（紧 Kähler 四维流形上的有限普通极小模型纲领）
 
 ## 057 · Campana 阿贝尔性猜想与特殊簇
 

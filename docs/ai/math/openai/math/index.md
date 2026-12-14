@@ -61,7 +61,7 @@ README 明确点出两处例外：[黎曼猜想](@site/docs/math/黎曼猜想.md
 | 代数、数理逻辑、群论 | 38 | [族目录七：代数、逻辑与群论](catalog-07-algebra-logic-groups.md) |
 | 概率与统计力学、数理物理 | 54 | [族目录八：概率与数理物理](catalog-08-probability-physics.md) |
 
-最受关注的几条主结果另有[重点手稿导读](papers-main-results.md)，给出比族摘要更细的定理陈述与证明思路。
+最受关注的几条主结果另有[重点手稿导读](papers-main-results.md)，给出比族摘要更细的定理陈述与证明思路。全仓库的逐条中英对照——379 族与 748 篇手稿的英文原名对中文译名——另见[中英对照表](bilingual-table.md)。
 
 ## 译文体例与范围
 
