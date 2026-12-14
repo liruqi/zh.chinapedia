@@ -1,6 +1,6 @@
 ---
 title: 族目录三：实复分析、泛函分析与算子代数
-sidebar_position: 4
+sidebar_position: 5
 tags: [AI数学, OpenAI, 泛函分析, 调和分析, 算子代数, 手稿目录]
 ---
 

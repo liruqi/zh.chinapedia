@@ -1,6 +1,6 @@
 ---
 title: 中英对照表
-sidebar_position: 11
+sidebar_position: 12
 tags: [AI数学, OpenAI, 手稿目录, 中英对照]
 ---
 

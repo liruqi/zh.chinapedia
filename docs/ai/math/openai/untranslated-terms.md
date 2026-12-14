@@ -1,6 +1,6 @@
 ---
 title: 未译范围与站内待建词条
-sidebar_position: 12
+sidebar_position: 13
 tags: [AI数学, OpenAI, 待建词条, 手稿目录]
 ---
 

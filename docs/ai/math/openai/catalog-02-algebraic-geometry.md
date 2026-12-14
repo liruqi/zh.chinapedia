@@ -1,6 +1,6 @@
 ---
 title: 族目录二：代数几何与复几何
-sidebar_position: 3
+sidebar_position: 4
 tags: [AI数学, OpenAI, 代数几何, 复几何, 手稿目录]
 ---
 

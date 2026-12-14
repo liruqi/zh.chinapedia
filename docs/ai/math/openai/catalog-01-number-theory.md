@@ -1,6 +1,6 @@
 ---
 title: 族目录一：数论
-sidebar_position: 2
+sidebar_position: 3
 tags: [AI数学, OpenAI, 数论, 手稿目录]
 ---
 

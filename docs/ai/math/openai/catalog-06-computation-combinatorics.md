@@ -1,6 +1,6 @@
 ---
 title: 族目录六：理论计算机科学与组合数学
-sidebar_position: 7
+sidebar_position: 8
 tags: [AI数学, OpenAI, 计算复杂性, 组合数学, 手稿目录]
 ---
 

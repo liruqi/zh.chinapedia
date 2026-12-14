@@ -1,6 +1,6 @@
 ---
 title: 族目录八：概率、统计力学与数理物理
-sidebar_position: 9
+sidebar_position: 10
 tags: [AI数学, OpenAI, 概率论, 统计力学, 数理物理, 量子信息, 手稿目录]
 ---
 
