@@ -198,7 +198,7 @@ $G_{\mathbb{Q}}$ 的每个连续、奇、绝对不可约的二维 2 进表示，
 
 证明 $\mathbb{C}$ 上的 Schanuel 猜想及其对每个素数的 $p$ 进版本。特别地，$e$ 与 $\pi$ 代数无关；复情形还蕴含四指数猜想。实指数域的一阶理论可判定，回答 Tarski 的问题。数 $\pi,\zeta(3),\zeta(5),\dots$ 代数无关，Zagier 的维数公式对多重 ζ 值成立。Mumford–Tate 猜想对 $\mathbb{C}$ 的有限生成子域上的阿贝尔簇与 1-动机成立。Leopoldt 与 Gross–Kuz'min 猜想对每个数域与每个素数成立。
 
-*手稿*：Arithmetic tensor geometry（算术张量几何）· Adelic comparison for tensors and Hodge filtrations（张量与 Hodge 滤链的阿代尔比较）· Monodromy and algebraic relations among periods（单值与周期之间的代数关系）· Schanuel's conjecture（Schanuel 猜想）· The Mumford–Tate conjecture for abelian varieties（阿贝尔簇的 Mumford–Tate 猜想）· Algebraic independence of odd zeta values（奇 ζ 值的代数无关性）· The conjectures of Leopoldt and Gross–Kuz'min（Leopoldt 与 Gross–Kuz'min 猜想）· The p-adic Schanuel conjecture（$p$ 进 Schanuel 猜想）
+*手稿*：Arithmetic tensor geometry（算术张量几何）· Adelic comparison for tensors and Hodge filtrations（张量与 Hodge 滤链的阿代尔比较）· Monodromy and algebraic relations among periods（单值与周期之间的代数关系）· Schanuel's conjecture（Schanuel 猜想）· The Mumford–Tate conjecture for abelian varieties（阿贝尔簇的 Mumford–Tate 猜想）· Algebraic independence of odd zeta values（奇 ζ 值的代数无关性）· The conjectures of Leopoldt and Gross–Kuz'min（Leopoldt 与 Gross–Kuz'min 猜想）· The p-adic Schanuel conjecture（$p$ 进 Schanuel 猜想）。其中 *Arithmetic tensor geometry* 的**全文翻译**见 [atg/index.md](atg/index.md)。
 
 ## 383 · 丢番图问题
 
