@@ -103,7 +103,7 @@ $$c\le\max\bigl\{\operatorname{tow}_6(10^{15}N),\ \operatorname{rad}(abc)^{1+\va
 
 ## 三、算术张量几何
 
-族 [382](catalog-01-number-theory.md)。手稿：*Arithmetic tensor geometry*（算术张量几何），2026-12-11。这是 382 族里提供机器、其余各篇提供结论的那一篇。
+族 [382](catalog-01-number-theory.md)。手稿：*Arithmetic tensor geometry*（算术张量几何），2026-12-11。这是 382 族里提供机器、其余各篇提供结论的那一篇。**全文翻译**见 [atg/index.md](atg/index.md)。
 
 ### 摘要
 
