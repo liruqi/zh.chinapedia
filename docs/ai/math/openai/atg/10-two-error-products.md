@@ -68,7 +68,11 @@ $$g\cdot\pi(y-e_x)>g\cdot\pi(y-e_{x_\nu}).$$
 
 如果对每块瓷砖与每个检验的每条腿都独立地作带符号重标号，这一结论仍然成立：其底层的置换双射地重标号符号，解随之获得一个符号。特别地，固定这些变换之后，理想边界张量的系数为 $0,\pm1$，其支集在每个腔中都双射投影到入向边界腿 $I_g$ 上。图 1 画出了一个三点标号的检验。
 
-> 译注：原文图 1 的图形在 PDF 抽取中碎成符号残片（`o+eb : z` 等）。据图注，它画的是重标号并除以 $R$ 之前的一个内部检验：对一个在 $\{a,b,c\}$ 上共享、取值模 $q$ 的标号，且 $g\cdot a>g\cdot b>g\cdot c$，瓷砖按到 $g$ 的投影递减排序；位于 $\pi(o)+a-b$ 与 $\pi(o)+a-c$ 的两块较早瓷砖供给 $\pi(o)+a$ 处的值，该处的同余决定 $z\bmod q$，瓷砖 $o$ 再把 $z$ 复制到 $\pi(o)+b$ 与 $\pi(o)+c$。
+$$\left.\begin{array}{l}y-e_b\colon u\\y-e_c\colon v\end{array}\right\}\ \longrightarrow\ \underbrace{z=-u-v}_{\text{检验 }y}\ \xrightarrow{\ z\ }\ \underbrace{o=y-e_a}_{\text{复制瓷砖 }o}\ \longrightarrow\ \left\{\begin{array}{l}o+e_b\colon z\\o+e_c\colon z\end{array}\right.$$
+
+**图 1**　重标号并除以 $R$ 之前的一个内部检验：对一个在 $\{a,b,c\}$ 上共享、取值模 $q$ 的标号，且 $g\cdot a>g\cdot b>g\cdot c$。瓷砖按到 $g$ 的投影递减排序。位于 $\pi(o)+a-b$ 与 $\pi(o)+a-c$ 的两块较早瓷砖供给 $\pi(o)+a$ 处的值，该处的同余决定 $z\bmod q$。瓷砖 $o$ 把 $z$ 复制到 $\pi(o)+b$ 与 $\pi(o)+c$。
+
+> 译注：图 1 在原 PDF 中是排版式流程图；初版据 PDF 抽取碎片以文字复述，现据 `openai/math` 仓库 `main.tex` 的 `modular:fig:triple-sweep` 源码复原，只把 `check`、`copy tile` 两个标注译成中文。
 
 *计数入向比特。* 取 $t=R^3$ 份带分离腿的并行副本，并写 $N=tR^{r-1}$。我们将在每个格中心记录修正计数；比特代价在边界尺度下可忽略，因为 $R^r\log(t+1)/N=O(R^{-2}\log R)$。外向比特数是 $O(N)$：每个标号缺失的相邻瓷砖都落在厚度有界的边界层里。若 $M_\nu$ 是单个箱中标号 $\nu$ 的检验个数，则入向容量为
 
