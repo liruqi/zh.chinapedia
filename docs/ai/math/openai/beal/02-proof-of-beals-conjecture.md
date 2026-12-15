@@ -20,19 +20,22 @@ tags: [AI数学, OpenAI, 比尔猜想, 费马大定理, 数论, 全译]
 
 我们对每次成功的归属检验计一次命中，因此同一个恒等式可以贡献多次命中。每个计数从零开始。
 
-```
-插入 $S\gets\{1\}$
-for $b=2,3,\ldots$ while $b^4<N$:
-    $p\gets b^4$
-    repeat:
-        把 $p$ 插入 $S$
-        若 $p>\lfloor(N-1)/b\rfloor$，break
-        $p\gets bp$
-$T\gets S\cup\{b^3:1\le b<2^{19}\}$
-for $u,v\in S$ with $u\le v$:
-    for $w=u+v,\,v-u$:
-        若 $w\in T$，在其行中计一次命中；若 $\gcd(u,v)=1$ 则计一次本原命中
-```
+$$
+\begin{array}{l}
+S\gets\{1\}\\
+\mathbf{for}\ b=2,3,\ldots\ \text{while } b^4<N\\
+\quad p\gets b^4\\
+\quad \mathbf{repeat}\\
+\qquad \text{把 } p \text{ 插入 } S\\
+\qquad \mathbf{if}\ p>\lfloor(N-1)/b\rfloor\ \mathbf{break}\\
+\qquad p\gets bp\\
+T\gets S\cup\{b^3:1\le b<2^{19}\}\\
+\mathbf{for}\ u,v\in S\ \text{with } u\le v\\
+\quad \mathbf{for}\ w=u+v,\,v-u\\
+\qquad \mathbf{if}\ w\in T\text{，在其行中计一次命中；}\\
+\qquad\quad \text{若 }\gcd(u,v)=1\text{ 则计一次本原命中。}
+\end{array}
+$$
 
 我们得到 $|S|=23\,299$、$|T|=546\,773$ 与 $271\,433\,350$ 对（包括对角线）。计数为
  
