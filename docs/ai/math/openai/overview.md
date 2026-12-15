@@ -18,6 +18,7 @@ tags: [AI数学, OpenAI, Lean]
 | 2026-10-06 | **“数学末日”（Mathocalypse）722 篇批量发布** | 在 GitHub 一次性释放 722 篇数学手稿，覆盖约 4,000 个开放问题中的 300–370 余项进展，涉及准黎曼猜想（西格尔零点）、Unique Games 猜想、Kakeya 猜想等，部分附 Lean 形式化 | 规模庞大，仅极少数分篇完成初步人工审阅，其余待社区逐步核验 | 总仓库：[github.com/openai/math](https://github.com/openai/math) |
 | 2026-11-24 | **方阵乘法指数 $\omega = 9/4$** | 发布预印本 *The matrix multiplication exponent is nine fourths*，声称在任意域上证明方阵乘法渐近指数 $\omega = 9/4$（$2.25$），并给出对应算术电路下界与 Lean 形式化 | 预印本与 Lean 文件已公开，仍待同行深度审查 | 预印本与源码：[github.com/openai/math](https://github.com/openai/math) |
 | 2026-12-12 | **12 篇重大猜想预印本集中发布** | 以“算术张量几何”等框架发布 12 篇手稿（落款 12 月 11 日），覆盖[扩展黎曼猜想](../../../math/扩展黎曼猜想.md)、abc 猜想、Schanuel 猜想、Vojta 猜想、Zilber–Pink 猜想、Mumford–Tate 猜想等 | OpenAI 标明属“原始研究数据”，仓库核心结论约 42% 已有 Lean 形式化；Andrew Sutherland 等人正对 Lean 部分开展自动化核验，自然语言全文尚待同行评审 | 预印本与 Lean 源码：[github.com/openai/math](https://github.com/openai/math) |
+| 2026-12-15 | **族 385：比尔猜想与强幂级数（4 篇）** | 证明比尔猜想并提出三阶素数的显式高度界，同时解出 Nagell–Ljunggren 方程与有理数上的带符号 Catalan 方程；配套两篇给出同时阿代尔比较与射影直线上的绝对谱高度不等式 | 前三篇已出中文全文译本；第四篇《Erdős–Mollin–Walsh 猜想与强幂级数中的间隙》尚未翻译 | 全文：[比尔猜想](beal/index.md) · [同时比较](sim/index.md) · [高度不等式](abs/index.md)；源码：[github.com/openai/math](https://github.com/openai/math) |
 
 ## 2026 年 12 月 12 篇预印本分组结构
 
@@ -26,6 +27,10 @@ OpenAI 在 `openai/math` 仓库中将 12 月 12 日新增的手稿划分为三�
 1. **Family 384（扩展黎曼猜想，1 篇）**：约 145 页手稿，声称证明任意数域上[戴德金 $\zeta$ 函数](../../../math/戴德金ζ函数.md)的[扩展黎曼猜想](../../../math/扩展黎曼猜想.md)（取有理数域即蕴含古典[黎曼猜想](../../../math/黎曼猜想.md)）。
 2. **Family 383（丢番图问题，3 篇）**：包含数域上 **abc 猜想**的显式上界证明、有效截断版 **Vojta 猜想**（可推强 Bombieri–Lang 猜想），以及混合志村簇上的有效 **Zilber–Pink 猜想**。
 3. **Family 382（超越数论，8 篇）**：基于“算术张量几何”框架，声称证明 **Schanuel 猜想**及其 $p$ 进版本、阿贝尔簇的 **Mumford–Tate 猜想**、**Leopoldt 与 Gross–Kuz'min 猜想**，以及奇 $\zeta$ 值的代数无关性等。
+
+### 2026 年 12 月 14 日新增：Family 385（4 篇）
+
+族 385（比尔猜想与强幂级数）含四篇手稿：证明比尔猜想的《比尔猜想与三阶素数》、提供同时比较框架的《同时阿代尔比较与算术张量几何》、给出射影直线上逼近界的《射影直线上的绝对谱高度不等式》，以及《The Erdős–Mollin–Walsh conjecture and gaps in powerful progressions》。前三篇已出全文中文译本：[beal](beal/index.md)、[sim](sim/index.md)、[abs](abs/index.md)。
 
 ## 后续分篇规划
 
