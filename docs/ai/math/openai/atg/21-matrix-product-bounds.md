@@ -75,7 +75,11 @@ $$R=(b-\delta,\eta(b-\delta)/2).$$
 
 $$E\longrightarrow A,\ \text{再}\ B;\quad F\longrightarrow A,\ \text{再}\ R;\quad C\longrightarrow R,\ \text{再}\ B;\quad D\longrightarrow R;\quad \text{辅助因子}\longrightarrow A,\ \text{再}\ R,\ \text{再}\ B.$$
 
-> 译注：原文图 5（从 $O$ 到 $T$ 的路线）被抽取为符号残片，图题为：「图 5。从 $O$ 到 $T$ 的路线。粗路线携带辅助坐标因子。实线段上的标签标明哪些绕行比特使用该段；其余比特沿虚线弦。各簇由其首点 $P_A,P_B$ 代表。纵向距离以及 $R$ 到 $P_B$ 的横向间隔被夸大。」
+![图 5：从 O 到 T 的路线](./img/fig5-b-routes.png)
+
+**图 5**　从 $O$ 到 $T$ 的路线。粗路线携带辅助坐标因子。实线段上的标签标明哪些绕行比特使用该段；其余比特沿虚线弦。各簇由其首点 $P_A,P_B$ 代表。纵向距离以及 $R$ 到 $P_B$ 的横向间隔被夸大。
+
+> 译注：图 5 原文由 `main.tex` 中的 `picture` 环境绘制（初版据 PDF 抽取碎片以文字复述）；上图据原 PDF 高分辨率裁出，保留原图标注（`chord` 即弦）。
 
 在 $R$ 处，从 $F+\nu(k,C,D)$ 中减去 $\nu$ 用到两个控制器的值与槽。在 $P_B$ 处，从 $E+\mu(k,C)$ 中减去 $\mu$ 用到 $C$ 与槽。$D$ 的绕行部分最后在 $R$ 处使用，并从那里直接到 $T$。
 
