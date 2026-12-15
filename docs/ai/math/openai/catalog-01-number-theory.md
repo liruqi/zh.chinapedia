@@ -6,7 +6,7 @@ tags: [AI数学, OpenAI, 数论, 手稿目录]
 
 # 族目录一：数论
 
-共 34 族（编号 001–031、382–384）。编号沿用 `overview.pdf` 的编目顺序，不代表排名。每族先给中译结论，再列该族所辖手稿（中译名附英文原名，便于与仓库对读）。
+共 35 族（编号 001–031、382–385）。编号沿用 `overview.pdf` 的编目顺序，不代表排名。每族先给中译结论，再列该族所辖手稿（中译名附英文原名，便于与仓库对读）。
 
 ## 001 · Milne 有理性猜想
 
@@ -211,3 +211,9 @@ $G_{\mathbb{Q}}$ 的每个连续、奇、绝对不可约的二维 2 进表示，
 证明黎曼猜想并把它推广到每个数域：条带 $0<\operatorname{Re} s<1$ 中[戴德金 ζ 函数](@site/docs/math/戴德金ζ函数.md)的每个零点的实部都是 $1/2$。同样的结论对 Dirichlet $L$ 函数与任意数域上的有限阶 Hecke $L$ 函数成立。
 
 *手稿*：The extended Riemann hypothesis for Dedekind zeta functions（戴德金 ζ 函数的扩展黎曼猜想）。**全文翻译**见 [erh/index.md](erh/index.md)。
+
+## 385 · 比尔猜想与三阶素数
+
+证明[比尔猜想](https://en.wikipedia.org/wiki/Beal_conjecture)：若正整数 $x,y,z$ 满足 $x^i+y^j=z^k$ 且 $i,j,k\ge3$，则 $x,y,z$ 有公共素因子；指数相等的情形给出费马大定理的新证明。证明同时解出正整数中的 Nagell–Ljunggren 方程与有理数上的带符号 Catalan 方程。核心是两项输入：射影直线上的绝对谱高度不等式，以及频率区间上测量的乘积公式；它们把局部阶的增益汇总成不依赖点与标记次数的显式高度界。
+
+*手稿*：Beal’s conjecture and primes of order three（比尔猜想与三阶素数）· Simultaneous adelic comparison and arithmetic tensor geometry（同时阿代尔比较与算术张量几何）· Absolute spectral height inequalities on the projective line（射影直线上的绝对谱高度不等式）· The Erdős–Mollin–Walsh conjecture and gaps in powerful progressions（Erdős–Mollin–Walsh 猜想与强幂级数中的间隙）。前三篇的**全文翻译**分别见 [beal/index.md](beal/index.md)、[sim/index.md](sim/index.md)、[abs/index.md](abs/index.md)。
