@@ -8,13 +8,13 @@ tags: [AI数学, OpenAI, Lean, 手稿目录]
 
 [openai/math](https://github.com/openai/math) 是 OpenAI 公开的**数学手稿集合**：由未具名的内部模型产出的论文原稿，以及配套的证明工件。仓库 README 的自我定位很明确——这些手稿更接近**未经打磨的原始研究数据**，而不是成熟的学术论文；关于优先权、贡献归属与并行工作的判定，OpenAI 表示完全交由数学界。
 
-仓库当前收录 **752 篇手稿，分为 380 个结果族（result family）**，覆盖 17 个数学学科。约 **42%** 的主结果（300 / 719）配有 Lean 4 形式化。
+仓库当前收录 **756 篇手稿，分为 381 个结果族（result family）**，覆盖 17 个数学学科。约 **42%** 的主结果（300 / 719）配有 Lean 4 形式化。
 
 ## 结果族是什么意思
 
 一个结果族把互相关联的论文归在一起：通常有一篇主结果（principal result），再附以配套论证、推论或替代证明。例如族 383「丢番图问题」包含三篇——数域上 abc 猜想的显式上界、Vojta 截断高度不等式的有效形式（可推强 Bombieri–Lang）、混合志村簇上的有效 Zilber–Pink 结果。
 
-因此 752 篇不等于 752 个独立结论：平均每族约 2 篇，主结论以「族」为单位计数更准确。本目录的[族目录](catalog-01-number-theory.md)即以族为条目，逐族给出结论中译与该族所辖论文的标题。
+因此 756 篇不等于 756 个独立结论：平均每族约 2 篇，主结论以「族」为单位计数更准确。本目录的[族目录](catalog-01-number-theory.md)即以族为条目，逐族给出结论中译与该族所辖论文的标题。
 
 ## 仓库结构
 
@@ -38,6 +38,7 @@ tags: [AI数学, OpenAI, Lean, 手稿目录]
 | 2026-12-04 | 6 篇 | 族 381 异种四维球面与光滑 Poincaré 猜想（6 篇） |
 | 2026-12-11 | 12 篇 | 族 382 算术张量几何、周期与超越性（8 篇）；族 383 丢番图问题（3 篇）；族 384 戴德金 ζ 函数上的扩展黎曼猜想（1 篇） |
 | 2026-12-15 | 4 篇 | 族 385 比尔猜想与强幂级数（4 篇）：比尔猜想与三阶素数、同时阿代尔比较与算术张量几何、射影直线上的绝对谱高度不等式、Erdős–Mollin–Walsh 猜想与强幂级数中的间隙 |
+| 2026-12-19 | 4 篇 | 族 386 Birch–Swinnerton-Dyer 秩猜想与 Tate–Shafarevich 群（4 篇）：$\mathbb{Q}$ 上椭圆曲线的 BSD 秩猜想、数域上阿贝尔簇 Tate–Shafarevich 群有限性、$\mathbb{Q}$ 上椭圆曲线及其对称幂的黎曼假设、正特征除子的 Tate 猜想 |
 
 2026-10-07 有过一次撤回：*Algebraicity of Weil classes on split abelian eightfolds* 中的符号错误使一条稳定化迹消去论证失效，三篇依赖它的手稿一并撤回（Weil 类的代数性、K3 曲面的 Kuga–Satake 对应、K3 曲面之积的有理 Hodge 猜想）。同批修订了 14 篇手稿。撤回的手稿仍可查阅，`paper.pdf` 前附有说明缺口的通告。
 
@@ -53,7 +54,7 @@ README 明确点出两处例外：[黎曼猜想](@site/docs/math/黎曼猜想.md
 
 | 学科 | 族数 | 页面 |
 | --- | --- | --- |
-| 数论 | 34 | [族目录一：数论](catalog-01-number-theory.md) |
+| 数论 | 35 | [族目录一：数论](catalog-01-number-theory.md) |
 | 代数几何与复几何 | 36 | [族目录二：代数几何与复几何](catalog-02-algebraic-geometry.md) |
 | 实复分析与调和分析、泛函分析、算子代数 | 46 | [族目录三：分析与算子代数](catalog-03-analysis.md) |
 | 偏微分方程、动力系统与遍历论 | 28 | [族目录四：偏微分方程与动力系统](catalog-04-pde-dynamics.md) |
@@ -62,16 +63,16 @@ README 明确点出两处例外：[黎曼猜想](@site/docs/math/黎曼猜想.md
 | 代数、数理逻辑、群论 | 38 | [族目录七：代数、逻辑与群论](catalog-07-algebra-logic-groups.md) |
 | 概率与统计力学、数理物理 | 54 | [族目录八：概率与数理物理](catalog-08-probability-physics.md) |
 
-最受关注的几条主结果另有[重点手稿导读](papers-main-results.md)，给出比族摘要更细的定理陈述与证明思路。全仓库的逐条中英对照——380 族与 752 篇手稿的英文原名对中文译名——另见[中英对照表](bilingual-table.md)。
+最受关注的几条主结果另有[重点手稿导读](papers-main-results.md)，给出比族摘要更细的定理陈述与证明思路。全仓库的逐条中英对照——381 族与 756 篇手稿的英文原名对中文译名——另见[中英对照表](bilingual-table.md)。
 
 ## 译文体例与范围
 
 **已译**：
 
-- 380 个族的结论摘要全部译出，含该族所辖论文标题的中译。这是全仓库唯一完整的结构化索引，读族目录即可知道每个编号在讲什么。
+- 381 个族的结论摘要全部译出，含该族所辖论文标题的中译。这是全仓库唯一完整的结构化索引，读族目录即可知道每个编号在讲什么。
 - 重点手稿的深度导读：摘要全译、主定理精确陈述、证明思路梗概、Lean 形式化情况。
 
-**未译**：752 篇手稿的正文（族 382、384、385 的部分全文译本见 [atg](atg/index.md)、[erh](erh/index.md)、[beal](beal/index.md)、[sim](sim/index.md)、[abs](abs/index.md)）与 `CONTENTS.md` 中每篇的独立摘要、`reasoning_traces/` 的十篇推理摘要、`lean/` 的代码与 Comparator 配置。逐篇列明的范围见[未译范围与站内待建词条](untranslated-terms.md)。
+**未译**：756 篇手稿的正文（族 382、384、385、386 的部分全文译本见 [atg](atg/index.md)、[erh](erh/index.md)、[beal](beal/index.md)、[sim](sim/index.md)、[abs](abs/index.md)、[tate](tate/index.md)）与 `CONTENTS.md` 中每篇的独立摘要、`reasoning_traces/` 的十篇推理摘要、`lean/` 的代码与 Comparator 配置。逐篇列明的范围见[未译范围与站内待建词条](untranslated-terms.md)。
 
 译文保留原文的族编号与手稿标题，便于与 `overview.pdf`、`CONTENTS.md` 对读。数学名词按国内通行译法，首次出现时附英文原词。参考文献与外文人名不作转写。
 
