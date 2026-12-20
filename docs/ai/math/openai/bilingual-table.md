@@ -6,7 +6,7 @@ tags: [AI数学, OpenAI, 手稿目录, 中英对照]
 
 # 中英对照表
 
-这张表把 `openai/math` 仓库的 **380 个结果族**与 **752 篇手稿**逐条排成中英两栏，用途有两个：按英文原名反查中文译名，或按族号定位一篇手稿。
+这张表把 `openai/math` 仓库的 **381 个结果族**与 **756 篇手稿**逐条排成中英两栏，用途有两个：按英文原名反查中文译名，或按族号定位一篇手稿。
 
 数据都取自仓库自身的 `overview.pdf` 与 `CONTENTS.md`：英文栏是原文标题（手稿的英文标题链接到仓库里的 `preprints/` 目录），中文栏是[族目录](catalog-01-number-theory.md)里的译名。两侧按**族内顺序逐条对齐**，不靠标题字符串匹配。
 
@@ -18,12 +18,12 @@ tags: [AI数学, OpenAI, 手稿目录, 中英对照]
 
 | 表 | 条目数 | 列 |
 | --- | --- | --- |
-| [一、结果族](#一结果族) | 380 | 编号 / 英文名 / 中文名 / 学科 |
-| [二、手稿](#二手稿) | 752 | 族号 / 英文标题 / 中文标题 |
+| [一、结果族](#一结果族) | 381 | 编号 / 英文名 / 中文名 / 学科 |
+| [二、手稿](#二手稿) | 756 | 族号 / 英文标题 / 中文标题 |
 
 ## 一、结果族
 
-380 行，按编号排列。编号是 `overview.pdf` 的编目顺序，不代表排名。
+381 行，按编号排列。编号是 `overview.pdf` 的编目顺序，不代表排名。
 
 | 编号 | 英文名 | 中文名 | 学科 |
 | --- | --- | --- | --- |
@@ -407,12 +407,13 @@ tags: [AI数学, OpenAI, 手稿目录, 中英对照]
 | 383 | Diophantine problems | 丢番图问题 | 数论 |
 | 384 | The extended Riemann hypothesis for Dedekind zeta functions | 戴德金 ζ 函数上的扩展黎曼猜想 | 数论 |
 | 385 | Beal's conjecture and powerful progressions | 比尔猜想与强幂级数 | 数论 |
+| 386 | The Birch and Swinnerton-Dyer rank conjecture and Tate–Shafarevich groups | Birch–Swinnerton-Dyer 秩猜想与 Tate–Shafarevich 群 | 数论 |
 
 ## 二、手稿
 
-752 行，按族号分组，八个学科小节与[族目录](catalog-01-number-theory.md)的八页一一对应。英文标题指向仓库 `preprints/` 下该篇的目录。
+756 行，按族号分组，八个学科小节与[族目录](catalog-01-number-theory.md)的八页一一对应。英文标题指向仓库 `preprints/` 下该篇的目录。
 
-### 1. 数论（35 族 / 74 篇）
+### 1. 数论（36 族 / 78 篇）
 
 | 族 | 英文标题 | 中文标题 |
 | --- | --- | --- |
@@ -490,6 +491,10 @@ tags: [AI数学, OpenAI, 手稿目录, 中英对照]
 | 385 | [Simultaneous adelic comparison and arithmetic tensor geometry](https://github.com/openai/math/blob/main/preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026/paper.pdf) | 同时阿代尔比较与算术张量几何 |
 | 385 | [Absolute spectral height inequalities on the projective line](https://github.com/openai/math/blob/main/preprints/Absolute-spectral-height-inequalities-on-the-projective-line-December-14-2026/paper.pdf) | 射影直线上的绝对谱高度不等式 |
 | 385 | [The Erdős–Mollin–Walsh conjecture and gaps in powerful progressions](https://github.com/openai/math/blob/main/preprints/The-Erdos-Mollin-Walsh-conjecture-and-gaps-in-powerful-progressions-December-14-2026/paper.pdf) | Erdős–Mollin–Walsh 猜想与强幂级数中的间隙 |
+| 386 | [On the Birch and Swinnerton-Dyer Conjecture for elliptic curves over ℚ](https://github.com/openai/math/blob/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/paper.pdf) | $\mathbb{Q}$ 上椭圆曲线的 Birch–Swinnerton-Dyer 猜想 |
+| 386 | [Finiteness of Tate–Shafarevich groups of abelian varieties over number fields](https://github.com/openai/math/blob/main/preprints/Finiteness-of-Tate-Shafarevich-groups-of-abelian-varieties-over-number-fields-December-19-2026/paper.pdf) | 数域上阿贝尔簇 Tate–Shafarevich 群的有限性 |
+| 386 | [The Riemann hypothesis for elliptic curves over ℚ and their symmetric powers](https://github.com/openai/math/blob/main/preprints/The-Riemann-hypothesis-for-elliptic-curves-over-Q-and-their-symmetric-powers-December-19-2026/paper.pdf) | $\mathbb{Q}$ 上椭圆曲线及其对称幂的黎曼假设 |
+| 386 | [The Tate conjecture for divisors in positive characteristic](https://github.com/openai/math/blob/main/preprints/The-Tate-conjecture-for-divisors-in-positive-characteristic-December-19-2026/paper.pdf) | 正特征下除子的 Tate 猜想 |
 
 ### 2. 代数几何与复几何（36 族 / 86 篇）
 

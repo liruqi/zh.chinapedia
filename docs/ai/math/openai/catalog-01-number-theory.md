@@ -6,7 +6,7 @@ tags: [AI数学, OpenAI, 数论, 手稿目录]
 
 # 族目录一：数论
 
-共 35 族（编号 001–031、382–385）。编号沿用 `overview.pdf` 的编目顺序，不代表排名。每族先给中译结论，再列该族所辖手稿（中译名附英文原名，便于与仓库对读）。
+共 36 族（编号 001–031、382–386）。编号沿用 `overview.pdf` 的编目顺序，不代表排名。每族先给中译结论，再列该族所辖手稿（中译名附英文原名，便于与仓库对读）。
 
 ## 001 · Milne 有理性猜想
 
@@ -217,3 +217,9 @@ $G_{\mathbb{Q}}$ 的每个连续、奇、绝对不可约的二维 2 进表示，
 证明[比尔猜想](https://en.wikipedia.org/wiki/Beal_conjecture)：若正整数 $x,y,z$ 满足 $x^i+y^j=z^k$ 且 $i,j,k\ge3$，则 $x,y,z$ 有公共素因子；指数相等的情形给出费马大定理的新证明。证明同时解出正整数中的 Nagell–Ljunggren 方程与有理数上的带符号 Catalan 方程。核心是两项输入：射影直线上的绝对谱高度不等式，以及频率区间上测量的乘积公式；它们把局部阶的增益汇总成不依赖点与标记次数的显式高度界。
 
 *手稿*：Beal’s conjecture and primes of order three（比尔猜想与三阶素数）· Simultaneous adelic comparison and arithmetic tensor geometry（同时阿代尔比较与算术张量几何）· Absolute spectral height inequalities on the projective line（射影直线上的绝对谱高度不等式）· The Erdős–Mollin–Walsh conjecture and gaps in powerful progressions（Erdős–Mollin–Walsh 猜想与强幂级数中的间隙）。前三篇的**全文翻译**分别见 [beal/index.md](beal/index.md)、[sim/index.md](sim/index.md)、[abs/index.md](abs/index.md)。
+
+## 386 · Birch–Swinnerton-Dyer 秩猜想与 Tate–Shafarevich 群
+
+证明 $\mathbb{Q}$ 上每条椭圆曲线的 Birch–Swinnerton-Dyer 秩猜想：$E(\mathbb{Q})$ 的秩等于 $L(E,s)$ 在 $s=1$ 处的零点阶；证明数域上每个阿贝尔簇的 Tate–Shafarevich 群有限；并证明 $\mathbb{Q}$ 上每条椭圆曲线及其各阶对称幂的黎曼假设（完成 $L$-函数及其对称幂的零点实部位于临界线上）。在正特征有限生成域上证明除子的 Tate 猜想，由此对整体函数域上所有阿贝尔簇推出完整 Birch–Swinnerton-Dyer 公式与 Tate–Shafarevich 群的有限性。
+
+*手稿*：On the Birch and Swinnerton-Dyer Conjecture for elliptic curves over $\mathbb{Q}$（$\mathbb{Q}$ 上椭圆曲线的 Birch–Swinnerton-Dyer 猜想）· Finiteness of Tate–Shafarevich groups of abelian varieties over number fields（数域上阿贝尔簇 Tate–Shafarevich 群的有限性）· The Riemann hypothesis for elliptic curves over $\mathbb{Q}$ and their symmetric powers（$\mathbb{Q}$ 上椭圆曲线及其对称幂的黎曼假设）· The Tate conjecture for divisors in positive characteristic（正特征下除子的 Tate 猜想）。其中 *The Tate conjecture for divisors in positive characteristic* 的**全文翻译**见 [tate/index.md](tate/index.md)。

@@ -6,9 +6,9 @@ tags: [AI数学, OpenAI, 手稿导读, 黎曼猜想, abc猜想, 超越数, 复�
 
 # 重点手稿导读
 
-族目录给出 380 个族的一句话结论。本页挑出九篇主结果，每篇给四样东西：**摘要中译**、**主定理的精确陈述**、**证明思路梗概**、**Lean 形式化覆盖到哪一步**。
+族目录给出 381 个族的一句话结论。本页挑出十篇主结果，每篇给四样东西：**摘要中译**、**主定理的精确陈述**、**证明思路梗概**、**Lean 形式化覆盖到哪一步**。
 
-选篇标准有两条：一是 2026 年 10 月以后新增批次里公众关注度最高的结果（[指数时间假设](@site/docs/math/指数时间假设.md)、矩阵乘法指数、强多项式[线性规划](https://en.wikipedia.org/wiki/Linear_programming)、Unique Games、光滑四维 Poincaré 猜想），二是 12 月 11 日批次的三族（382–384）——这一批把[黎曼猜想](@site/docs/math/黎曼猜想.md)、abc 猜想、Schanuel 猜想同时收口，是整座仓库里逻辑上最密集的部分。2026 年 12 月 14 日新增的族 385（比尔猜想与三阶素数）也已出三篇全文译本：[比尔猜想与三阶素数](beal/index.md)、[同时阿代尔比较与算术张量几何](sim/index.md)、[射影直线上的绝对谱高度不等式](abs/index.md)。
+选篇标准有两条：一是 2026 年 10 月以后新增批次里公众关注度最高的结果（[指数时间假设](@site/docs/math/指数时间假设.md)、矩阵乘法指数、强多项式[线性规划](https://en.wikipedia.org/wiki/Linear_programming)、Unique Games、光滑四维 Poincaré 猜想），二是 12 月 11 日批次的三族（382–384）——这一批把[黎曼猜想](@site/docs/math/黎曼猜想.md)、abc 猜想、Schanuel 猜想同时收口，是整座仓库里逻辑上最密集的部分。2026 年 12 月 14 日新增的族 385（比尔猜想与三阶素数）也已出三篇全文译本：[比尔猜想与三阶素数](beal/index.md)、[同时阿代尔比较与算术张量几何](sim/index.md)、[射影直线上的绝对谱高度不等式](abs/index.md)。2026 年 12 月 19 日新增的族 386 已出《正特征除子的 Tate 猜想》全文译本：[tate](tate/index.md)。
 
 「Lean 形式化」一栏的依据是仓库 `lean/docs/{族号}.md` 与 `lean/formalization.yaml`。**注意 Comparator 的覆盖范围普遍窄于论文声明**：形式化通过只代表那一条被登记的陈述经过核验，不代表论文全篇都被机器检查过。
 
@@ -23,6 +23,7 @@ tags: [AI数学, OpenAI, 手稿导读, 黎曼猜想, abc猜想, 超越数, 复�
 | 矩阵乘法指数为九分之四 | 379 | 计算 | 每个域上 $\omega=9/4$，上下界会合 |
 | Unique Games 定理 | 102 | 计算 | 证明 Khot 的猜想，Max-Cut 的 Goemans–Williamson 比值最优 |
 | 异种四维球面 | 381 | 拓扑 | 光滑四维 Poincaré 猜想为假 |
+| 正特征除子的 Tate 猜想 | 386 | 数论 | 有限生成域上除子 Tate 猜想成立，整体函数域上完整 BSD 公式成立 |
 
 ## 一、戴德金 ζ 函数的扩展黎曼猜想
 
@@ -359,7 +360,35 @@ $$\varphi\ \text{可满足}\Longrightarrow\operatorname{val}(G_\varphi)\ge 1-\va
 
 要紧的一点：`lean/docs/381.md` 明确写出 **Lean 的证明与论文的论证不同**。Lean 走的是精确 Yamabe 不变量那篇的路子——用环面填充造出与标准四维球同胚的光滑流形，再用非阿贝尔单极子计数**直接**排除它与标准球的微分同胚，不去算 Yamabe 不变量。所以这里形式化核验的是结论，不是本页这一篇的 Khovanov 论证。
 
-## 读这九篇时要注意什么
+## 十、正特征除子的 Tate 猜想
+
+族 [386](catalog-01-number-theory.md)。手稿：*The Tate conjecture for divisors in positive characteristic*（正特征下除子的 Tate 猜想），2026-12-19。**全文翻译见 [tate/index.md](tate/index.md)**（14 节，原稿 79 页）。族内另三篇为 *On the Birch and Swinnerton-Dyer Conjecture for elliptic curves over $\mathbb{Q}$*、*Finiteness of Tate–Shafarevich groups of abelian varieties over number fields*、*The Riemann hypothesis for elliptic curves over $\mathbb{Q}$ and their symmetric powers*，尚未译出。
+
+### 摘要
+
+证明正特征有限生成域上光滑射影簇的除子 Tate 猜想。在有限域上，结论对每个可逆素数整系数成立。由此对整体函数域上所有阿贝尔簇推出完整的 Birch–Swinnerton-Dyer 公式与 Tate–Shafarevich 群的有限性。
+
+### 主定理
+
+**主定理（除子 Tate 猜想）**：设 $Y$ 是特征 $p>0$ 的有限生成域 $K$ 上任意维数的光滑射影簇。对每个素数 $\ell\ne p$，循环映射
+$$
+c_1\colon\operatorname{Pic}(Y)\otimes_{\mathbb Z}\mathbb Q_\ell\longrightarrow H^2_{\text{ét}}(Y_{\bar K},\mathbb Q_\ell(1))^{\operatorname{Gal}(\bar K/K)}
+$$
+是满射。若 $K$ 有限，则把 $\mathbb Q_\ell$ 换成 $\mathbb Z_\ell$ 后仍为满射。
+
+**定理 1.1（有限域上的曲面）**：对有限域 $k_0$ 上的光滑射影曲面 $S$ 与每个在 $k_0$ 中可逆的素数 $\ell$，循环映射把 $\operatorname{Pic}(S)\otimes\mathbb Z_\ell$ 满射到几何 Frobenius 不变元上，并且 $-\operatorname{ord}_{s=1}\zeta(S,s)=\rho_S$。
+
+**定理 1.2（Birch–Swinnerton-Dyer）**：对整体函数域 $K$ 上的每个阿贝尔簇 $A$，群 $\text{Ш}(A/K)$ 有限（包括特征 $p$ 主成分），$\operatorname{ord}_{s=1}L(A,s)=\operatorname{rk}A(K)$，且首项系数满足 (1.1) 的完整公式。
+
+### 证明思路
+
+证明使用[算术张量几何](atg/index.md)的框架：从假想的非代数 Tate 类出发得到阶数任意大的 Brauer 类；非零 Brauer 类迫使某些截面空间消失，转化为上同调复形某个微分的秩下降；张量幂把秩下降放大成占据几乎全空间的核；由此构造通信代价过低的交换协议，与通信复杂性下界矛盾。实现这一路线需要 §2–§12 的矩阵秩检测、交处过渡矩阵、扭曲丛一致估计、Frobenius 图限制、半稳定模型与标架恢复，最后在 §13 把曲面公式接到 BSD 首项系数，在 §14 处理有限域上的整系数断言与一环情形。
+
+### Lean 形式化
+
+`lean/docs/386.md` 覆盖该族四篇的部分陈述：$\mathbb{Q}$ 上椭圆曲线的 BSD 秩猜想（`BSD.lean`）、数域上阿贝尔簇 Tate–Shafarevich 群有限性（`ShaAV.lean`）与每条素数处 $p$-主 Selmer 余秩等于 Mordell–Weil 秩、$\mathbb{Q}$ 上椭圆曲线的黎曼假设、整体函数域上完整 BSD 公式与 Tate–Shafarevich 群有限性（`FunctionFieldBSD.lean`）；对有限域上维数至多二的光滑射影概形，除子循环映射的像等于几何 Frobenius 不变元，同时覆盖有理系数与整系数（`TateDivisorsSurface.lean`）。**未进 Lean 的部分**：第三篇对高阶对称幂的黎曼假设扩张，以及第四篇把 Tate 猜想推广到任意维数与正特征有限生成域的超曲面情形。
+
+## 读这十篇时要注意什么
 
 - **常数是显式的但极大。** abc 的 $\operatorname{tow}_6(10^{15}N)$ 是六层幂塔，定理 D 的界是三重指数；指数时间假设那一篇的算法虽然亚指数，常数却不可实际运行。这些结果的价值在「存在性」，不在「可实用性」。
 - **形式化覆盖 ≪ 论文声明。** 本页已逐篇注明差额：ERH、abc、Schanuel、Unique Games 的覆盖相对完整；算术张量几何的核心机器没有进 Lean；ETH 只进 Lean 了较弱的 $\rho$ 档；矩阵乘法只进 Lean 了指数值，没进逐尺寸的定量下界；四维球面进 Lean 的是另一条证明路线。
