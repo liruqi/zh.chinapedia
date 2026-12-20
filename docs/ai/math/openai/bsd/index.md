@@ -13,15 +13,15 @@ tags: [AI数学, OpenAI, BSD 秩猜想, 算术几何, 分章翻译]
 - [第 1 章　引言](01-introduction.md)：Euler 乘积、低秩情形的已知结果，以及证明概览——秩猜想、定理 1.1–1.3、例 1.4–1.5、定义 1.6、图 1–2。
 - [第 2 章　解析秩作为素数和的极限](02-analytic-rank-as-limit-of-prime-sums.md)：速度律与 Frobenius 递推、区间与布局、得分的一致下界（定理 2.8）、切点与原点平均、证明定理 1.2；图 3。
 - [第 3 章　高度变化的两个估计](03-two-estimates-for-the-change-in-height.md)：行与列的估计（命题 3.1）、挠点网格上的转移矩阵与射流、分点域上的均匀性、素数二处的贡献、旗上的矩阵运算、公共区间上的统一次数界（定理 3.40、定理 3.75、定理 3.80、定理 3.82）、截面值之间的同余。
+- [第 4 章　典范高度与旗的平移](04-the-canonical-height-and-translation-of-flags.md)：标记、剪切与旁观者，主槽与锚旗的返回（定义 4.5–4.6），插值能量与稀疏求值（定理 4.25），高斯旗与协方差的变化（定理 4.45），整数标架（定理 4.63），平移下的旗位移（定理 4.74–4.75），局部商上极小值的保持（定理 4.101），提升网格上的晶体插值（定理 4.113），厚交上的乘子界（定理 4.118），Frobenius 剪切对距离的影响（定理 4.121）。
 - [第 16 章　秩公式的应用](16-applications-of-the-rank-formula.md)：素数幂和、二次扭曲与符号分量、Selmer 余秩、同余数的 Tunnell 检验，以及 Mordell–Weil 群的计算（推论 16.9 的终止算法）。
 
 ## 待译章节
 
-第 4–15 章尚待翻译；各章标题与中译名见下表。
+第 5–15 章尚待翻译；各章标题与中译名见下表。
 
 | 章 | 英文原题 | 中译题名 |
 |---|---|---|
-| 4 | The canonical height and translation of flags | 典范高度与旗的平移 |
 | 5 | Translated flags on a common space of sections | 截面公共空间上的平移旗 |
 | 6 | Comparing translated flags at a prime | 在一个素数处比较平移旗 |
 | 7 | The upper bound for the Mordell–Weil rank | Mordell–Weil 秩的上界 |
