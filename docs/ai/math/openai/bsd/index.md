@@ -1,0 +1,56 @@
+---
+title: 译本说明
+sidebar_position: 0
+tags: [AI数学, OpenAI, BSD 秩猜想, 算术几何, 分章翻译]
+---
+
+# $\mathbb{Q}$ 上椭圆曲线的 Birch–Swinnerton-Dyer 猜想（分章译本）
+
+原文 *On the Birch and Swinnerton-Dyer Conjecture for elliptic curves over $\mathbb{Q}$*（OpenAI，2026-12-19，族 386），原稿 896 页、16 章、68 条参考文献。本译本**按章推进**：每译完一章即补入本站，并在本页更新进度。
+
+## 已完成章节
+
+- [第 1 章　引言](01-introduction.md)：Euler 乘积、低秩情形的已知结果，以及证明概览——秩猜想、定理 1.1–1.3、例 1.4–1.5、定义 1.6、图 1–2。
+- [第 2 章　解析秩作为素数和的极限](02-analytic-rank-as-limit-of-prime-sums.md)：速度律与 Frobenius 递推、区间与布局、得分的一致下界（定理 2.8）、切点与原点平均、证明定理 1.2；图 3。
+- [第 16 章　秩公式的应用](16-applications-of-the-rank-formula.md)：素数幂和、二次扭曲与符号分量、Selmer 余秩、同余数的 Tunnell 检验，以及 Mordell–Weil 群的计算（推论 16.9 的终止算法）。
+
+## 待译章节
+
+第 3–15 章尚待翻译；各章标题与中译名见下表。
+
+| 章 | 英文原题 | 中译题名 |
+|---|---|---|
+| 3 | Two estimates for the change in height | 高度变化的两个估计 |
+| 4 | The canonical height and translation of flags | 典范高度与旗的平移 |
+| 5 | Translated flags on a common space of sections | 截面公共空间上的平移旗 |
+| 6 | Comparing translated flags at a prime | 在一个素数处比较平移旗 |
+| 7 | The upper bound for the Mordell–Weil rank | Mordell–Weil 秩的上界 |
+| 8 | The order of vanishing in a count of sections | 截面计数中的消失阶数 |
+| 9 | Recovering degrees by varying the vanishing conditions | 通过改变消失条件恢复次数 |
+| 10 | Counting independent translations on an auxiliary elliptic curve | 在辅助椭圆曲线上计数独立平移 |
+| 11 | Translation of vanishing conditions on the elliptic curve | 椭圆曲线上消失条件的平移 |
+| 12 | A basis compatible with Frobenius | 与 Frobenius 相容的基 |
+| 13 | The cost of translating several variables together | 同时平移多个变量的代价 |
+| 14 | Local conditions for recovering a point | 恢复一个点的局部条件 |
+| 15 | Construction of independent rational points | 独立有理点的构造 |
+
+## 主定理
+
+**定理 1.1（Birch–Swinnerton-Dyer 秩猜想）**　对每条 $\mathbb{Q}$ 上的椭圆曲线 $E$，有
+$$
+\operatorname{rank} E(\mathbb{Q})=\operatorname{ord}_{s=1}L(E,s).
+$$
+
+证明分成两个独立的不等式：
+
+- **定理 1.2（由点得消失）**　若 $E(\mathbb{Q})$ 含 $m$ 个模挠独立的有理点，则 $L(E,s)$ 的 Taylor 展开中 $c_0=\cdots=c_{m-1}=0$，故代数秩不超过解析秩。
+- **定理 1.3（由消失得点）**　若 $c_0=\cdots=c_{m-1}=0$，则 $E(\mathbb{Q})$ 含 $m$ 个模挠独立的有理点，故解析秩不超过代数秩。
+
+各章分工：第 2–7 章证明定理 1.2（第一部分：从有理点到中心消失）；第 8–15 章证明定理 1.3（第二部分：从中心零点到有理点）；第 16 章给出秩公式的应用。
+
+## 记号与阅读提示
+
+- $r_{\mathrm{alg}}$ 为代数秩，$r_{\mathrm{an}}=\operatorname{ord}_{s=1}L(E,s)$ 为解析秩；$\text{Ш}(E/\mathbb{Q})$ 为 Tate–Shafarevich 群；$s_\ell$ 为完整 $\ell^\infty$-Selmer 群的 $\mathbb{Z}_\ell$-余秩。
+- 引用编号 $[n]$ 对应原稿参考文献序号；随参考文献表译出后可在该页查询。文中保留原稿的英文人名、定理名与引用说明。
+- 术语对照见[术语表](glossary.md)。族 386 中另一篇已出全译的手稿见 [Tate 猜想译本](../tate/index.md)。
+- 译文按原稿小节编号（如 1.3.1、16.2）与定理、例、定义编号逐一对应；公式、图号与交叉引用保持原编号。
