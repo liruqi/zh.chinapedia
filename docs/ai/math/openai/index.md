@@ -72,7 +72,7 @@ README 明确点出两处例外：[黎曼猜想](@site/docs/math/黎曼猜想.md
 - 381 个族的结论摘要全部译出，含该族所辖论文标题的中译。这是全仓库唯一完整的结构化索引，读族目录即可知道每个编号在讲什么。
 - 重点手稿的深度导读：摘要全译、主定理精确陈述、证明思路梗概、Lean 形式化情况。
 
-**未译**：756 篇手稿的正文（族 382、384、385、386 的部分全文译本见 [atg](atg/index.md)、[erh](erh/index.md)、[beal](beal/index.md)、[sim](sim/index.md)、[abs](abs/index.md)、[tate](tate/index.md)、[bsd](bsd/index.md)（第 1、2、3、4、5、16 章））与 `CONTENTS.md` 中每篇的独立摘要、`reasoning_traces/` 的十篇推理摘要、`lean/` 的代码与 Comparator 配置。逐篇列明的范围见[未译范围与站内待建词条](untranslated-terms.md)。
+**未译**：756 篇手稿的正文（族 382、384、385、386 的部分全文译本见 [atg](atg/index.md)、[erh](erh/index.md)、[beal](beal/index.md)、[sim](sim/index.md)、[abs](abs/index.md)、[tate](tate/index.md)、[bsd](bsd/index.md)（第 1、2、3、4、5、6、16 章））与 `CONTENTS.md` 中每篇的独立摘要、`reasoning_traces/` 的十篇推理摘要、`lean/` 的代码与 Comparator 配置。逐篇列明的范围见[未译范围与站内待建词条](untranslated-terms.md)。
 
 译文保留原文的族编号与手稿标题，便于与 `overview.pdf`、`CONTENTS.md` 对读。数学名词按国内通行译法，首次出现时附英文原词。参考文献与外文人名不作转写。
 
