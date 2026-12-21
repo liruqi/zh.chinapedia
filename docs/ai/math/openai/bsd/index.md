@@ -14,15 +14,15 @@ tags: [AI数学, OpenAI, BSD 秩猜想, 算术几何, 分章翻译]
 - [第 2 章　解析秩作为素数和的极限](02-analytic-rank-as-limit-of-prime-sums.md)：速度律与 Frobenius 递推、区间与布局、得分的一致下界（定理 2.8）、切点与原点平均、证明定理 1.2；图 3。
 - [第 3 章　高度变化的两个估计](03-two-estimates-for-the-change-in-height.md)：行与列的估计（命题 3.1）、挠点网格上的转移矩阵与射流、分点域上的均匀性、素数二处的贡献、旗上的矩阵运算、公共区间上的统一次数界（定理 3.40、定理 3.75、定理 3.80、定理 3.82）、截面值之间的同余。
 - [第 4 章　典范高度与旗的平移](04-the-canonical-height-and-translation-of-flags.md)：标记、剪切与旁观者，主槽与锚旗的返回（定义 4.5–4.6），插值能量与稀疏求值（定理 4.25），高斯旗与协方差的变化（定理 4.45），整数标架（定理 4.63），平移下的旗位移（定理 4.74–4.75），局部商上极小值的保持（定理 4.101），提升网格上的晶体插值（定理 4.113），厚交上的乘子界（定理 4.118），Frobenius 剪切对距离的影响（定理 4.121）。
+- [第 5 章　截面公共空间上的平移旗](05-translated-flags-on-a-common-space-of-sections.md)：随宽度变化的滤过与公共商（引理 5.3），临界代表、箭头的特化与由高切点决定的低格（定义 5.2–5.9），远端池上的转移（命题 5.12），提升的代价（命题 5.14），惩罚位移的 Moreau 包络（命题 5.16），谱检验的幂与变分判据（定理 5.18），水平插入的数据（定义 5.19），截面束给出的高度界（命题 5.20），插入数据的选择（命题 5.21）与在同一截面空间上实现所有平移（定理 4.16 的证明）。
 - [第 16 章　秩公式的应用](16-applications-of-the-rank-formula.md)：素数幂和、二次扭曲与符号分量、Selmer 余秩、同余数的 Tunnell 检验，以及 Mordell–Weil 群的计算（推论 16.9 的终止算法）。
 
 ## 待译章节
 
-第 5–15 章尚待翻译；各章标题与中译名见下表。
+第 6–15 章尚待翻译；各章标题与中译名见下表。
 
 | 章 | 英文原题 | 中译题名 |
 |---|---|---|
-| 5 | Translated flags on a common space of sections | 截面公共空间上的平移旗 |
 | 6 | Comparing translated flags at a prime | 在一个素数处比较平移旗 |
 | 7 | The upper bound for the Mordell–Weil rank | Mordell–Weil 秩的上界 |
 | 8 | The order of vanishing in a count of sections | 截面计数中的消失阶数 |
