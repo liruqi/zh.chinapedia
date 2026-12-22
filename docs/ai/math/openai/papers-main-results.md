@@ -8,7 +8,7 @@ tags: [AI数学, OpenAI, 手稿导读, 黎曼猜想, abc猜想, 超越数, 复�
 
 族目录给出 381 个族的一句话结论。本页挑出十篇主结果，每篇给四样东西：**摘要中译**、**主定理的精确陈述**、**证明思路梗概**、**Lean 形式化覆盖到哪一步**。
 
-选篇标准有两条：一是 2026 年 10 月以后新增批次里公众关注度最高的结果（[指数时间假设](@site/docs/math/指数时间假设.md)、矩阵乘法指数、强多项式[线性规划](https://en.wikipedia.org/wiki/Linear_programming)、Unique Games、光滑四维 Poincaré 猜想），二是 12 月 11 日批次的三族（382–384）——这一批把[黎曼猜想](@site/docs/math/黎曼猜想.md)、abc 猜想、Schanuel 猜想同时收口，是整座仓库里逻辑上最密集的部分。2026 年 12 月 14 日新增的族 385（比尔猜想与三阶素数）也已出三篇全文译本：[比尔猜想与三阶素数](beal/index.md)、[同时阿代尔比较与算术张量几何](sim/index.md)、[射影直线上的绝对谱高度不等式](abs/index.md)。2026 年 12 月 19 日新增的族 386 已出《正特征除子的 Tate 猜想》全文译本：[tate](tate/index.md)；《$\mathbb{Q}$ 上椭圆曲线的 Birch–Swinnerton-Dyer 猜想》已出第 1、2、3、4、5、6、7、8、9、10、11、12、16 章分章译本：[bsd](bsd/index.md)。
+选篇标准有两条：一是 2026 年 10 月以后新增批次里公众关注度最高的结果（[指数时间假设](@site/docs/math/指数时间假设.md)、矩阵乘法指数、强多项式[线性规划](https://en.wikipedia.org/wiki/Linear_programming)、Unique Games、光滑四维 Poincaré 猜想），二是 12 月 11 日批次的三族（382–384）——这一批把[黎曼猜想](@site/docs/math/黎曼猜想.md)、abc 猜想、Schanuel 猜想同时收口，是整座仓库里逻辑上最密集的部分。2026 年 12 月 14 日新增的族 385（比尔猜想与三阶素数）也已出三篇全文译本：[比尔猜想与三阶素数](beal/index.md)、[同时阿代尔比较与算术张量几何](sim/index.md)、[射影直线上的绝对谱高度不等式](abs/index.md)。2026 年 12 月 19 日新增的族 386 已出《正特征除子的 Tate 猜想》全文译本：[tate](tate/index.md)；《$\mathbb{Q}$ 上椭圆曲线的 Birch–Swinnerton-Dyer 猜想》已出第 1、2、3、4、5、6、7、8、9、10、11、12、13、16 章分章译本：[bsd](bsd/index.md)。
 
 「Lean 形式化」一栏的依据是仓库 `lean/docs/{族号}.md` 与 `lean/formalization.yaml`。**注意 Comparator 的覆盖范围普遍窄于论文声明**：形式化通过只代表那一条被登记的陈述经过核验，不代表论文全篇都被机器检查过。
 
@@ -362,7 +362,7 @@ $$\varphi\ \text{可满足}\Longrightarrow\operatorname{val}(G_\varphi)\ge 1-\va
 
 ## 十、正特征除子的 Tate 猜想
 
-族 [386](catalog-01-number-theory.md)。手稿：*The Tate conjecture for divisors in positive characteristic*（正特征下除子的 Tate 猜想），2026-12-19。**全文翻译见 [tate/index.md](tate/index.md)**（14 节，原稿 79 页）。族内另三篇为 *On the Birch and Swinnerton-Dyer Conjecture for elliptic curves over $\mathbb{Q}$*、*Finiteness of Tate–Shafarevich groups of abelian varieties over number fields*、*The Riemann hypothesis for elliptic curves over $\mathbb{Q}$ and their symmetric powers*。其中第一篇已出分章译本第 1、2、3、4、5、6、7、8、9、10、11、12、16 章：[bsd/index.md](bsd/index.md)。
+族 [386](catalog-01-number-theory.md)。手稿：*The Tate conjecture for divisors in positive characteristic*（正特征下除子的 Tate 猜想），2026-12-19。**全文翻译见 [tate/index.md](tate/index.md)**（14 节，原稿 79 页）。族内另三篇为 *On the Birch and Swinnerton-Dyer Conjecture for elliptic curves over $\mathbb{Q}$*、*Finiteness of Tate–Shafarevich groups of abelian varieties over number fields*、*The Riemann hypothesis for elliptic curves over $\mathbb{Q}$ and their symmetric powers*。其中第一篇已出分章译本第 1、2、3、4、5、6、7、8、9、10、11、12、13、16 章：[bsd/index.md](bsd/index.md)。
 
 ### 摘要
 
