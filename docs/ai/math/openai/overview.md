@@ -19,7 +19,7 @@ tags: [AI数学, OpenAI, Lean]
 | 2026-11-24 | **方阵乘法指数 $\omega = 9/4$** | 发布预印本 *The matrix multiplication exponent is nine fourths*，声称在任意域上证明方阵乘法渐近指数 $\omega = 9/4$（$2.25$），并给出对应算术电路下界与 Lean 形式化 | 预印本与 Lean 文件已公开，仍待同行深度审查 | 预印本与源码：[github.com/openai/math](https://github.com/openai/math) |
 | 2026-12-12 | **12 篇重大猜想预印本集中发布** | 以“算术张量几何”等框架发布 12 篇手稿（落款 12 月 11 日），覆盖[扩展黎曼猜想](../../../math/扩展黎曼猜想.md)、abc 猜想、Schanuel 猜想、Vojta 猜想、Zilber–Pink 猜想、Mumford–Tate 猜想等 | OpenAI 标明属“原始研究数据”，仓库核心结论约 42% 已有 Lean 形式化；Andrew Sutherland 等人正对 Lean 部分开展自动化核验，自然语言全文尚待同行评审 | 预印本与 Lean 源码：[github.com/openai/math](https://github.com/openai/math) |
 | 2026-12-15 | **族 385：比尔猜想与强幂级数（4 篇）** | 证明比尔猜想并提出三阶素数的显式高度界，同时解出 Nagell–Ljunggren 方程与有理数上的带符号 Catalan 方程；配套两篇给出同时阿代尔比较与射影直线上的绝对谱高度不等式 | 前三篇已出中文全文译本；第四篇《Erdős–Mollin–Walsh 猜想与强幂级数中的间隙》尚未翻译 | 全文：[比尔猜想](beal/index.md) · [同时比较](sim/index.md) · [高度不等式](abs/index.md)；源码：[github.com/openai/math](https://github.com/openai/math) |
-| 2026-12-19 | **族 386：Birch–Swinnerton-Dyer 秩猜想与 Tate–Shafarevich 群（4 篇）** | 证明 $\mathbb{Q}$ 上每条椭圆曲线的 BSD 秩猜想、数域上阿贝尔簇 Tate–Shafarevich 群有限性、$\mathbb{Q}$ 上椭圆曲线及其对称幂的黎曼假设；正特征除子的 Tate 猜想推出整体函数域上完整 BSD 公式与 Tate–Shafarevich 群有限性 | 已出《正特征除子的 Tate 猜想》全文译本；《$\mathbb{Q}$ 上椭圆曲线的 Birch–Swinnerton-Dyer 猜想》已出第 1、2、3、4、5、6、7、8、16 章分章译本；另两篇待译 | 译本：[Tate 猜想](tate/index.md) · [BSD 分章译本](bsd/index.md)；源码：[github.com/openai/math](https://github.com/openai/math) |
+| 2026-12-19 | **族 386：Birch–Swinnerton-Dyer 秩猜想与 Tate–Shafarevich 群（4 篇）** | 证明 $\mathbb{Q}$ 上每条椭圆曲线的 BSD 秩猜想、数域上阿贝尔簇 Tate–Shafarevich 群有限性、$\mathbb{Q}$ 上椭圆曲线及其对称幂的黎曼假设；正特征除子的 Tate 猜想推出整体函数域上完整 BSD 公式与 Tate–Shafarevich 群有限性 | 已出《正特征除子的 Tate 猜想》全文译本；《$\mathbb{Q}$ 上椭圆曲线的 Birch–Swinnerton-Dyer 猜想》已出第 1、2、3、4、5、6、7、8、9、16 章分章译本；另两篇待译 | 译本：[Tate 猜想](tate/index.md) · [BSD 分章译本](bsd/index.md)；源码：[github.com/openai/math](https://github.com/openai/math) |
 
 ## 2026 年 12 月 12 篇预印本分组结构
 
@@ -35,7 +35,7 @@ OpenAI 在 `openai/math` 仓库中将 12 月 12 日新增的手稿划分为三�
 
 ### 2026 年 12 月 19 日新增：Family 386（4 篇）
 
-族 386（Birch–Swinnerton-Dyer 秩猜想与 Tate–Shafarevich 群）含四篇手稿：*On the Birch and Swinnerton-Dyer Conjecture for elliptic curves over $\mathbb{Q}$*、*Finiteness of Tate–Shafarevich groups of abelian varieties over number fields*、*The Riemann hypothesis for elliptic curves over $\mathbb{Q}$ and their symmetric powers*，以及 *The Tate conjecture for divisors in positive characteristic*。第四篇已出全文中文译本：[tate](tate/index.md)；第一篇《On the Birch and Swinnerton-Dyer Conjecture for elliptic curves over $\mathbb{Q}$》已出分章译本第 1、2、3、4、5、6、7、8、16 章：[bsd](bsd/index.md)（其余章节续出）。该族四篇互相引用：正特征除子 Tate 猜想在整体函数域上给出所有阿贝尔簇的完整 BSD 公式与 Tate–Shafarevich 群有限性；对称幂的黎曼假设、数域上 Tate–Shafarevich 群有限性与 BSD 秩猜想则共享算术张量几何的估计。
+族 386（Birch–Swinnerton-Dyer 秩猜想与 Tate–Shafarevich 群）含四篇手稿：*On the Birch and Swinnerton-Dyer Conjecture for elliptic curves over $\mathbb{Q}$*、*Finiteness of Tate–Shafarevich groups of abelian varieties over number fields*、*The Riemann hypothesis for elliptic curves over $\mathbb{Q}$ and their symmetric powers*，以及 *The Tate conjecture for divisors in positive characteristic*。第四篇已出全文中文译本：[tate](tate/index.md)；第一篇《On the Birch and Swinnerton-Dyer Conjecture for elliptic curves over $\mathbb{Q}$》已出分章译本第 1、2、3、4、5、6、7、8、9、16 章：[bsd](bsd/index.md)（其余章节续出）。该族四篇互相引用：正特征除子 Tate 猜想在整体函数域上给出所有阿贝尔簇的完整 BSD 公式与 Tate–Shafarevich 群有限性；对称幂的黎曼假设、数域上 Tate–Shafarevich 群有限性与 BSD 秩猜想则共享算术张量几何的估计。
 
 ## 后续分篇规划
 
